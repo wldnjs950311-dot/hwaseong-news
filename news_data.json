@@ -1,81 +1,85 @@
 {
-  "updated_at": "2026.11.28. 08:00",
-  "scrap_period": "전일(11.27) 08:00 ~ 금일(11.28) 08:00",
-  "yesterday_label": "11.27",
+  "updated_at": "2026.11.29. 08:00",
+  "scrap_period": "전일(11.28) 08:00 ~ 금일(11.29) 08:00",
+  "yesterday_label": "11.28",
   "macro_pulse": {
-    "report_date": "2026-11-28",
-    "article_count": 1,
-    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「교통·도시」(1건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+    "report_date": "2026-11-29",
+    "article_count": 15,
+    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「특례시·자치」(6건) 및 「산업·농정」(4건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
     "main_points": [
-      "- [화성 동탄서 SUV 인도로 돌진…오토바이 운전...] 총 12개 언론사 집중 보도 - 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상"
+      "- [화성 동탄서 SUV 인도로 돌진…오토바이 운전...] 총 23개 언론사 집중 보도 - 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
+      "- [퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물...] 총 19개 언론사 집중 보도 - 퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물에 스리랑카 노동자 2...",
+      "- [이름 사라진다…'화성남양IC'로 변경] 총 19개 언론사 집중 보도 - '화성IC' 이름 사라진다…'화성남양IC'로 변경",
+      "- [화성 남양성모마리아성당, '대성전' 칭호 받았...] 총 7개 언론사 집중 보도 - 화성 남양성모마리아성당, '대성전' 칭호 받았다"
     ],
     "risk_cautions": [],
     "summary_bullets": [
-      "화성특례시 출범과 민선8기 전략을 선도하는 「교통·도시」(1건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
-      "- [화성 동탄서 SUV 인도로 돌진…오토바이 운전...] 총 12개 언론사 집중 보도 - 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상"
+      "화성특례시 출범과 민선8기 전략을 선도하는 「특례시·자치」(6건) 및 「산업·농정」(4건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+      "- [화성 동탄서 SUV 인도로 돌진…오토바이 운전...] 총 23개 언론사 집중 보도 - 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
+      "- [퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물...] 총 19개 언론사 집중 보도 - 퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물에 스리랑카 노동자 2..."
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 6,
-        "ratio": 33
+        "count": 4,
+        "ratio": 27
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 3,
-        "ratio": 17
+        "ratio": 20
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 2,
-        "ratio": 11
+        "count": 0,
+        "ratio": 0
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
         "count": 2,
-        "ratio": 11
+        "ratio": 13
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 5,
-        "ratio": 28
+        "count": 6,
+        "ratio": 40
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "화성IC 이름",
-      "count": 19,
+      "keyword": "동탄서 SUV",
+      "count": 23,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
-      "summary": "'화성IC' 이름 사라진다…'화성남양IC'로 변경"
+      "summary": "화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상"
     },
     {
       "rank": 2,
       "keyword": "날벼락",
-      "count": 18,
+      "count": 19,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
       "summary": "퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물에 스리랑카 노동자 2..."
     },
     {
       "rank": 3,
-      "keyword": "동탄서 SUV",
-      "count": 12,
+      "keyword": "화성IC 이름",
+      "count": 19,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
-      "summary": "화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상"
+      "summary": "'화성IC' 이름 사라진다…'화성남양IC'로 변경"
     },
     {
       "rank": 4,
@@ -95,17 +99,41 @@
     }
   ],
   "stats": {
-    "total": 502,
-    "major_count": 262,
-    "live_count": 240,
+    "total": 503,
+    "major_count": 265,
+    "live_count": 238,
     "today_count": 0,
-    "scrap_count": 18,
-    "yesterday_count": 3,
-    "policy": 332,
+    "scrap_count": 1,
+    "yesterday_count": 1,
+    "policy": 333,
     "culture": 121,
     "risk": 49
   },
   "articles": [
+    {
+      "title": "[의정 포토] 화성시의회 장철규 의원, 운행 저조한 노면청소차에 \"매각...",
+      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721842",
+      "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721842",
+      "media": "뉴스프리존",
+      "category": "POLICY",
+      "department": "기획조정실 의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.28 17:36",
+      "pub_timestamp": "2026-11-28T17:36:00+09:00",
+      "bullets": [
+        "- [의정 포토] 화성시의회 장철규 의원, 운행 저조한 노면청소차에 \"매각...",
+        "- 안전 우려·운전 인력 이동으로 활용 차질…“필요하면 의회에 도움 요청하라” 화성특례시의회 더불어민주당 교섭단체대표의원이자 문화체육위원회 부위원장인 장철규 의원의 행감 발번중 한 장...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.newsfreezone.co.kr/news/thumbnail/202611/721842_771605_3235_v150.jpg",
+      "telegram_sent": false
+    },
     {
       "title": "화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
       "link": "https://www.kyeonggi.com/article/20261128580001",
@@ -117,8 +145,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.28 06:34",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 06:34",
       "pub_timestamp": "2026-11-28T06:34:00+09:00",
       "bullets": [
         "- 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
@@ -202,6 +230,83 @@
           "media": "SBS",
           "time_label": "스크랩 11.27 22:58",
           "pub_timestamp": "2026-11-27T22:58:00+09:00"
+        },
+        {
+          "title": "30대女 몰던 경차, 오토바이 들이받고 인도 돌진",
+          "link": "https://www.munhwa.com/article/11634807?ref=naver",
+          "media": "문화일보",
+          "time_label": "스크랩 11.29 00:30",
+          "pub_timestamp": "2026-11-29T00:30:00+09:00"
+        },
+        {
+          "title": "'신호 위반' 오토바이 들이받고 인도로 돌진…3명 중경상",
+          "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5233461",
+          "media": "MBN",
+          "time_label": "스크랩 11.28 20:11",
+          "pub_timestamp": "2026-11-28T20:11:00+09:00"
+        },
+        {
+          "title": "오토바이 들이받고 돌진한 SUV…보행자 2명도 덮쳤다",
+          "link": "https://news.jtbc.co.kr/article/NB12330304?influxDiv=NAVER",
+          "media": "JTBC",
+          "time_label": "스크랩 11.28 19:37",
+          "pub_timestamp": "2026-11-28T19:37:00+09:00"
+        },
+        {
+          "title": "신호 위반 SUV가 오토바이 '쾅'...동탄 사고로 3명 부상",
+          "link": "https://news.jtbc.co.kr/article/NB12330292?influxDiv=NAVER",
+          "media": "JTBC",
+          "time_label": "스크랩 11.28 14:19",
+          "pub_timestamp": "2026-11-28T14:19:00+09:00"
+        },
+        {
+          "title": "화성 동탄서 승용차가 오토바이 추돌 후 인도 돌진...3명 중경상",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921514",
+          "media": "경기일보",
+          "time_label": "스크랩 11.28 11:52",
+          "pub_timestamp": "2026-11-28T11:52:00+09:00"
+        },
+        {
+          "title": "화성 동탄구서 신호 위반 차량 인도 돌진…오토바이 운전자 등 3명 부상",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921512",
+          "media": "경기일보",
+          "time_label": "스크랩 11.28 11:10",
+          "pub_timestamp": "2026-11-28T11:10:00+09:00"
+        },
+        {
+          "title": "30대女 몰던 캐스퍼, 신호위반 뒤 오토바이-행인 ‘쾅쾅’…3명 중경상",
+          "link": "https://www.donga.com/news/Society/article/all/20261128/135107019/2",
+          "media": "동아일보",
+          "time_label": "스크랩 11.28 09:46",
+          "pub_timestamp": "2026-11-28T09:46:00+09:00"
+        },
+        {
+          "title": "화성서 캐스퍼가 오토바이 들이받고 인도 돌진…3명 중경상",
+          "link": "https://www.newsis.com/view/NISX20261128_0003887008",
+          "media": "뉴시스",
+          "time_label": "스크랩 11.28 09:10",
+          "pub_timestamp": "2026-11-28T09:10:00+09:00"
+        },
+        {
+          "title": "승용차가 오토바이 치고 인도 돌진…3명 다쳐",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725058&ref=A",
+          "media": "KBS",
+          "time_label": "어제 07:34",
+          "pub_timestamp": "2026-11-28T07:34:00+09:00"
+        },
+        {
+          "title": "승용차가 오토바이 치고 인도 돌진‥3명 중경상",
+          "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869237_37012.html",
+          "media": "MBC",
+          "time_label": "어제 07:07",
+          "pub_timestamp": "2026-11-28T07:07:00+09:00"
+        },
+        {
+          "title": "\"놀라서 못 멈췄다\"…신호위반 차량에 '날벼락'",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867477&plink=ORI&cooper=NAVER",
+          "media": "SBS",
+          "time_label": "어제 06:30",
+          "pub_timestamp": "2026-11-28T06:30:00+09:00"
         }
       ],
       "is_major": true,
@@ -219,8 +324,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 21:02",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 21:02",
       "pub_timestamp": "2026-11-27T21:02:00+09:00",
       "bullets": [
         "- [김병철 기자수첩] 화성시민사회연대의 출범, 정명근이 말하는 '동행'",
@@ -243,16 +348,24 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 18:08",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 18:08",
       "pub_timestamp": "2026-11-27T18:08:00+09:00",
       "bullets": [
         "- 화성시 노인보건센터 성과보고회 성료",
         "- 화성시 노인보건센터 성과보고회 참석자들이 기념촬영을 하고 있다. <동남보건대학교 제공> 동남보건대학교 산학협력단이 위탁 운영하는 화성시 노인보건센터가 지난 26일 성과보고회를 개최...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "[금주의 화성시] 노인보건센터, 올해 어르신 건강증진 성과 공유外",
+          "link": "https://www.joongboo.com/news/articleView.html?idxno=363743809",
+          "media": "중부일보",
+          "time_label": "스크랩 11.28 19:28",
+          "pub_timestamp": "2026-11-28T19:28:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.kihoilbo.co.kr/news/photo/202611/3042384_587227_555.jpg",
       "telegram_sent": false
     },
@@ -267,16 +380,24 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 18:00",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 18:00",
       "pub_timestamp": "2026-11-27T18:00:00+09:00",
       "bullets": [
         "- 화성특례시의회 기획행정위원회, 소관기관 현장 점검과 자원봉사활동 펼...",
         "- [이뉴스투데이 수도권1취재본부 이배윤기자] 화성특례시의회 기획행정위원회(위원장 배현경)는 27일 AI혁신센터와 화성시자원봉사센터를 찾아 주요 사업을 점검하고 자원봉사활동을 펼쳤다....",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성특례시의회 기획행정위원회, AI혁신센터 점검과 팝업북 봉사",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2024542",
+          "media": "매일일보",
+          "time_label": "스크랩 11.28 10:04",
+          "pub_timestamp": "2026-11-28T10:04:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.enewstoday.co.kr/news/thumbnail/202611/2498306_1346055_4538_v150.jpg",
       "telegram_sent": false
     },
@@ -291,8 +412,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 17:37",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 17:37",
       "pub_timestamp": "2026-11-27T17:37:00+09:00",
       "bullets": [
         "- 화성시, 농촌 10년 청사진 짠다…12월부터 주민 의견 수렴",
@@ -315,16 +436,24 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 16:30",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 16:30",
       "pub_timestamp": "2026-11-27T16:30:00+09:00",
       "bullets": [
         "- 농식품부, 화성 딸기·포도 농가 폭설 복구·겨울 대비 점검",
         "- 김정욱 농산업혁신정책실장, 시설하우스 현장 방문 노후 시설 보강·배수로 정비·제설장비 준비 당부 \"재해 발생 시 복구비·보험금 신속 지원\" [서울=뉴시스] 추상철 기자 = 밤새 폭...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "폭설·한파 대비 농업시설 안전점검…농식품부 \"피해시 신속 복구 지원...",
+          "link": "https://www.ajunews.com/view/20261127114428173",
+          "media": "아주경제",
+          "time_label": "11.27 16:32",
+          "pub_timestamp": "2026-11-27T16:32:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://img1.newsis.com/2024/11/28/NISI20241128_0020610447_web.jpg",
       "telegram_sent": false
     },
@@ -339,8 +468,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 16:18",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 16:18",
       "pub_timestamp": "2026-11-27T16:18:00+09:00",
       "bullets": [
         "- 화성시약, 달빛어린이병원 협력약국 지원 추진",
@@ -371,8 +500,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 15:48",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 15:48",
       "pub_timestamp": "2026-11-27T15:48:00+09:00",
       "bullets": [
         "- 화성 남양성모마리아성당, '대성전' 칭호 받았다",
@@ -438,8 +567,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 15:08",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 15:08",
       "pub_timestamp": "2026-11-27T15:08:00+09:00",
       "bullets": [
         "- 화성시, 난개발 막고 살기 좋은 농촌 만든다…2036년까지 공간 혁신 추진",
@@ -462,8 +591,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 11:34",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 11:34",
       "pub_timestamp": "2026-11-27T11:34:00+09:00",
       "bullets": [
         "- 퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물에 스리랑카 노동자 2...",
@@ -589,6 +718,13 @@
           "media": "인천일보",
           "time_label": "스크랩 11.27 16:50",
           "pub_timestamp": "2026-11-27T16:50:00+09:00"
+        },
+        {
+          "title": "퇴근길 숙소 향하던 30대 외국인 2명 참변...화물차 적재물에 충돌 사망",
+          "link": "https://www.kyeonggi.com/article/20261128580018",
+          "media": "경기일보",
+          "time_label": "스크랩 11.28 08:43",
+          "pub_timestamp": "2026-11-28T08:43:00+09:00"
         }
       ],
       "is_major": true,
@@ -606,8 +742,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 11:16",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 11:16",
       "pub_timestamp": "2026-11-27T11:16:00+09:00",
       "bullets": [
         "- '화성IC' 이름 사라진다…'화성남양IC'로 변경",
@@ -757,8 +893,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 10:52",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 10:52",
       "pub_timestamp": "2026-11-27T10:52:00+09:00",
       "bullets": [
         "- 화성시, 외국인 무료진료 143명에 의료서비스 426건 제공",
@@ -781,8 +917,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 10:50",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 10:50",
       "pub_timestamp": "2026-11-27T10:50:00+09:00",
       "bullets": [
         "- 화성특례시 노후 빌라 보수비 지원 확대",
@@ -848,8 +984,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 10:26",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 10:26",
       "pub_timestamp": "2026-11-27T10:26:00+09:00",
       "bullets": [
         "- 화성시, 작은 아이디어가 행정의 내일을 바꾸다",
@@ -872,8 +1008,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 10:17",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 10:17",
       "pub_timestamp": "2026-11-27T10:17:00+09:00",
       "bullets": [
         "- 화성시 공직자의 손 끝에서 AI행정 혁신 시작된다",
@@ -896,8 +1032,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 10:14",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 10:14",
       "pub_timestamp": "2026-11-27T10:14:00+09:00",
       "bullets": [
         "- 화성 작가 작품 60점, 0원부터…서울옥션 '제로베이스' 경매",
@@ -928,8 +1064,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 09:30",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 09:30",
       "pub_timestamp": "2026-11-27T09:30:00+09:00",
       "bullets": [
         "- 신진 작가와 새 컬렉터의 만남, 서울옥션 《ZERO BASE × 화성》 개최",
@@ -952,8 +1088,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.27 08:34",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 08:34",
       "pub_timestamp": "2026-11-27T08:34:00+09:00",
       "bullets": [
         "- 청소년 손끝에서 되살아난 화성 독립운동…AI로 잇는 '만세의 기억'",
@@ -976,8 +1112,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:35",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 07:35",
       "pub_timestamp": "2026-11-27T07:35:00+09:00",
       "bullets": [
         "- 화성시, 노후 소규모 공동주택 보수 지원 확대…긴급 안전공사 최대 1억...",
@@ -1029,8 +1165,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:22",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 07:22",
       "pub_timestamp": "2026-11-27T07:22:00+09:00",
       "bullets": [
         "- 화성시 “불합리한 인수인계, AI가 대신한다”…‘화성바통’ 국무총리...",
@@ -1156,6 +1292,20 @@
           "media": "이뉴스투데이",
           "time_label": "스크랩 11.27 16:48",
           "pub_timestamp": "2026-11-27T16:48:00+09:00"
+        },
+        {
+          "title": "화성특례시의회, '2026년 자원봉사자의 날 기념식'서 봉사자 격려",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2024585",
+          "media": "매일일보",
+          "time_label": "스크랩 11.29 07:34",
+          "pub_timestamp": "2026-11-29T07:34:00+09:00"
+        },
+        {
+          "title": "[기획특집] 화성특례시, AI가 바꾸는 행정의 미래…현장 공무원이 만든...",
+          "link": "https://www.tournews21.com/news/articleView.html?idxno=149480",
+          "media": "투어뉴스21",
+          "time_label": "스크랩 11.28 22:30",
+          "pub_timestamp": "2026-11-28T22:30:00+09:00"
         }
       ],
       "is_major": true,
@@ -1173,8 +1323,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 06:00",
+      "date_group": "2026-11-27",
+      "time_label": "11.27 06:00",
       "pub_timestamp": "2026-11-27T06:00:00+09:00",
       "bullets": [
         "- 김치 담그고 식품 표시 읽고…화성 초등학교로 찾아가는 식생활 수업",
@@ -1314,6 +1464,13 @@
           "media": "전자신문",
           "time_label": "스크랩 11.27 18:34",
           "pub_timestamp": "2026-11-27T18:34:00+09:00"
+        },
+        {
+          "title": "화성시의회 조정옥 의원 “여성기업 수의계약 특례 악용 차단해야”",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921453",
+          "media": "경기일보",
+          "time_label": "스크랩 11.28 12:06",
+          "pub_timestamp": "2026-11-28T12:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -1677,6 +1834,13 @@
           "media": "PAXETV",
           "time_label": "스크랩 11.26 17:16",
           "pub_timestamp": "2026-11-26T17:16:00+09:00"
+        },
+        {
+          "title": "화성특례시, AI로 도시 매력 담은 '별별화성 Awards' 수상작 20편 선정",
+          "link": "https://www.tournews21.com/news/articleView.html?idxno=149479",
+          "media": "투어뉴스21",
+          "time_label": "스크랩 11.28 21:10",
+          "pub_timestamp": "2026-11-28T21:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -15111,6 +15275,13 @@
           "media": "경인일보",
           "time_label": "스크랩 11.26 20:00",
           "pub_timestamp": "2026-11-26T20:00:00+09:00"
+        },
+        {
+          "title": "[강대웅의 정문일침(頂門一鍼)] 이내응 경기도체육회장 후보의  꿈과 도...",
+          "link": "https://www.ajunews.com/view/20261128092822673",
+          "media": "아주경제",
+          "time_label": "스크랩 11.28 09:58",
+          "pub_timestamp": "2026-11-28T09:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -15854,6 +16025,20 @@
           "media": "FPN119",
           "time_label": "오늘 13:02",
           "pub_timestamp": "2026-11-23T13:02:00+09:00"
+        },
+        {
+          "title": "경기 광주 공장 화재...차량 충돌로 1명 숨져",
+          "link": "https://www.ytn.co.kr/_ln/0115_202611281425419452",
+          "media": "YTN",
+          "time_label": "스크랩 11.28 14:25",
+          "pub_timestamp": "2026-11-28T14:25:00+09:00"
+        },
+        {
+          "title": "서해안고속도로에서 1톤 트럭 화재...차량 전소",
+          "link": "https://www.ytn.co.kr/_ln/0103_202611281006030574",
+          "media": "YTN",
+          "time_label": "스크랩 11.28 10:06",
+          "pub_timestamp": "2026-11-28T10:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -25952,6 +26137,13 @@
           "media": "경기일보",
           "time_label": "오늘 13:40",
           "pub_timestamp": "2026-11-26T13:40:00+09:00"
+        },
+        {
+          "title": "[경기소식] 최원용 평택시장 \"내년 예산 4조원 시대…생활밀착 투자 확...",
+          "link": "https://www.seoulfn.com/news/articleView.html?idxno=644249",
+          "media": "SEOULFN",
+          "time_label": "스크랩 11.28 16:45",
+          "pub_timestamp": "2026-11-28T16:45:00+09:00"
         }
       ],
       "is_major": true,
@@ -27583,6 +27775,13 @@
           "media": "매일경제",
           "time_label": "스크랩 11.27 16:27",
           "pub_timestamp": "2026-11-27T16:27:00+09:00"
+        },
+        {
+          "title": "공시가 올해만큼 오르면 원베일리 84㎡ 내년 보유세 4천544만원",
+          "link": "https://www.yna.co.kr/view/AKR20261128034000002?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 11.29 06:13",
+          "pub_timestamp": "2026-11-29T06:13:00+09:00"
         }
       ],
       "is_major": true,
@@ -33365,6 +33564,13 @@
           "media": "아주경제",
           "time_label": "스크랩 10.28 17:00",
           "pub_timestamp": "2026-10-28T17:00:00+09:00"
+        },
+        {
+          "title": "화성시의회, 이웃 위해 헌신 자원봉사자 노고 격려",
+          "link": "https://www.sportsseoul.com/news/read/1652838?ref=naver",
+          "media": "스포츠서울",
+          "time_label": "스크랩 11.28 16:43",
+          "pub_timestamp": "2026-11-28T16:43:00+09:00"
         }
       ],
       "is_major": true,
@@ -35369,6 +35575,20 @@
           "media": "FNTODAY",
           "time_label": "스크랩 11.27 16:12",
           "pub_timestamp": "2026-11-27T16:12:00+09:00"
+        },
+        {
+          "title": "화성시, 농촌공간 10년 밑그림 마련…주거환경·축산·산업지역 재정비...",
+          "link": "https://www.betanews.net/article/view/beta202611280010",
+          "media": "베타뉴스",
+          "time_label": "스크랩 11.28 15:56",
+          "pub_timestamp": "2026-11-28T15:56:00+09:00"
+        },
+        {
+          "title": "화성특례시, 농촌공간 재구조화 및 재생 기본계획 수립 착수",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2024535",
+          "media": "매일일보",
+          "time_label": "스크랩 11.28 10:02",
+          "pub_timestamp": "2026-11-28T10:02:00+09:00"
         }
       ],
       "is_major": true,
