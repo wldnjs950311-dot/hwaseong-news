@@ -1,115 +1,629 @@
 {
-  "updated_at": "2026.11.29. 08:00",
-  "scrap_period": "전일(11.28) 08:00 ~ 금일(11.29) 08:00",
-  "yesterday_label": "11.28",
+  "updated_at": "2026.11.30. 08:00",
+  "scrap_period": "전일(11.29) 08:00 ~ 금일(11.30) 08:00",
+  "yesterday_label": "11.29",
   "macro_pulse": {
-    "report_date": "2026-11-29",
-    "article_count": 15,
-    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「특례시·자치」(6건) 및 「산업·농정」(4건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+    "report_date": "2026-11-30",
+    "article_count": 16,
+    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(7건) 및 「문화·관광」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
     "main_points": [
-      "- [화성 동탄서 SUV 인도로 돌진…오토바이 운전...] 총 23개 언론사 집중 보도 - 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
-      "- [퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물...] 총 19개 언론사 집중 보도 - 퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물에 스리랑카 노동자 2...",
-      "- [이름 사라진다…'화성남양IC'로 변경] 총 19개 언론사 집중 보도 - '화성IC' 이름 사라진다…'화성남양IC'로 변경",
-      "- [화성 남양성모마리아성당, '대성전' 칭호 받았...] 총 7개 언론사 집중 보도 - 화성 남양성모마리아성당, '대성전' 칭호 받았다"
+      "- [불에 탄 공장 복구하다 또 화재…화성 금속용기...] 총 9개 언론사 집중 보도 - 불에 탄 공장 복구하다 또 화재…화성 금속용기 제조공장 전소",
+      "- [화성시, 첨단 전자기기 악용 시험 부정행위 근...] 총 9개 언론사 집중 보도 - 화성시, 첨단 전자기기 악용 시험 부정행위 근절 나서",
+      "- [화성시농업기술센터, 농촌자원사업 성과확산 경진...] 총 2개 언론사 집중 보도 - 화성시농업기술센터, 농촌자원사업 성과확산 경진대회 최우수상",
+      "- [병점광장에 대형 크리스마스 트리 설치 등] 총 2개 언론사 집중 보도 - [화성소식]병점광장에 대형 크리스마스 트리 설치 등"
     ],
     "risk_cautions": [],
     "summary_bullets": [
-      "화성특례시 출범과 민선8기 전략을 선도하는 「특례시·자치」(6건) 및 「산업·농정」(4건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
-      "- [화성 동탄서 SUV 인도로 돌진…오토바이 운전...] 총 23개 언론사 집중 보도 - 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
-      "- [퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물...] 총 19개 언론사 집중 보도 - 퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물에 스리랑카 노동자 2..."
+      "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(7건) 및 「문화·관광」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+      "- [불에 탄 공장 복구하다 또 화재…화성 금속용기...] 총 9개 언론사 집중 보도 - 불에 탄 공장 복구하다 또 화재…화성 금속용기 제조공장 전소",
+      "- [화성시, 첨단 전자기기 악용 시험 부정행위 근...] 총 9개 언론사 집중 보도 - 화성시, 첨단 전자기기 악용 시험 부정행위 근절 나서"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 4,
-        "ratio": 27
+        "count": 7,
+        "ratio": 44
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
-        "count": 3,
-        "ratio": 20
+        "count": 0,
+        "ratio": 0
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 0,
-        "ratio": 0
+        "count": 3,
+        "ratio": 19
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 2,
-        "ratio": 13
+        "count": 3,
+        "ratio": 19
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 6,
-        "ratio": 40
+        "count": 3,
+        "ratio": 19
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "동탄서 SUV",
-      "count": 23,
+      "keyword": "불에 공장",
+      "count": 9,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
-      "summary": "화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상"
+      "summary": "불에 탄 공장 복구하다 또 화재…화성 금속용기 제조공장 전소"
     },
     {
       "rank": 2,
-      "keyword": "날벼락",
-      "count": 19,
+      "keyword": "첨단 전자기기",
+      "count": 9,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
-      "summary": "퇴근길 웬 ‘날벼락’…화성서 화물차 돌출적재물에 스리랑카 노동자 2..."
+      "summary": "화성시, 첨단 전자기기 악용 시험 부정행위 근절 나서"
     },
     {
       "rank": 3,
-      "keyword": "화성IC 이름",
-      "count": 19,
+      "keyword": "화성시농업기술센터 농촌자원사업",
+      "count": 2,
       "category": "POLICY",
-      "dept": "화성시 소관부서 확인중",
-      "summary": "'화성IC' 이름 사라진다…'화성남양IC'로 변경"
+      "dept": "농정해양국 농식품유통과",
+      "summary": "화성시농업기술센터, 농촌자원사업 성과확산 경진대회 최우수상"
     },
     {
       "rank": 4,
-      "keyword": "대성전",
-      "count": 7,
+      "keyword": "화성소식 병점광장에",
+      "count": 2,
       "category": "POLICY",
-      "dept": "화성시 소관부서 확인중",
-      "summary": "화성 남양성모마리아성당, '대성전' 칭호 받았다"
+      "dept": "농정해양국 농식품유통과",
+      "summary": "[화성소식]병점광장에 대형 크리스마스 트리 설치 등"
     },
     {
       "rank": 5,
-      "keyword": "노후 빌라",
-      "count": 7,
+      "keyword": "남양",
+      "count": 1,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
-      "summary": "화성특례시 노후 빌라 보수비 지원 확대"
+      "summary": "화성특례시, 나들목 이름에 '남양' 담았다"
     }
   ],
   "stats": {
-    "total": 503,
-    "major_count": 265,
-    "live_count": 238,
+    "total": 519,
+    "major_count": 272,
+    "live_count": 247,
     "today_count": 0,
-    "scrap_count": 1,
-    "yesterday_count": 1,
-    "policy": 333,
+    "scrap_count": 16,
+    "yesterday_count": 0,
+    "policy": 349,
     "culture": 121,
     "risk": 49
   },
   "articles": [
+    {
+      "title": "화성특례시, 나들목 이름에 '남양' 담았다",
+      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723761",
+      "originallink": "http://www.newstown.co.kr/news/articleView.html?idxno=723761",
+      "media": "뉴스타운",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 23:50",
+      "pub_timestamp": "2026-11-29T23:50:00+09:00",
+      "bullets": [
+        "- 화성특례시, 나들목 이름에 '남양' 담았다",
+        "- -주민 의견 수렴 뒤 화성시·경기도 지명위원회 심의 -기존 표지판 26일 철거…새 표지판 설치 일정은 27일 -화성시가 사업비 전액 부담…운영사는 통행권·홈페이지도 정비 화성특례시...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "http://www.newstown.co.kr/news/thumbnail/202611/723761_680365_1143_v150.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "불에 탄 공장 복구하다 또 화재…화성 금속용기 제조공장 전소",
+      "link": "https://www.news1.kr/local/gyeonggi/6369696",
+      "originallink": "https://www.news1.kr/local/gyeonggi/6369696",
+      "media": "뉴스1",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 19:56",
+      "pub_timestamp": "2026-11-29T19:56:00+09:00",
+      "bullets": [
+        "- 불에 탄 공장 복구하다 또 화재…화성 금속용기 제조공장 전소",
+        "- 29일 오후 3시 44분께 경기 화성시 만세구 마도면 한 금속용기 제조공장에서 불이 났다. 소방 당국에 따르면 공장 관계자 5명은 모두 스스로 대피해 인명 피해는 발생하지 않았다....",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "화성 금속 용기 제조공장 화재…복구 작업 중 건물 전소",
+          "link": "https://idsn.co.kr/news/view/1065607744406721",
+          "media": "IDSN",
+          "time_label": "스크랩 11.29 19:12",
+          "pub_timestamp": "2026-11-29T19:12:00+09:00"
+        },
+        {
+          "title": "'6개월 전 화재' 화성 공장...복구 작업 중 다시 불",
+          "link": "https://www.ytn.co.kr/_ln/0103_202611291829075669",
+          "media": "YTN",
+          "time_label": "스크랩 11.29 18:29",
+          "pub_timestamp": "2026-11-29T18:29:00+09:00"
+        },
+        {
+          "title": "화성 금속 용기 제조 공장서 불…\"화재 피해 복구 작업 중 다시 불\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868847&plink=ORI&cooper=NAVER",
+          "media": "SBS",
+          "time_label": "스크랩 11.29 18:28",
+          "pub_timestamp": "2026-11-29T18:28:00+09:00"
+        },
+        {
+          "title": "화성 금속용기공장, 화재 복구 공사중 또다시 화재",
+          "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990124.html",
+          "media": "조선일보",
+          "time_label": "스크랩 11.29 18:26",
+          "pub_timestamp": "2026-11-29T18:26:00+09:00"
+        },
+        {
+          "title": "'반년 전 화재 복구 작업 중에'…또 불 난 화성 금속 용기 공장",
+          "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233551",
+          "media": "매일경제",
+          "time_label": "스크랩 11.29 17:55",
+          "pub_timestamp": "2026-11-29T17:55:00+09:00"
+        },
+        {
+          "title": "화성시 마도면 공장 화재...작업자 5명 대피",
+          "link": "https://www.ytn.co.kr/_ln/0103_202611291741342651",
+          "media": "YTN",
+          "time_label": "스크랩 11.29 17:41",
+          "pub_timestamp": "2026-11-29T17:41:00+09:00"
+        },
+        {
+          "title": "반년 전 불탄 화성 금속용기 공장서 복구작업 중 또 불",
+          "link": "https://www.yna.co.kr/view/AKR20261129046300061?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 11.29 17:39",
+          "pub_timestamp": "2026-11-29T17:39:00+09:00"
+        },
+        {
+          "title": "화성 금속용기공장, 화재 복구 공사중 또 불",
+          "link": "https://www.newsis.com/view/NISX20261129_0003887780",
+          "media": "뉴시스",
+          "time_label": "스크랩 11.29 17:33",
+          "pub_timestamp": "2026-11-29T17:33:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성시농업기술센터, 농촌자원사업 성과확산 경진대회 최우수상",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2024711",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2024711",
+      "media": "매일일보",
+      "category": "POLICY",
+      "department": "농정해양국 농식품유통과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 18:42",
+      "pub_timestamp": "2026-11-29T18:42:00+09:00",
+      "bullets": [
+        "- 화성시농업기술센터, 농촌자원사업 성과확산 경진대회 최우수상",
+        "- 화성시농업기술센터가 2026 농촌자원사업 성과확산 경진대회에서 최우수상을 수상하며 수상 기관 관계자들과 기념촬영을 하고 있다. 사진=화성시농업기술센터 매일일보 = 한철희 기자 | ...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "화성시농업기술센터, 농촌자원사업 경진대회 기관 부문 ‘최우수상’",
+          "link": "http://www.breaknews.com/1255045",
+          "media": "브레이크뉴스",
+          "time_label": "스크랩 11.29 10:00",
+          "pub_timestamp": "2026-11-29T10:00:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://cdn.m-i.kr/news/photo/202611/2024711_2025612_5816.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "그라인더 불꽃 튀어 ‘화르륵’…복구 중 반년 만에 또 불탄 화성 공장",
+      "link": "https://www.dt.co.kr/article/12097875?ref=naver",
+      "originallink": "https://www.dt.co.kr/article/12097875?ref=naver",
+      "media": "디지털타임스",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 18:19",
+      "pub_timestamp": "2026-11-29T18:19:00+09:00",
+      "bullets": [
+        "- 그라인더 불꽃 튀어 ‘화르륵’…복구 중 반년 만에 또 불탄 화성 공장",
+        "- 경기도 소재 한 금속용기 제조공장에서 약 반년 만에 또 화재 전소(全燒) 사고가 발생했다. 연합뉴스 등에 따르면 29일 오후 3시 45분쯤 경기 화성시 만세구 마도면의 한 금속용기...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://wimg.dt.co.kr/news/cms/2026/11/29/news-p.v1.20261129.8337571adfee4f82bcb3be92a7961232_R.png",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성 고정리 공룡알 화석산지, 옛 섬에 남은 백악기 흔적",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=413348",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=413348",
+      "media": "VEGANNEWS",
+      "category": "POLICY",
+      "department": "문화관광국 관광진흥과",
+      "dept_label": "참고",
+      "theme_id": "CULTURE_ECO",
+      "theme": "문화관광 · 해양생태 브랜드",
+      "theme_short": "문화·관광",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 17:36",
+      "pub_timestamp": "2026-11-29T17:36:00+09:00",
+      "bullets": [
+        "- 화성 고정리 공룡알 화석산지, 옛 섬에 남은 백악기 흔적",
+        "- 경기 화성시 송산면 공룡로 659에 있는 고정리 공룡알 화석산지는 백악기 지층과 옛 섬의 흔적을 함께 살펴볼 수 있는 곳이다. 화성시 관광정보는 방문자센터 건너편에서 화석산지까지 ...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.vegannews.co.kr/data/photos/20261148/art_17959412644693.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성시, 첨단 전자기기 악용 시험 부정행위 근절 나서",
+      "link": "https://www.newspim.com/news/view/20261129000078",
+      "originallink": "https://www.newspim.com/news/view/20261129000078",
+      "media": "뉴스핌",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 17:27",
+      "pub_timestamp": "2026-11-29T17:27:00+09:00",
+      "bullets": [
+        "- 화성시, 첨단 전자기기 악용 시험 부정행위 근절 나서",
+        "- 화성시, 첨단 전자기기 악용 시험 부정행위 근절 나서 기사입력 : 2026년11월29일 17:27 최종수정 : 2026년11월29일 17:27 카카오톡 페이스북 트위터 밴드 뉴스핌...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "화성시, 공무원 채용시험에 금속탐지기 도입…AI 부정행위 차단",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026112909264363244c878f8fa1_30",
+          "media": "비욘드포스트",
+          "time_label": "스크랩 11.29 10:18",
+          "pub_timestamp": "2026-11-29T10:18:00+09:00"
+        },
+        {
+          "title": "화성시, AI·첨단기기 악용 시험 부정행위 차단 ‘만전’",
+          "link": "https://www.sportsseoul.com/news/read/1652914?ref=naver",
+          "media": "스포츠서울",
+          "time_label": "스크랩 11.29 09:46",
+          "pub_timestamp": "2026-11-29T09:46:00+09:00"
+        },
+        {
+          "title": "AI 부정행위 꼼짝마...화성시, 채용시험 부정행위 차단",
+          "link": "https://www.viva100.com/article/20261129500177",
+          "media": "VIVA100",
+          "time_label": "스크랩 11.29 09:26",
+          "pub_timestamp": "2026-11-29T09:26:00+09:00"
+        },
+        {
+          "title": "화성시 공무원 업무혁신 성과… AI·물관리 분야 정부 포상",
+          "link": "https://www.kyeongin.com/article/1775534",
+          "media": "경인일보",
+          "time_label": "11.27 15:46",
+          "pub_timestamp": "2026-11-27T15:46:00+09:00"
+        },
+        {
+          "title": "화성시, 공무원 개발 'AI 업무 인수인계 도우미' 국무총리상 수상",
+          "link": "https://www.newspim.com/news/view/20261127000915",
+          "media": "뉴스핌",
+          "time_label": "11.27 14:37",
+          "pub_timestamp": "2026-11-27T14:37:00+09:00"
+        },
+        {
+          "title": "화성시 공무원이 만든 AI ‘화성바통’, 국무총리상 거머쥐었다",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261127010010751",
+          "media": "ASIATODAY",
+          "time_label": "11.27 14:00",
+          "pub_timestamp": "2026-11-27T14:00:00+09:00"
+        },
+        {
+          "title": "화성특례시, AI 인수인계 도우미 '화성바통'으로 국무총리상",
+          "link": "http://www.metroseoul.co.kr/article/20261127500115",
+          "media": "서울신문",
+          "time_label": "11.27 13:48",
+          "pub_timestamp": "2026-11-27T13:48:00+09:00"
+        },
+        {
+          "title": "화성특례시 비전공 민원 공무원, AI ‘바이브코딩’으로 위생행정 플랫...",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611261752243630874",
+          "media": "DNEWS",
+          "time_label": "11.27 11:22",
+          "pub_timestamp": "2026-11-27T11:22:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://img.newspim.com/news/2026/11/29/2611291319124190_t1.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "[화성소식]병점광장에 대형 크리스마스 트리 설치 등",
+      "link": "https://www.newsis.com/view/NISX20261129_0003887714",
+      "originallink": "https://www.newsis.com/view/NISX20261129_0003887714",
+      "media": "뉴시스",
+      "category": "POLICY",
+      "department": "농정해양국 농식품유통과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 16:00",
+      "pub_timestamp": "2026-11-29T16:00:00+09:00",
+      "bullets": [
+        "- [화성소식]병점광장에 대형 크리스마스 트리 설치 등",
+        "- [화성=뉴시스] 이택구 병점구청장과 지역 주민들이 27일 병점광장 크리스마스 트리 점등식에 참석해  기념촬영을 하고 있다. (화성=화성시 제공) 2026.11.29. [email ...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "회전목마 돌고 ‘전통 트리’ 빛나고…도심은 벌써 크리스마스",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725202&ref=A",
+          "media": "KBS",
+          "time_label": "11.28 21:13",
+          "pub_timestamp": "2026-11-28T21:13:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://img1.newsis.com/2026/11/29/NISI20261129_0002305393_web.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "경기 화성 남양읍 야산서 산불...1시간 15분 만에 진화",
+      "link": "https://www.ytn.co.kr/_ln/0103_202611291538529645",
+      "originallink": "https://www.ytn.co.kr/_ln/0103_202611291538529645",
+      "media": "YTN",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "CULTURE_ECO",
+      "theme": "문화관광 · 해양생태 브랜드",
+      "theme_short": "문화·관광",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 15:38",
+      "pub_timestamp": "2026-11-29T15:38:00+09:00",
+      "bullets": [
+        "- 경기 화성 남양읍 야산서 산불...1시간 15분 만에 진화",
+        "- 오늘(29일) 오후 2시쯤 경기 화성시 남양읍의 한 야산에서 불이 났습니다. 산림 당국은 헬기 등을 동원해 진화 작업을 벌여 1시간 15분 만인 오후 3시 15분쯤 큰불을 잡았습니...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://image.ytn.co.kr/general/jpg/2026/1129/202611291538529645_t.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성 공무원 채용시험 AI악용 막는다…금속탐지기 도입",
+      "link": "https://www.newsis.com/view/NISX20261129_0003887698",
+      "originallink": "https://www.newsis.com/view/NISX20261129_0003887698",
+      "media": "뉴시스",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 15:35",
+      "pub_timestamp": "2026-11-29T15:35:00+09:00",
+      "bullets": [
+        "- 화성 공무원 채용시험 AI악용 막는다…금속탐지기 도입",
+        "- 27일 임기제공무원 시험서 앞치마·필기구 등 제공 [화성=뉴시스] 화성시 채용시험 관계자가 27일 화성시청 대강당 입구에서 지방임기제공무원 채용 필기시험 응시자의 입실에 앞서 휴대...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://img1.newsis.com/2026/11/29/NISI20261129_0002305381_web.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "[경기 교육] 화성오산교육지원청, 위기학생 301명 지원…학교·지역사회...",
+      "link": "https://www.kgnews.co.kr/news/article.html?no=921446",
+      "originallink": "https://www.kgnews.co.kr/news/article.html?no=921446",
+      "media": "경기일보",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 15:12",
+      "pub_timestamp": "2026-11-29T15:12:00+09:00",
+      "bullets": [
+        "- [경기 교육] 화성오산교육지원청, 위기학생 301명 지원…학교·지역사회...",
+        "- 학생들이 겪는 어려움은 한 가지 이유로 설명되지 않는다. 또래 관계 갈등부터 경제적 문제, 심리·정서적 위기, 학습 부진, 돌봄 공백까지 복합적으로 나타나면서 학교와 교육지원청, ...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.kgnews.co.kr/data/photos/20261148/art_17957604424608_34d938.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "경기 화성시 남양읍서 산불...헬기 동원 진화 중",
+      "link": "https://www.ytn.co.kr/_ln/0103_202611291453213894",
+      "originallink": "https://www.ytn.co.kr/_ln/0103_202611291453213894",
+      "media": "YTN",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "CULTURE_ECO",
+      "theme": "문화관광 · 해양생태 브랜드",
+      "theme_short": "문화·관광",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 14:53",
+      "pub_timestamp": "2026-11-29T14:53:00+09:00",
+      "bullets": [
+        "- 경기 화성시 남양읍서 산불...헬기 동원 진화 중",
+        "- 오늘(29일) 오후 2시쯤 경기 화성시 남양읍에서 산불이 났습니다. 이 불로 다치거나 대피한 사람은 없는 거로 파악됐습니다. 산림 당국은 헬기를 동원해 진화하고 있습니다....",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성특례시의회, 행감 법정기간 무시...하루 연장 논란",
+      "link": "https://www.joongboo.com/news/articleView.html?idxno=363743832",
+      "originallink": "https://www.joongboo.com/news/articleView.html?idxno=363743832",
+      "media": "중부일보 - 경기·인천의 든든한 친구",
+      "category": "POLICY",
+      "department": "기획조정실 의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 13:26",
+      "pub_timestamp": "2026-11-29T13:26:00+09:00",
+      "bullets": [
+        "- 화성특례시의회, 행감 법정기간 무시...하루 연장 논란",
+        "- 화성특례시의회 전경. 사진=화성특례시의회 화성특례시의회가 행정사무감사를 실시하면서 법정기간인 9일을 넘겨 1일을 연장해 논란이다. 행정사무감사 산회를 선언하기 앞서 별도의 회의 일...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.joongboo.com/news/photo/202611/363743832_2525875_2602.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성특례시 첫 공직 채용, 첨단 부정행위와 전면전",
+      "link": "https://www.joongdo.co.kr/web/view.php?key=20261129010009959",
+      "originallink": "https://www.joongdo.co.kr/web/view.php?key=20261129010009959",
+      "media": "중도일보",
+      "category": "POLICY",
+      "department": "기업투자실 지역경제과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 13:18",
+      "pub_timestamp": "2026-11-29T13:18:00+09:00",
+      "bullets": [
+        "- 화성특례시 첫 공직 채용, 첨단 부정행위와 전면전",
+        "- AI·초소형 전자장비 등장에 기존 감독 방식 한계입실 검사부터 시험용품까지 관리 범위 확대 중도일보(www.joongdo.co.kr), 무단전재 및 수집, 재배포 금지 대전 자운대...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.joongdo.co.kr/mnt/images/file/2026y/11m/29d/2026112901002212600099591.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성특례시 교통행정, 지역 접근성과 도로 안전 개선 추진",
+      "link": "https://www.joongdo.co.kr/web/view.php?key=20261127010009537",
+      "originallink": "https://www.joongdo.co.kr/web/view.php?key=20261127010009537",
+      "media": "중도일보",
+      "category": "POLICY",
+      "department": "기업투자실 지역경제과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 13:00",
+      "pub_timestamp": "2026-11-29T13:00:00+09:00",
+      "bullets": [
+        "- 화성특례시 교통행정, 지역 접근성과 도로 안전 개선 추진",
+        "- 화성남양IC 명칭 변경으로 지역 식별성 강화복합 교통민원 11개 안건은 관계기관 공동 검토 중도일보(www.joongdo.co.kr), 무단전재 및 수집, 재배포 금지 대전 자운대...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.joongdo.co.kr/mnt/images/file/2026y/11m/27d/2026112701002159900095371.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성특례시 주거정책, 개발계획보다 생활환경 관리로 이동",
+      "link": "https://www.joongdo.co.kr/web/view.php?key=20261127010009536",
+      "originallink": "https://www.joongdo.co.kr/web/view.php?key=20261127010009536",
+      "media": "중도일보",
+      "category": "POLICY",
+      "department": "기업투자실 지역경제과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 13:00",
+      "pub_timestamp": "2026-11-29T13:00:00+09:00",
+      "bullets": [
+        "- 화성특례시 주거정책, 개발계획보다 생활환경 관리로 이동",
+        "- 10년 단위 농촌공간 계획으로 지역별 주거·산업·환경 기능 재설계노후 연립·다세대 보수비 지원율 최대 80%, 긴급 안전공사 90%까지 확대 중도일보(www.joongdo.co.k...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.joongdo.co.kr/mnt/images/file/2026y/11m/27d/2026112701002159700095361.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성시, 유기농업자재·녹비 종자 구입비 지원…12월 31일까지 접수",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=413178",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=413178",
+      "media": "VEGANNEWS",
+      "category": "POLICY",
+      "department": "농정해양국 농업정책과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.29 12:10",
+      "pub_timestamp": "2026-11-29T12:10:00+09:00",
+      "bullets": [
+        "- 화성시, 유기농업자재·녹비 종자 구입비 지원…12월 31일까지 접수",
+        "- 화성특례시가 2027년 유기농업자재와 녹비작물 종자 구입비를 지원한다. 농업경영정보를 등록한 농업인과 농업법인은 12월 31일까지 농지 소재지를 관할하는 구청·읍·면 산업팀에 신청...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.vegannews.co.kr/data/photos/20261148/art_17959217720452_ddf851.jpg",
+      "telegram_sent": false
+    },
     {
       "title": "[의정 포토] 화성시의회 장철규 의원, 운행 저조한 노면청소차에 \"매각...",
       "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721842",
@@ -121,16 +635,24 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 11.28 17:36",
+      "date_group": "2026-11-28",
+      "time_label": "11.28 17:36",
       "pub_timestamp": "2026-11-28T17:36:00+09:00",
       "bullets": [
         "- [의정 포토] 화성시의회 장철규 의원, 운행 저조한 노면청소차에 \"매각...",
         "- 안전 우려·운전 인력 이동으로 활용 차질…“필요하면 의회에 도움 요청하라” 화성특례시의회 더불어민주당 교섭단체대표의원이자 문화체육위원회 부위원장인 장철규 의원의 행감 발번중 한 장...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "장철규 화성시의원, 노면청소차 운행 저조 지적…매각 등 대안 촉구",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088900",
+          "media": "SHINAILBO",
+          "time_label": "스크랩 11.29 10:06",
+          "pub_timestamp": "2026-11-29T10:06:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.newsfreezone.co.kr/news/thumbnail/202611/721842_771605_3235_v150.jpg",
       "telegram_sent": false
     },
@@ -145,8 +667,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 06:34",
+      "date_group": "2026-11-28",
+      "time_label": "11.28 06:34",
       "pub_timestamp": "2026-11-28T06:34:00+09:00",
       "bullets": [
         "- 화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
@@ -395,6 +917,13 @@
           "media": "매일일보",
           "time_label": "스크랩 11.28 10:04",
           "pub_timestamp": "2026-11-28T10:04:00+09:00"
+        },
+        {
+          "title": "화성특례시의회 기획행정위, AI혁신센터·자원봉사센터 현장 방문",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160246176028748",
+          "media": "시민일보",
+          "time_label": "스크랩 11.29 14:34",
+          "pub_timestamp": "2026-11-29T14:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -876,6 +1405,48 @@
           "media": "아주경제",
           "time_label": "스크랩 11.27 17:08",
           "pub_timestamp": "2026-11-27T17:08:00+09:00"
+        },
+        {
+          "title": "[강대웅의 정문일침(頂門一鍼)] 정명근 화성시장의 '소통의 리더십'...불...",
+          "link": "https://www.ajunews.com/view/20261130005324372",
+          "media": "아주경제",
+          "time_label": "스크랩 11.30 05:06",
+          "pub_timestamp": "2026-11-30T05:06:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 자원봉사자 헌신에 감사...나눔과 봉사의 가치 강조",
+          "link": "https://www.ajunews.com/view/20261129143643711",
+          "media": "아주경제",
+          "time_label": "스크랩 11.29 15:04",
+          "pub_timestamp": "2026-11-29T15:04:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 아이돌봄서비스 전문성·공공성 강화…안정적인 돌봄...",
+          "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33512",
+          "media": "현장뉴스",
+          "time_label": "스크랩 11.29 14:02",
+          "pub_timestamp": "2026-11-29T14:02:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 하수도 작업자 질식·중독사고 예방 강화…4개 구청 ...",
+          "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33511",
+          "media": "현장뉴스",
+          "time_label": "스크랩 11.29 13:56",
+          "pub_timestamp": "2026-11-29T13:56:00+09:00"
+        },
+        {
+          "title": "질식·중독 사고 막는다…화성시, 하수도 현장 구조훈련",
+          "link": "https://www.viva100.com/article/20261129500187",
+          "media": "VIVA100",
+          "time_label": "스크랩 11.29 09:36",
+          "pub_timestamp": "2026-11-29T09:36:00+09:00"
+        },
+        {
+          "title": "화성특례시의회, 자원봉사자의 날 기념식서 나눔과 헌신에 감사",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498379",
+          "media": "이뉴스투데이",
+          "time_label": "11.28 15:30",
+          "pub_timestamp": "2026-11-28T15:30:00+09:00"
         }
       ],
       "is_major": true,
@@ -967,6 +1538,13 @@
           "media": "INEWS24",
           "time_label": "오늘 13:26",
           "pub_timestamp": "2026-11-27T13:26:00+09:00"
+        },
+        {
+          "title": "화성특례시, 노후 연립·다세대 보수비 단지당 최대 1억 원",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723760",
+          "media": "뉴스타운",
+          "time_label": "스크랩 11.29 23:43",
+          "pub_timestamp": "2026-11-29T23:43:00+09:00"
         }
       ],
       "is_major": true,
@@ -1306,6 +1884,69 @@
           "media": "투어뉴스21",
           "time_label": "스크랩 11.28 22:30",
           "pub_timestamp": "2026-11-28T22:30:00+09:00"
+        },
+        {
+          "title": "화성특례시의회, '2026년 자원봉사자의 날 기념식' 참석",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888379",
+          "media": "HANSBIZ",
+          "time_label": "스크랩 11.29 20:16",
+          "pub_timestamp": "2026-11-29T20:16:00+09:00"
+        },
+        {
+          "title": "화성시자원봉사센터, '2026년 자원봉사자의 날 기념식'서 유공자 표창",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2024720",
+          "media": "매일일보",
+          "time_label": "스크랩 11.29 18:50",
+          "pub_timestamp": "2026-11-29T18:50:00+09:00"
+        },
+        {
+          "title": "화성특례시, 자원봉사자의 날 기념식 개최",
+          "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316919",
+          "media": "JEONMAE",
+          "time_label": "스크랩 11.29 17:16",
+          "pub_timestamp": "2026-11-29T17:16:00+09:00"
+        },
+        {
+          "title": "화성특례시, 2026년 자원봉사자의 날 기념식 개최",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042495",
+          "media": "기호일보",
+          "time_label": "스크랩 11.29 14:44",
+          "pub_timestamp": "2026-11-29T14:44:00+09:00"
+        },
+        {
+          "title": "화성특례시의회, 자원봉사자의 날 기념식 참석… 봉사자 헌신 격려",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160246619034547",
+          "media": "시민일보",
+          "time_label": "스크랩 11.29 14:34",
+          "pub_timestamp": "2026-11-29T14:34:00+09:00"
+        },
+        {
+          "title": "화성시자원봉사센터, 2026 자원봉사자의 날 기념식 개최",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160256648971755",
+          "media": "시민일보",
+          "time_label": "스크랩 11.29 14:34",
+          "pub_timestamp": "2026-11-29T14:34:00+09:00"
+        },
+        {
+          "title": "화성시자원봉사센터 ‘2026년 자원봉사자의 날 기념식’ 개최",
+          "link": "https://m.skyedaily.com/news_view.html?ID=315332",
+          "media": "SKYEDAILY",
+          "time_label": "스크랩 11.29 10:10",
+          "pub_timestamp": "2026-11-29T10:10:00+09:00"
+        },
+        {
+          "title": "화성특례시, ‘2026년 자원봉사자의 날 기념식’ 성료… 나눔 실천 유공...",
+          "link": "http://www.breaknews.com/1255047",
+          "media": "브레이크뉴스",
+          "time_label": "스크랩 11.29 10:00",
+          "pub_timestamp": "2026-11-29T10:00:00+09:00"
+        },
+        {
+          "title": "화성시자원봉사센터, 2026년 자원봉사자의 날 기념식서 유공자 표창",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498383",
+          "media": "이뉴스투데이",
+          "time_label": "스크랩 11.29 09:00",
+          "pub_timestamp": "2026-11-29T09:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -1841,6 +2482,13 @@
           "media": "투어뉴스21",
           "time_label": "스크랩 11.28 21:10",
           "pub_timestamp": "2026-11-28T21:10:00+09:00"
+        },
+        {
+          "title": "약국에 들어온 AI… '2026 대한민국 약사 학술제' 개최",
+          "link": "https://www.medipana.com/news/articleView.html?idxno=422880",
+          "media": "MEDIPANA",
+          "time_label": "스크랩 11.29 11:52",
+          "pub_timestamp": "2026-11-29T11:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -2211,6 +2859,34 @@
           "media": "JOB-POST",
           "time_label": "오늘 13:10",
           "pub_timestamp": "2026-11-27T13:10:00+09:00"
+        },
+        {
+          "title": "금산군, '2026년 식중독 예방관리 우수기관' 선정 쾌거",
+          "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114038",
+          "media": "CCDN",
+          "time_label": "스크랩 11.29 14:38",
+          "pub_timestamp": "2026-11-29T14:38:00+09:00"
+        },
+        {
+          "title": "금산군 식중독 예방관리 우수기관 식약처장 표창",
+          "link": "http://www.cctimes.kr/news/articleView.html?idxno=939616",
+          "media": "CCTIMES",
+          "time_label": "스크랩 11.29 14:34",
+          "pub_timestamp": "2026-11-29T14:34:00+09:00"
+        },
+        {
+          "title": "금산군, 2026년 식중독 예방관리 우수기관 선정",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196052",
+          "media": "GGILBO",
+          "time_label": "스크랩 11.29 11:52",
+          "pub_timestamp": "2026-11-29T11:52:00+09:00"
+        },
+        {
+          "title": "화천군, 5년간 식중독 0건… 강원 유일 예방관리 ‘우수’",
+          "link": "https://www.kwnews.co.kr/article/20261128500193",
+          "media": "KWNEWS",
+          "time_label": "스크랩 11.29 10:34",
+          "pub_timestamp": "2026-11-29T10:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -2757,8 +3433,16 @@
         "- 경쟁업체 2곳 중 한 업체만 남은 상황에서 최종 선정 평가대상 1개 업체만 남은 상황, 어떻게 해석해야 할까 정량평가 30점-정성평가 70점 합산 결과 투명하게 공개해야 kw, 상...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성시 팔탄매립장 공법선정, 감사원 판단 주목",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68644",
+          "media": "NEWSROAD",
+          "time_label": "스크랩 11.29 19:02",
+          "pub_timestamp": "2026-11-29T19:02:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.incheonilbo.com/news/thumbnail/202611/1337624_680736_5821_v150.jpg",
       "telegram_sent": false
     },
@@ -3307,8 +3991,16 @@
         "- 내용요약 화성특례시자원봉사센터, 23일 지역 취약계층 겨울나기 위한 사랑의 김장나눔 행사 개최 전기공사공제조합·한국전기공사협회 경기도회 후원…조합원·회원사·자원봉사자 100여 명 ...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성 자원봉사자 550명 한자리에…16년 나눔 실천한 정미경 씨 대상",
+          "link": "https://www.betanews.net/article/view/beta202611290015",
+          "media": "베타뉴스",
+          "time_label": "스크랩 11.29 20:36",
+          "pub_timestamp": "2026-11-29T20:36:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.hansbiz.co.kr/news/thumbnail/202611/886360_912736_3531_v150.jpg",
       "telegram_sent": false
     },
@@ -5138,6 +5830,13 @@
           "media": "SHINAILBO",
           "time_label": "스크랩 11.24 17:06",
           "pub_timestamp": "2026-11-24T17:06:00+09:00"
+        },
+        {
+          "title": "대한한돈협회 화성지부, 취약계층에 1000만원 상당 한돈 기탁",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088898",
+          "media": "SHINAILBO",
+          "time_label": "스크랩 11.29 10:06",
+          "pub_timestamp": "2026-11-29T10:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -5824,6 +6523,13 @@
           "media": "서울신문",
           "time_label": "스크랩 11.19 16:28",
           "pub_timestamp": "2026-11-19T16:28:00+09:00"
+        },
+        {
+          "title": "화성특례시, 2027년 통합돌봄 계획에 현장 의견 반영",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723763",
+          "media": "뉴스타운",
+          "time_label": "스크랩 11.29 22:06",
+          "pub_timestamp": "2026-11-29T22:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -6813,6 +7519,13 @@
           "media": "GOKOREA",
           "time_label": "오늘 15:18",
           "pub_timestamp": "2026-11-27T15:18:00+09:00"
+        },
+        {
+          "title": "화성시아이돌봄센터, 첫 사업보고회서 돌봄 성과 공유",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160257541524626",
+          "media": "시민일보",
+          "time_label": "스크랩 11.29 14:34",
+          "pub_timestamp": "2026-11-29T14:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -8723,6 +9436,13 @@
           "media": "연합뉴스",
           "time_label": "스크랩 11.16 18:00",
           "pub_timestamp": "2026-11-16T18:00:00+09:00"
+        },
+        {
+          "title": "[뉴스 속 무기] 국산 상륙공격헬기(MAH) 시제기 첫 공개…드론 시대 ‘유...",
+          "link": "https://www.news2day.co.kr/article/20261129500002",
+          "media": "NEWS2DAY",
+          "time_label": "스크랩 11.29 08:38",
+          "pub_timestamp": "2026-11-29T08:38:00+09:00"
         }
       ],
       "is_major": true,
@@ -16039,6 +16759,27 @@
           "media": "YTN",
           "time_label": "스크랩 11.28 10:06",
           "pub_timestamp": "2026-11-28T10:06:00+09:00"
+        },
+        {
+          "title": "반년 전 불난 화성 금속용기 공장에 또 불‥인명피해 없어",
+          "link": "https://imnews.imbc.com/news/2026/society/article/6869476_36918.html",
+          "media": "MBC",
+          "time_label": "스크랩 11.29 18:45",
+          "pub_timestamp": "2026-11-29T18:45:00+09:00"
+        },
+        {
+          "title": "복구 중이던 화성 공장서 또 불…인명피해 없어",
+          "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338087",
+          "media": "인천일보",
+          "time_label": "스크랩 11.29 17:36",
+          "pub_timestamp": "2026-11-29T17:36:00+09:00"
+        },
+        {
+          "title": "경기 광주 공장 화재...카약 전복돼 물에 빠진 부자 구조",
+          "link": "https://www.ytn.co.kr/_ln/0115_202611281504458466",
+          "media": "YTN",
+          "time_label": "11.28 15:04",
+          "pub_timestamp": "2026-11-28T15:04:00+09:00"
         }
       ],
       "is_major": true,
@@ -22150,6 +22891,27 @@
           "media": "JOB-POST",
           "time_label": "스크랩 11.27 18:02",
           "pub_timestamp": "2026-11-27T18:02:00+09:00"
+        },
+        {
+          "title": "SK 사회적가치연구원, 사회연대경제 발전 유공 대통령 표창",
+          "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2395694",
+          "media": "웹이코노미",
+          "time_label": "스크랩 11.29 13:00",
+          "pub_timestamp": "2026-11-29T13:00:00+09:00"
+        },
+        {
+          "title": "사회적가치연구원, 사회연대경제 활성화 공로 대통령표창 … SPC 성과 제...",
+          "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92850",
+          "media": "WORKTODAY",
+          "time_label": "스크랩 11.29 12:50",
+          "pub_timestamp": "2026-11-29T12:50:00+09:00"
+        },
+        {
+          "title": "SK 사회적가치연구원, 사회연대경제 활성화 공로로 대통령표창",
+          "link": "https://view.asiae.co.kr/article/2026112912035528157",
+          "media": "아시아경제",
+          "time_label": "스크랩 11.29 12:03",
+          "pub_timestamp": "2026-11-29T12:03:00+09:00"
         }
       ],
       "is_major": true,
@@ -23832,6 +24594,20 @@
           "media": "뉴시스",
           "time_label": "스크랩 11.27 05:00",
           "pub_timestamp": "2026-11-27T05:00:00+09:00"
+        },
+        {
+          "title": "[오늘의 주요일정]경기남부(11월30일 월요일)",
+          "link": "https://www.newsis.com/view/NISX20261129_0003887817",
+          "media": "뉴시스",
+          "time_label": "스크랩 11.30 05:00",
+          "pub_timestamp": "2026-11-30T05:00:00+09:00"
+        },
+        {
+          "title": "AI 부정행위에 금속탐지기까지…화성시, 채용시험장 ‘철통 단속’",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011067",
+          "media": "ASIATODAY",
+          "time_label": "스크랩 11.29 14:54",
+          "pub_timestamp": "2026-11-29T14:54:00+09:00"
         }
       ],
       "is_major": true,
@@ -27782,6 +28558,132 @@
           "media": "연합뉴스",
           "time_label": "스크랩 11.29 06:13",
           "pub_timestamp": "2026-11-29T06:13:00+09:00"
+        },
+        {
+          "title": "시총 상위 50위 아파트값, 3년 10개월 만에 최대폭 하락",
+          "link": "https://www.donga.com/news/Economy/article/all/20261129/135110250/1",
+          "media": "동아일보",
+          "time_label": "스크랩 11.29 18:11",
+          "pub_timestamp": "2026-11-29T18:11:00+09:00"
+        },
+        {
+          "title": "서울 집값 주춤한 사이 경기 남부 ‘나 홀로 강세’… 경기 아파트값 0...",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921639",
+          "media": "경기일보",
+          "time_label": "스크랩 11.29 15:04",
+          "pub_timestamp": "2026-11-29T15:04:00+09:00"
+        },
+        {
+          "title": "원베일리 84㎡ 보유세 4544만원?…공시가 올해만큼 오르면 벌어질 일",
+          "link": "https://www.mk.co.kr/article/12220907",
+          "media": "매일경제",
+          "time_label": "스크랩 11.29 14:22",
+          "pub_timestamp": "2026-11-29T14:22:00+09:00"
+        },
+        {
+          "title": "0.07%, 0.03%, 0.01%… 서울 아파트값 '94주 연속 상승'서 마침표 찍을까...",
+          "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312455",
+          "media": "THESCOOP",
+          "time_label": "스크랩 11.29 14:21",
+          "pub_timestamp": "2026-11-29T14:21:00+09:00"
+        },
+        {
+          "title": "공시가 올해만큼 오르면 원베일리 84㎡ 내년 보유세 4544만원",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3453031",
+          "media": "NEWSCJ",
+          "time_label": "스크랩 11.29 14:16",
+          "pub_timestamp": "2026-11-29T14:16:00+09:00"
+        },
+        {
+          "title": "원베일리 84㎡ 보유세가 4544만원이라고?",
+          "link": "https://www.mk.co.kr/article/12220869",
+          "media": "매일경제",
+          "time_label": "스크랩 11.29 12:27",
+          "pub_timestamp": "2026-11-29T12:27:00+09:00"
+        },
+        {
+          "title": "\"집 한 채 세금만 월 379만원\"…내년 서울 보유세 최대 95% 뛴다",
+          "link": "https://www.sisajournal.com/news/articleView.html?idxno=395603",
+          "media": "SISAJOURNAL",
+          "time_label": "스크랩 11.29 11:36",
+          "pub_timestamp": "2026-11-29T11:36:00+09:00"
+        },
+        {
+          "title": "공시가 올해만큼 오르면…원베일리 보유세 1734만원 더 낸다",
+          "link": "https://www.mediapen.com/news/view/1140882",
+          "media": "MEDIAPEN",
+          "time_label": "스크랩 11.29 11:10",
+          "pub_timestamp": "2026-11-29T11:10:00+09:00"
+        },
+        {
+          "title": "내년 공시가 올해만큼 오르면…원베일리 보유세 4천544만원",
+          "link": "https://biz.sbs.co.kr/article_hub/20000349528?division=NAVER",
+          "media": "SBS",
+          "time_label": "스크랩 11.29 11:02",
+          "pub_timestamp": "2026-11-29T11:02:00+09:00"
+        },
+        {
+          "title": "종부세 이대로면 내년은 2배 더 뛴다 … 원베일리 84㎡, 1872만 → 3521만...",
+          "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950036.html",
+          "media": "NEWDAILY",
+          "time_label": "스크랩 11.29 10:56",
+          "pub_timestamp": "2026-11-29T10:56:00+09:00"
+        },
+        {
+          "title": "종부세 완화에도 내년 보유세 최대 2배…서울 비강남·경기 남부도 사정...",
+          "link": "https://www.g-enews.com/view.php?ud=2026112910454822822aa6f4cdad_1",
+          "media": "G-ENEWS",
+          "time_label": "스크랩 11.29 10:52",
+          "pub_timestamp": "2026-11-29T10:52:00+09:00"
+        },
+        {
+          "title": "'종부세 0원' 기대했는데…공시가 오르면 1주택자 부담 커진다",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733330",
+          "media": "EBN",
+          "time_label": "스크랩 11.29 10:44",
+          "pub_timestamp": "2026-11-29T10:44:00+09:00"
+        },
+        {
+          "title": "반포 원베일리 4544만 원·송파 헬리오시티 992만 원…내년 서울 보유세...",
+          "link": "https://www.segye.com/newsView/20261129503491?OutUrl=naver",
+          "media": "세계일보",
+          "time_label": "스크랩 11.29 10:40",
+          "pub_timestamp": "2026-11-29T10:40:00+09:00"
+        },
+        {
+          "title": "공시가 오르면 내년 비강남·경기남부 보유세 부담 최대 2배",
+          "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82817",
+          "media": "NEWSFC",
+          "time_label": "스크랩 11.29 10:28",
+          "pub_timestamp": "2026-11-29T10:28:00+09:00"
+        },
+        {
+          "title": "종부세 완화에도 공시가 상승 땐 1주택 보유세 2배 육박",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888315",
+          "media": "HANSBIZ",
+          "time_label": "스크랩 11.29 10:04",
+          "pub_timestamp": "2026-11-29T10:04:00+09:00"
+        },
+        {
+          "title": "집값 뛰는 경기 남부, 내년 종부세 부담 우려…서울은 최대 2배 추산",
+          "link": "https://www.kyeonggi.com/article/20261129580036",
+          "media": "경기일보",
+          "time_label": "스크랩 11.29 09:43",
+          "pub_timestamp": "2026-11-29T09:43:00+09:00"
+        },
+        {
+          "title": "내년 공시가 오르면 보유세 최대 2배..원베일리 4544만원 추산",
+          "link": "https://www.fnnews.com/news/202611290823473368",
+          "media": "파이낸셜뉴스",
+          "time_label": "스크랩 11.29 08:39",
+          "pub_timestamp": "2026-11-29T08:39:00+09:00"
+        },
+        {
+          "title": "내년 공시가 오르면 보유세 최대 2배 뛴다…원베일리 84㎡ 4544만원",
+          "link": "https://biz.heraldcorp.com/article/10952689?ref=naver",
+          "media": "헤럴드경제",
+          "time_label": "스크랩 11.29 08:13",
+          "pub_timestamp": "2026-11-29T08:13:00+09:00"
         }
       ],
       "is_major": true,
@@ -31501,6 +32403,13 @@
           "media": "DOCTORSTIMES",
           "time_label": "스크랩 11.26 17:30",
           "pub_timestamp": "2026-11-26T17:30:00+09:00"
+        },
+        {
+          "title": "동탄 금강펜테리움 7차 84A 1가구 재공급…11월 30일 청약",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=413075",
+          "media": "VEGANNEWS",
+          "time_label": "스크랩 11.29 08:14",
+          "pub_timestamp": "2026-11-29T08:14:00+09:00"
         }
       ],
       "is_major": true,
