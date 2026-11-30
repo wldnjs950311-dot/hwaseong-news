@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026.11.30. 12:00",
+  "updated_at": "2026.11.30. 16:00",
   "scrap_period": "전일(11.29) 08:00 ~ 금일(11.30) 08:00",
   "yesterday_label": "11.29",
   "macro_pulse": {
     "report_date": "2026-11-30",
-    "article_count": 9,
-    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「교통·도시」(4건) 및 「특례시·자치」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+    "article_count": 12,
+    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「교통·도시」(4건) 및 「복지·안전」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
     "main_points": [
-      "- [삼표산업 화성공장·S&I센터서 제조공정 견학...] 총 25개 언론사 집중 보도 - 삼표산업 화성공장·S&I센터서 제조공정 견학 및 제품검사 실습 지원",
-      "- [화성시, 에너지 효율 개선 공사 추진 주택에...] 총 5개 언론사 집중 보도 - 화성시, 에너지 효율 개선 공사 추진 주택에 최대 1,000만 원 지원",
-      "- [화성특례시, 평생교육이용권 우수이용자 추가 모...] 총 3개 언론사 집중 보도 - 화성특례시, 평생교육이용권 우수이용자 추가 모집…총 414명",
-      "- [화성시, 녹색건축물 지원 접수…최대 1천만 원...] 총 3개 언론사 집중 보도 - 화성시, 녹색건축물 지원 접수…최대 1천만 원 지급"
+      "- [삼표산업 화성공장·S&I센터서 제조공정 견학...] 총 39개 언론사 집중 보도 - 삼표산업 화성공장·S&I센터서 제조공정 견학 및 제품검사 실습 지원",
+      "- [시흥·양주·화성·검단서 강남까지…광역버스 6개...] 총 11개 언론사 집중 보도 - 시흥·양주·화성·검단서 강남까지…광역버스 6개 노선 신설",
+      "- [화성시, 에너지 효율 개선 공사 추진 주택에...] 총 8개 언론사 집중 보도 - 화성시, 에너지 효율 개선 공사 추진 주택에 최대 1,000만 원 지원",
+      "- [화성특례시, 평생교육이용권 우수이용자 추가 모...] 총 5개 언론사 집중 보도 - 화성특례시, 평생교육이용권 우수이용자 추가 모집…총 414명"
     ],
     "risk_cautions": [],
     "summary_bullets": [
-      "화성특례시 출범과 민선8기 전략을 선도하는 「교통·도시」(4건) 및 「특례시·자치」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
-      "- [삼표산업 화성공장·S&I센터서 제조공정 견학...] 총 25개 언론사 집중 보도 - 삼표산업 화성공장·S&I센터서 제조공정 견학 및 제품검사 실습 지원",
-      "- [화성시, 에너지 효율 개선 공사 추진 주택에...] 총 5개 언론사 집중 보도 - 화성시, 에너지 효율 개선 공사 추진 주택에 최대 1,000만 원 지원"
+      "화성특례시 출범과 민선8기 전략을 선도하는 「교통·도시」(4건) 및 「복지·안전」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+      "- [삼표산업 화성공장·S&I센터서 제조공정 견학...] 총 39개 언론사 집중 보도 - 삼표산업 화성공장·S&I센터서 제조공정 견학 및 제품검사 실습 지원",
+      "- [시흥·양주·화성·검단서 강남까지…광역버스 6개...] 총 11개 언론사 집중 보도 - 시흥·양주·화성·검단서 강남까지…광역버스 6개 노선 신설"
     ],
     "theme_stats": [
       {
@@ -24,35 +24,35 @@
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
         "count": 8,
-        "ratio": 32
+        "ratio": 29
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 4,
-        "ratio": 16
+        "ratio": 14
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 3,
-        "ratio": 12
+        "count": 4,
+        "ratio": 14
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 4,
-        "ratio": 16
+        "count": 6,
+        "ratio": 21
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
         "count": 6,
-        "ratio": 24
+        "ratio": 21
       }
     ]
   },
@@ -60,21 +60,29 @@
     {
       "rank": 1,
       "keyword": "삼표산업 화성공장",
-      "count": 25,
+      "count": 39,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
       "summary": "삼표산업 화성공장·S&I센터서 제조공정 견학 및 제품검사 실습 지원"
     },
     {
       "rank": 2,
+      "keyword": "시흥 양주",
+      "count": 11,
+      "category": "POLICY",
+      "dept": "교통국 대중교통과",
+      "summary": "시흥·양주·화성·검단서 강남까지…광역버스 6개 노선 신설"
+    },
+    {
+      "rank": 3,
       "keyword": "불에 공장",
-      "count": 10,
+      "count": 11,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
       "summary": "불에 탄 공장 복구하다 또 화재…화성 금속용기 제조공장 전소"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "첨단 전자기기",
       "count": 10,
       "category": "POLICY",
@@ -82,34 +90,98 @@
       "summary": "화성시, 첨단 전자기기 악용 시험 부정행위 근절 나서"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "keyword": "에너지 효율",
-      "count": 5,
+      "count": 8,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
       "summary": "화성시, 에너지 효율 개선 공사 추진 주택에 최대 1,000만 원 지원"
-    },
-    {
-      "rank": 5,
-      "keyword": "평생교육이용권 우수이용자",
-      "count": 3,
-      "category": "POLICY",
-      "dept": "돌봄복지국 장애인복지과",
-      "summary": "화성특례시, 평생교육이용권 우수이용자 추가 모집…총 414명"
     }
   ],
   "stats": {
-    "total": 528,
-    "major_count": 278,
-    "live_count": 250,
-    "today_count": 9,
+    "total": 532,
+    "major_count": 279,
+    "live_count": 253,
+    "today_count": 12,
     "scrap_count": 16,
-    "yesterday_count": 0,
-    "policy": 358,
+    "yesterday_count": 1,
+    "policy": 362,
     "culture": 121,
     "risk": 49
   },
   "articles": [
+    {
+      "title": "\"이웃 사랑이 깃든 다정한 손길\"… 화성시립 화성시아름장애인보호작업...",
+      "link": "https://www.welfarenews.net/news/articleView.html?idxno=213169",
+      "originallink": "https://www.welfarenews.net/news/articleView.html?idxno=213169",
+      "media": "WELFARENEWS",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 14:36",
+      "pub_timestamp": "2026-11-30T14:36:00+09:00",
+      "bullets": [
+        "- \"이웃 사랑이 깃든 다정한 손길\"… 화성시립 화성시아름장애인보호작업...",
+        "- 장애인신문·웰페어뉴스=양원준 기자 | 화성시립 화성시아름장애인보호작업장 동탄점(원장 이종성)은 지역사회 소외이웃을 향한 나눔을 행동으로 적극 실천하는 신동탄지구촌교회 동탄2지구 3...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.welfarenews.net/news/photo/202611/213169_313971_262.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성시가족센터, 중년기 부부교실 '리마인드 데이' 성료…부부친밀감과...",
+      "link": "https://www.lecturernews.com/news/articleView.html?idxno=214750",
+      "originallink": "https://www.lecturernews.com/news/articleView.html?idxno=214750",
+      "media": "한국강사신문",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "CULTURE_ECO",
+      "theme": "문화관광 · 해양생태 브랜드",
+      "theme_short": "문화·관광",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 13:40",
+      "pub_timestamp": "2026-11-30T13:40:00+09:00",
+      "bullets": [
+        "- 화성시가족센터, 중년기 부부교실 '리마인드 데이' 성료…부부친밀감과...",
+        "- [사진출처=화성시가족센터] [한국강사신문 한상형 기자] 화성시가족센터(센터장 박미경)는 지난 11월 28일 중년기 부부의 관계 회복과 가족 유대감 강화를 위한 부부교실 ‘리마인드 ...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.lecturernews.com/news/thumbnail/202611/214750_485526_1044_v150.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성시 성평등 정책, 공공기관 내부로 확장",
+      "link": "https://www.joongdo.co.kr/web/view.php?key=20261130010010304",
+      "originallink": "https://www.joongdo.co.kr/web/view.php?key=20261130010010304",
+      "media": "중도일보",
+      "category": "POLICY",
+      "department": "성평등가족국 저출생대응과",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 13:32",
+      "pub_timestamp": "2026-11-30T13:32:00+09:00",
+      "bullets": [
+        "- 화성시 성평등 정책, 공공기관 내부로 확장",
+        "- 여성친화도시·폭력 피해자 보호·경제활동 참여 확대 추진 중도일보(www.joongdo.co.kr), 무단전재 및 수집, 재배포 금지 대전 자운대에 들어설 국군사관학교의 창설을 맡을...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.joongdo.co.kr/mnt/images/file/2026y/11m/30d/2026113001002308500103041.jpg",
+      "telegram_sent": false
+    },
     {
       "title": "장안대 사회복지과, ‘사회복지사 선서식 및 화성특례시 정책 제안서 전...",
       "link": "https://www.gosiweek.com/article/1065579214899043",
@@ -167,6 +239,20 @@
           "media": "NEWSCLAIM",
           "time_label": "오늘 08:58",
           "pub_timestamp": "2026-11-30T08:58:00+09:00"
+        },
+        {
+          "title": "화성시, 평생교육이용권 '35만원＋35만원' 혜택…\"414명 모집\"",
+          "link": "https://www.newsis.com/view/NISX20261130_0003889141",
+          "media": "뉴시스",
+          "time_label": "오늘 15:41",
+          "pub_timestamp": "2026-11-30T15:41:00+09:00"
+        },
+        {
+          "title": "화성특례시, 평생교육이용권 우수이용자 414명 추가 모집",
+          "link": "http://www.metroseoul.co.kr/article/20261130500358",
+          "media": "서울신문",
+          "time_label": "오늘 15:38",
+          "pub_timestamp": "2026-11-30T15:38:00+09:00"
         }
       ],
       "is_major": true,
@@ -360,6 +446,104 @@
           "media": "로이슈",
           "time_label": "11.27 19:18",
           "pub_timestamp": "2026-11-27T19:18:00+09:00"
+        },
+        {
+          "title": "삼표산업, 한국표준협회와 레미콘 KS인증심사원 역량 강화",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089483",
+          "media": "SHINAILBO",
+          "time_label": "오늘 15:26",
+          "pub_timestamp": "2026-11-30T15:26:00+09:00"
+        },
+        {
+          "title": "삼표산업, ‘KS인증심사원 양성과정 심화교육’지원",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301341423450213",
+          "media": "DNEWS",
+          "time_label": "오늘 15:20",
+          "pub_timestamp": "2026-11-30T15:20:00+09:00"
+        },
+        {
+          "title": "삼표산업, 한국표준협회와 레미콘 분야 KS인증심사원 실무 역량 높인다",
+          "link": "https://www.pressian.com/pages/articles/2026113011585604062?utm_source=naver&utm_medium=search",
+          "media": "프레시안",
+          "time_label": "오늘 15:20",
+          "pub_timestamp": "2026-11-30T15:20:00+09:00"
+        },
+        {
+          "title": "삼표산업, 레미콘 품질관리 노하우 KS인증심사원과 공유",
+          "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215037",
+          "media": "THEFIRSTMEDIA",
+          "time_label": "오늘 15:17",
+          "pub_timestamp": "2026-11-30T15:17:00+09:00"
+        },
+        {
+          "title": "삼표산업, 한국표준협회와 KS인증심사원 역량 강화",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888622",
+          "media": "HANSBIZ",
+          "time_label": "오늘 14:58",
+          "pub_timestamp": "2026-11-30T14:58:00+09:00"
+        },
+        {
+          "title": "삼표산업, 레미콘 분야 ‘KS인증심사원’ 현장교육 지원",
+          "link": "https://www.joongang.co.kr/article/25483181",
+          "media": "중앙일보",
+          "time_label": "오늘 14:44",
+          "pub_timestamp": "2026-11-30T14:44:00+09:00"
+        },
+        {
+          "title": "삼표산업, 화성공장·S&I센터서 'KS인증심사원 양성과정 심화교육' 지원",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498475",
+          "media": "이뉴스투데이",
+          "time_label": "오늘 14:36",
+          "pub_timestamp": "2026-11-30T14:36:00+09:00"
+        },
+        {
+          "title": "삼표산업, 한국표준협회와 'KS인증심사원' 실무역량 강화",
+          "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=214924",
+          "media": "100SSD",
+          "time_label": "오늘 14:30",
+          "pub_timestamp": "2026-11-30T14:30:00+09:00"
+        },
+        {
+          "title": "[산업 레이더] 삼표산업·태광산업·삼성생명공익재단, 미래가치 강화…...",
+          "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203807",
+          "media": "THEVALUENEWS",
+          "time_label": "오늘 13:40",
+          "pub_timestamp": "2026-11-30T13:40:00+09:00"
+        },
+        {
+          "title": "삼표산업, 레미콘 생산·시험검사 현장 공개…KS인증심사 기술교육 지원",
+          "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141059",
+          "media": "E-SCIENCE",
+          "time_label": "오늘 12:16",
+          "pub_timestamp": "2026-11-30T12:16:00+09:00"
+        },
+        {
+          "title": "삼표산업, 한국표준협회와 레미콘 분야 KS인증심사원 실무 역량 끌어올...",
+          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888893",
+          "media": "GETNEWS",
+          "time_label": "오늘 11:40",
+          "pub_timestamp": "2026-11-30T11:40:00+09:00"
+        },
+        {
+          "title": "삼표산업, KS인증심사원 대상 레미콘 제조·품질관리 실무교육 지원",
+          "link": "https://www.gokorea.kr/news/articleView.html?idxno=887617",
+          "media": "GOKOREA",
+          "time_label": "오늘 11:28",
+          "pub_timestamp": "2026-11-30T11:28:00+09:00"
+        },
+        {
+          "title": "삼표산업, KS 심사원에 레미콘 생산·품질관리 현장 공개",
+          "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108265",
+          "media": "DISCOVERYNEWS",
+          "time_label": "오늘 11:10",
+          "pub_timestamp": "2026-11-30T11:10:00+09:00"
+        },
+        {
+          "title": "삼표산업, 레미콘 관련 한국표준협회 'KS인증심사원 양성과정 심화교육...",
+          "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108373",
+          "media": "WOMENTIMES",
+          "time_label": "오늘 10:58",
+          "pub_timestamp": "2026-11-30T10:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -409,8 +593,79 @@
         "- 경기 시흥·양주·화성 및 인천 검단·계양 준공영제…경기 평택 민영제 [서울=뉴시스] 서울 중구 명동 인근 버스정류장에서 시민들이 광역버스를 기다리고 있다. [email protec...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "경기·인천~서울 잇는 광역버스 6개 노선 신설…내년부터 운행",
+          "link": "https://www.donga.com/news/Economy/article/all/20261130/135115494/1",
+          "media": "동아일보",
+          "time_label": "오늘 15:48",
+          "pub_timestamp": "2026-11-30T15:48:00+09:00"
+        },
+        {
+          "title": "진석범 민주당 화성시을 지역위원장, 동탄~강남 광역버스 노선 신설 환...",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089466",
+          "media": "SHINAILBO",
+          "time_label": "오늘 15:24",
+          "pub_timestamp": "2026-11-30T15:24:00+09:00"
+        },
+        {
+          "title": "전용기 의원, 동탄~강남 광역버스 노선 신설 확정 환영",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089473",
+          "media": "SHINAILBO",
+          "time_label": "오늘 15:18",
+          "pub_timestamp": "2026-11-30T15:18:00+09:00"
+        },
+        {
+          "title": "동탄~강남 광역버스 노선 신설 확정...진석범 위원장 \"후속 절차도 꼼꼼...",
+          "link": "https://www.kmaeil.com/news/articleView.html?idxno=660373",
+          "media": "KMAEIL",
+          "time_label": "오늘 15:12",
+          "pub_timestamp": "2026-11-30T15:12:00+09:00"
+        },
+        {
+          "title": "화성 동탄구 신동·영천동에도 강남행 광역버스 달린다",
+          "link": "https://www.newsis.com/view/NISX20261130_0003889047",
+          "media": "뉴시스",
+          "time_label": "오늘 15:05",
+          "pub_timestamp": "2026-11-30T15:05:00+09:00"
+        },
+        {
+          "title": "[뉴스워커_전용기 의원] 동탄서 강남 가는 광역버스 늘어난다…10대 투...",
+          "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516950",
+          "media": "NEWSWORKER",
+          "time_label": "오늘 14:52",
+          "pub_timestamp": "2026-11-30T14:52:00+09:00"
+        },
+        {
+          "title": "화성 동탄~강남 광역버스 새 노선 확정",
+          "link": "https://www.sentv.co.kr/article/view/sentv202611300107",
+          "media": "SENTV",
+          "time_label": "오늘 14:10",
+          "pub_timestamp": "2026-11-30T14:10:00+09:00"
+        },
+        {
+          "title": "전용기 “동탄·영천동발 강남행 광역버스 확정”…신청 6개월 만에 결...",
+          "link": "https://www.kyeonggi.com/article/20261130580325",
+          "media": "경기일보",
+          "time_label": "오늘 12:27",
+          "pub_timestamp": "2026-11-30T12:27:00+09:00"
+        },
+        {
+          "title": "동탄~강남 광역버스 신설 확정…전용기 \"주민 목소리가 만든 노선\"",
+          "link": "https://www.betanews.net/article/view/beta202611300094",
+          "media": "베타뉴스",
+          "time_label": "오늘 12:26",
+          "pub_timestamp": "2026-11-30T12:26:00+09:00"
+        },
+        {
+          "title": "경기·인천~서울 광역버스 6개 노선 신설",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289586",
+          "media": "TOPSTARNEWS",
+          "time_label": "오늘 12:14",
+          "pub_timestamp": "2026-11-30T12:14:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://img1.newsis.com/2023/04/19/NISI20230419_0019859349_web.jpg",
       "telegram_sent": false
     },
@@ -461,6 +716,27 @@
           "media": "NEWSCLAIM",
           "time_label": "오늘 08:58",
           "pub_timestamp": "2026-11-30T08:58:00+09:00"
+        },
+        {
+          "title": "화성시, 노후 주택 에너지 성능 개선 공사비 지원 확대",
+          "link": "https://www.newspim.com/news/view/20261130000950",
+          "media": "뉴스핌",
+          "time_label": "오늘 14:56",
+          "pub_timestamp": "2026-11-30T14:56:00+09:00"
+        },
+        {
+          "title": "화성특례시, 노후주택 에너지 개선에 최대 1000만원 지원",
+          "link": "http://www.metroseoul.co.kr/article/20261130500350",
+          "media": "서울신문",
+          "time_label": "오늘 14:38",
+          "pub_timestamp": "2026-11-30T14:38:00+09:00"
+        },
+        {
+          "title": "[경기] 화성시, 노후 주택 에너지 개선 최대 1천만 원 지원",
+          "link": "https://www.ytn.co.kr/_ln/0115_202611301230071547",
+          "media": "YTN",
+          "time_label": "오늘 12:30",
+          "pub_timestamp": "2026-11-30T12:30:00+09:00"
         }
       ],
       "is_major": true,
@@ -548,6 +824,20 @@
           "media": "스포츠서울",
           "time_label": "오늘 08:33",
           "pub_timestamp": "2026-11-30T08:33:00+09:00"
+        },
+        {
+          "title": "화성특례시, 녹색건축물 조성 지원사업 신청 접수",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042578",
+          "media": "기호일보",
+          "time_label": "오늘 14:40",
+          "pub_timestamp": "2026-11-30T14:40:00+09:00"
+        },
+        {
+          "title": "화성특례시,녹색건축물 지원 확대…최대 1천만 원",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=288243",
+          "media": "PAXETV",
+          "time_label": "오늘 14:02",
+          "pub_timestamp": "2026-11-30T14:02:00+09:00"
         }
       ],
       "is_major": true,
@@ -660,6 +950,13 @@
           "media": "연합뉴스TV",
           "time_label": "스크랩 11.30 05:28",
           "pub_timestamp": "2026-11-30T05:28:00+09:00"
+        },
+        {
+          "title": "화성 마도면 금속용기 제조공장서 또 불…5명 대피",
+          "link": "https://news.skbroadband.com/news/articleView.html?idxno=244508",
+          "media": "SKBROADBAND",
+          "time_label": "오늘 14:20",
+          "pub_timestamp": "2026-11-30T14:20:00+09:00"
         }
       ],
       "is_major": true,
@@ -699,6 +996,13 @@
           "media": "서울신문",
           "time_label": "오늘 10:08",
           "pub_timestamp": "2026-11-30T10:08:00+09:00"
+        },
+        {
+          "title": "화성시농업기술센터, '농촌자원사업 경진대회' 최우수상",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921734",
+          "media": "경기일보",
+          "time_label": "오늘 14:08",
+          "pub_timestamp": "2026-11-30T14:08:00+09:00"
         }
       ],
       "is_major": true,
@@ -1087,6 +1391,30 @@
       "related_articles": [],
       "is_major": false,
       "image_url": "https://www.vegannews.co.kr/data/photos/20261148/art_17959217720452_ddf851.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "서울 매수심리 '연중 최저'… 외곽지역 상승했지만 관망 확산",
+      "link": "https://www.mt.co.kr/estate/2026/11/29/2026112716524393110",
+      "originallink": "https://www.mt.co.kr/estate/2026/11/29/2026112716524393110",
+      "media": "머니투데이",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 05:30",
+      "pub_timestamp": "2026-11-29T05:30:00+09:00",
+      "bullets": [
+        "- 서울 매수심리 '연중 최저'… 외곽지역 상승했지만 관망 확산",
+        "- /사진=KB부동산 서울 아파트값 상승률이 소폭 증가한 가운데 강남3구와 외곽지역의 희비가 엇갈렸다. 강남3구는 하락세를 이어간 반면 중랑·도봉·성북구 등 외곽지역은 상대적으로 높은 상승률을 기록했다. 다만 외곽지역에...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=932,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026112716524393110_1.jpg",
       "telegram_sent": false
     },
     {
@@ -2097,6 +2425,13 @@
           "media": "CNBIZM",
           "time_label": "오늘 09:14",
           "pub_timestamp": "2026-11-30T09:14:00+09:00"
+        },
+        {
+          "title": "서울옥션, 12월 2일 화성시 작가 10명 ‘작품 60점’ 경매",
+          "link": "https://www.joongang.co.kr/article/25483208",
+          "media": "중앙일보",
+          "time_label": "오늘 15:35",
+          "pub_timestamp": "2026-11-30T15:35:00+09:00"
         }
       ],
       "is_major": true,
@@ -16632,6 +16967,13 @@
           "media": "브레이크뉴스",
           "time_label": "오늘 14:42",
           "pub_timestamp": "2026-11-19T14:42:00+09:00"
+        },
+        {
+          "title": "화성시의회, 경기도남부권 의장협의회 정례회 개최…연대와 협력 강조",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/11/30/2026113050282.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 15:02",
+          "pub_timestamp": "2026-11-30T15:02:00+09:00"
         }
       ],
       "is_major": true,
@@ -23518,6 +23860,13 @@
           "media": "파이낸셜뉴스",
           "time_label": "스크랩 11.29 13:23",
           "pub_timestamp": "2026-11-29T13:23:00+09:00"
+        },
+        {
+          "title": "민간서 시작한 '사회성과 보상' 정부·해외로 확산…사회적가치연구원...",
+          "link": "https://www.eroun.net/news/articleView.html?idxno=96945",
+          "media": "EROUN",
+          "time_label": "오늘 14:16",
+          "pub_timestamp": "2026-11-30T14:16:00+09:00"
         }
       ],
       "is_major": true,
@@ -26009,6 +26358,13 @@
           "media": "기호일보",
           "time_label": "스크랩 11.26 17:02",
           "pub_timestamp": "2026-11-26T17:02:00+09:00"
+        },
+        {
+          "title": "김미경 수원시의회 의장, 지방의회법 제정 위한 공동 대응 강조",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921798",
+          "media": "경기일보",
+          "time_label": "오늘 15:58",
+          "pub_timestamp": "2026-11-30T15:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -29304,6 +29660,13 @@
           "media": "동아일보",
           "time_label": "스크랩 11.30 00:31",
           "pub_timestamp": "2026-11-30T00:31:00+09:00"
+        },
+        {
+          "title": "서울보다 가팔랐던 경기 집값⋯분당 고가주택 보유세 80% 뛴다",
+          "link": "https://www.etoday.co.kr/news/view/2654793",
+          "media": "ETODAY",
+          "time_label": "오늘 15:30",
+          "pub_timestamp": "2026-11-30T15:30:00+09:00"
         }
       ],
       "is_major": true,
@@ -33045,6 +33408,13 @@
           "media": "FPN119",
           "time_label": "오늘 09:10",
           "pub_timestamp": "2026-11-30T09:10:00+09:00"
+        },
+        {
+          "title": "4가구 떴다…'동탄신도시 금강펜테리움 7차' 줍줍, 분양가는?",
+          "link": "https://www.wikitree.co.kr/articles/1178988",
+          "media": "위키트리",
+          "time_label": "오늘 13:34",
+          "pub_timestamp": "2026-11-30T13:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -36994,6 +37364,13 @@
           "media": "경기일보",
           "time_label": "오늘 15:46",
           "pub_timestamp": "2026-11-09T15:46:00+09:00"
+        },
+        {
+          "title": "화성시의회, 경기남부권 의정협력 이끈다",
+          "link": "https://www.viva100.com/article/20261130501110",
+          "media": "VIVA100",
+          "time_label": "오늘 15:30",
+          "pub_timestamp": "2026-11-30T15:30:00+09:00"
         }
       ],
       "is_major": true,
