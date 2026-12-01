@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026.12.01. 12:00",
+  "updated_at": "2026.12.01. 16:00",
   "scrap_period": "전일(11.30) 08:00 ~ 금일(12.01) 08:00",
   "yesterday_label": "11.30",
   "macro_pulse": {
     "report_date": "2026-12-01",
-    "article_count": 4,
-    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(2건) 및 「특례시·자치」(2건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+    "article_count": 10,
+    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(6건) 및 「특례시·자치」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
     "main_points": [
-      "- [우성 래핑찰리, 화성시유기동물보호센터서 '홈커...] 총 8개 언론사 집중 보도 - 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
+      "- [우성 래핑찰리, 화성시유기동물보호센터서 '홈커...] 총 10개 언론사 집중 보도 - 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
+      "- [골프존, 무인 골프연습장 가맹사업···화성에...] 총 9개 언론사 집중 보도 - 골프존, 무인 골프연습장 가맹사업···화성에 첫 매장",
       "- [화성 중소기업, 동남아 시장서 81만6000달...] 총 8개 언론사 집중 보도 - 화성 중소기업, 동남아 시장서 81만6000달러 성과",
-      "- [화성특례시, 재생에너지 융복합지원사업 3년 연...] 총 4개 언론사 집중 보도 - 화성특례시, 재생에너지 융복합지원사업 3년 연속 A등급 국비 13억 원 확...",
-      "- [배현경 화성시의회 기획행정위원장 \"시민 세금,...] 여론조사에 강한 신문- 천지일보 보도 - [인터뷰] 배현경 화성시의회 기획행정위원장 \"시민 세금, 일상 변화로 돌..."
+      "- [화성푸드통합지원센터, 인권경영 인증 첫 획득…...] 총 5개 언론사 집중 보도 - 화성푸드통합지원센터, 인권경영 인증 첫 획득…“사회적 책임 강화”"
     ],
     "risk_cautions": [],
     "summary_bullets": [
-      "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(2건) 및 「특례시·자치」(2건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
-      "- [우성 래핑찰리, 화성시유기동물보호센터서 '홈커...] 총 8개 언론사 집중 보도 - 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
-      "- [화성 중소기업, 동남아 시장서 81만6000달...] 총 8개 언론사 집중 보도 - 화성 중소기업, 동남아 시장서 81만6000달러 성과"
+      "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(6건) 및 「특례시·자치」(3건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+      "- [우성 래핑찰리, 화성시유기동물보호센터서 '홈커...] 총 10개 언론사 집중 보도 - 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
+      "- [골프존, 무인 골프연습장 가맹사업···화성에...] 총 9개 언론사 집중 보도 - 골프존, 무인 골프연습장 가맹사업···화성에 첫 매장"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 3,
-        "ratio": 16
+        "count": 8,
+        "ratio": 31
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 4,
-        "ratio": 21
+        "ratio": 15
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
         "count": 2,
-        "ratio": 11
+        "ratio": 8
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 4,
-        "ratio": 21
+        "count": 5,
+        "ratio": 19
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 6,
-        "ratio": 32
+        "count": 7,
+        "ratio": 27
       }
     ]
   },
@@ -60,7 +60,7 @@
     {
       "rank": 1,
       "keyword": "삼표산업 화성공장",
-      "count": 45,
+      "count": 47,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
       "summary": "삼표산업 화성공장·S&I센터서 제조공정 견학 및 제품검사 실습 지원"
@@ -68,7 +68,7 @@
     {
       "rank": 2,
       "keyword": "시흥 양주",
-      "count": 27,
+      "count": 33,
       "category": "POLICY",
       "dept": "교통국 대중교통과",
       "summary": "시흥·양주·화성·검단서 강남까지…광역버스 6개 노선 신설"
@@ -84,7 +84,7 @@
     {
       "rank": 4,
       "keyword": "서해 낙조",
-      "count": 10,
+      "count": 11,
       "category": "POLICY",
       "dept": "농정해양국 해양수산과",
       "summary": "서해 낙조 명소 화성 궁평항 북방파제등대[12월 등대]"
@@ -92,24 +92,283 @@
     {
       "rank": 5,
       "keyword": "홈커밍데이",
-      "count": 8,
+      "count": 10,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
       "summary": "우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입..."
     }
   ],
   "stats": {
-    "total": 543,
-    "major_count": 285,
-    "live_count": 258,
-    "today_count": 2,
-    "scrap_count": 17,
+    "total": 550,
+    "major_count": 288,
+    "live_count": 262,
+    "today_count": 8,
+    "scrap_count": 18,
     "yesterday_count": 2,
-    "policy": 373,
+    "policy": 380,
     "culture": 121,
     "risk": 49
   },
   "articles": [
+    {
+      "title": "화성푸드통합지원센터, 인권경영 인증 첫 획득…“사회적 책임 강화”",
+      "link": "https://www.munhwa.com/article/11635461?ref=naver",
+      "originallink": "https://www.munhwa.com/article/11635461?ref=naver",
+      "media": "문화일보",
+      "category": "POLICY",
+      "department": "자치행정국 자치분권과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 15:58",
+      "pub_timestamp": "2026-12-01T15:58:00+09:00",
+      "bullets": [
+        "- 화성푸드통합지원센터, 인권경영 인증 첫 획득…“사회적 책임 강화”",
+        "- 화성푸드통합지원센터가 기관 최초로 ‘인권경영시스템(HRMS)’ 인증을 획득했다. 임직원과 시민 등 이해관계자의 권익을 보호하는 경영체계를 강화하겠다는 취지다. 1일 중소벤처기업인증...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "화성푸드통합지원센터, 인권경영 인증 첫 획득",
+          "link": "https://www.livesnews.com/news/article.html?no=66549",
+          "media": "LIVESNEWS",
+          "time_label": "오늘 15:56",
+          "pub_timestamp": "2026-12-01T15:56:00+09:00"
+        },
+        {
+          "title": "중소벤처기업인증원 \"화성푸드통합지원센터 '인권경영시스템 인증' 최초...",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=730163",
+          "media": "CSTIMES",
+          "time_label": "오늘 15:28",
+          "pub_timestamp": "2026-12-01T15:28:00+09:00"
+        },
+        {
+          "title": "KOSRE \"화성푸드통합지원센터, 기관 최초 인권경영시스템 인증\"",
+          "link": "https://www.g-enews.com/view.php?ud=202612011514543414ea13369bfa_1",
+          "media": "G-ENEWS",
+          "time_label": "오늘 15:18",
+          "pub_timestamp": "2026-12-01T15:18:00+09:00"
+        },
+        {
+          "title": "화성푸드통합지원센터, '인권경영시스템(HRMS) 인증' 최초 획득",
+          "link": "https://www.etnews.com/20261201000330",
+          "media": "전자신문",
+          "time_label": "오늘 14:52",
+          "pub_timestamp": "2026-12-01T14:52:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://wimg.munhwa.com/news/cms/2026/12/01/news-p.v1.20261201.e2fa3e0689db41c49a1215777639dc3a_R.png",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성시 \"우주항공 육성\"…이노스페이스 '시험 비행' 성공",
+      "link": "https://www.newsis.com/view/NISX20261201_0003890865",
+      "originallink": "https://www.newsis.com/view/NISX20261201_0003890865",
+      "media": "뉴시스",
+      "category": "POLICY",
+      "department": "기업투자실 첨단산업과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 15:16",
+      "pub_timestamp": "2026-12-01T15:16:00+09:00",
+      "bullets": [
+        "- 화성시 \"우주항공 육성\"…이노스페이스 '시험 비행' 성공",
+        "- 준궤도 로켓 '세빛' 브라질서 후속 시험비행 [화성=뉴시스] 경기 화성시 우주항공산업 추진단 참여 기업인 이노스페이스의 다목적 준궤도 로켓 '세빛'이 푸른 하늘을 향해 성공적으로 ...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://img1.newsis.com/2026/12/01/NISI20261201_0002307392_web.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "원주시민 자원순환 견학 3회…화성 수퍼빈·강동구자원센터 방문",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=414492",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=414492",
+      "media": "VEGANNEWS",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 15:02",
+      "pub_timestamp": "2026-12-01T15:02:00+09:00",
+      "bullets": [
+        "- 원주시민 자원순환 견학 3회…화성 수퍼빈·강동구자원센터 방문",
+        "- 원주시민을 대상으로 자원순환시설 무료 견학이 12월 세 차례 열린다. 원주시여성단체협의회가 주관하며, 화성의 재활용 자원 회수 현장과 서울 강동구의 자원순환시설을 둘러보는 일정이다...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "원주시여성단체협의회, 자원순환 우수시설 견학",
+          "link": "https://www.yna.co.kr/view/AKR20261201081200062?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "오늘 10:58",
+          "pub_timestamp": "2026-12-01T10:58:00+09:00"
+        },
+        {
+          "title": "원주시여성단체협의회, 원주시민 쓰레기 감량화 교육 실시",
+          "link": "https://www.kado.net/news/articleView.html?idxno=2088391",
+          "media": "KADO",
+          "time_label": "오늘 10:25",
+          "pub_timestamp": "2026-12-01T10:25:00+09:00"
+        },
+        {
+          "title": "원주시여성단체협의회, 쓰레기 감량 견학 참가자 모집",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=731473",
+          "media": "NEWSTNT",
+          "time_label": "오늘 09:42",
+          "pub_timestamp": "2026-12-01T09:42:00+09:00"
+        },
+        {
+          "title": "원주시여성단체협의회, 쓰레기감량화사업 ‘현장 견학 참가자’ 모집",
+          "link": "https://www.sportsseoul.com/news/read/1653329?ref=naver",
+          "media": "스포츠서울",
+          "time_label": "스크랩 12.01 07:21",
+          "pub_timestamp": "2026-12-01T07:21:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://www.vegannews.co.kr/data/photos/20261249/art_17961048227431_40aa0b.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성시노사민정협의회, 지역 노사민정 협력 성과 공유…상생 노동문화...",
+      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=402180",
+      "originallink": "https://www.fntoday.co.kr/news/articleView.html?idxno=402180",
+      "media": "파이낸스투데이",
+      "category": "POLICY",
+      "department": "AI스마트전략실",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 14:58",
+      "pub_timestamp": "2026-12-01T14:58:00+09:00",
+      "bullets": [
+        "- 화성시노사민정협의회, 지역 노사민정 협력 성과 공유…상생 노동문화...",
+        "- 정명근 화성특례시장이 ‘상생으로 하나 되는 노사민정 콘퍼런스’에서 참석자들에게 인사말을 하고 있다. / 화성시청 제공 화성시노사민정협의회가 한 해 동안 추진한 사업 성과를 공유하고...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.fntoday.co.kr/news/thumbnail/202612/402180_326191_5643_v150.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "가을 정취 가득한 화성, 자연 속에서 만나는 가볼 만한 곳",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=566003",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=566003",
+      "media": "JOONGANGENEWS",
+      "category": "POLICY",
+      "department": "농정해양국 해양수산과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 13:20",
+      "pub_timestamp": "2026-12-01T13:20:00+09:00",
+      "bullets": [
+        "- 가을 정취 가득한 화성, 자연 속에서 만나는 가볼 만한 곳",
+        "- 봉담호수공원 [사진=한국관광공사] [중앙이코노미뉴스 이영선] 경기도 서남부에 위치한 화성시는 서해의 푸른 바다와 다채로운 자연 경관이 어우러진 도시다. 바닷길이 열리는 섬부터 고요...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.joongangenews.com/news/photo/202611/566003_373862_5557.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "골프존, 무인 골프연습장 가맹사업···화성에 첫 매장",
+      "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211068",
+      "originallink": "https://www.datasom.co.kr/news/articleView.html?idxno=211068",
+      "media": "데이터솜",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 12:52",
+      "pub_timestamp": "2026-12-01T12:52:00+09:00",
+      "bullets": [
+        "- 골프존, 무인 골프연습장 가맹사업···화성에 첫 매장",
+        "- 앱 예약·결제와 원격 시설 관리 기능 도입 전용 장비로 스윙 분석...레슨 프로 연결 서비스도 운영 골프존이 새롭게 론칭한 24시간 무인 골프연습장 가맹사업 브랜드 '골프존레인지'...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "골프존, '24시간 무인' 가맹사업 시동…'골프존레인지' 1호점 오픈",
+          "link": "https://www.news1.kr/industry/sb-founded/6371711",
+          "media": "뉴스1",
+          "time_label": "오늘 11:07",
+          "pub_timestamp": "2026-12-01T11:07:00+09:00"
+        },
+        {
+          "title": "골프존, 24시간 무인 골프연습장 가맹 브랜드 '골프존레인지' 출시",
+          "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370970",
+          "media": "FTODAY",
+          "time_label": "오늘 10:46",
+          "pub_timestamp": "2026-12-01T10:46:00+09:00"
+        },
+        {
+          "title": "골프연습장도 무인화 시대…골프존, '골프존레인지' 론칭",
+          "link": "https://www.starnewskorea.com/business-life/2026/12/01/2026120110151825992",
+          "media": "STARNEWSKOREA",
+          "time_label": "오늘 10:16",
+          "pub_timestamp": "2026-12-01T10:16:00+09:00"
+        },
+        {
+          "title": "골프존, 24시간 무인 연습장 '골프존레인지' 1호점 문열어",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02364886645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "media": "이데일리",
+          "time_label": "오늘 10:09",
+          "pub_timestamp": "2026-12-01T10:09:00+09:00"
+        },
+        {
+          "title": "골프존, 스크린골프 넘어 24시간 무인 골프연습장 사업 진출",
+          "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215205",
+          "media": "THEFIRSTMEDIA",
+          "time_label": "오늘 10:08",
+          "pub_timestamp": "2026-12-01T10:08:00+09:00"
+        },
+        {
+          "title": "골프존, 24시간 무인 골프연습장 시장 진출 … '골프존레인지' 1호점 개...",
+          "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92941",
+          "media": "WORKTODAY",
+          "time_label": "오늘 10:00",
+          "pub_timestamp": "2026-12-01T10:00:00+09:00"
+        },
+        {
+          "title": "골프존, 24시간 무인 연습장 ‘골프존레인지’ 론칭",
+          "link": "https://biz.heraldcorp.com/article/10954755?ref=naver",
+          "media": "헤럴드경제",
+          "time_label": "오늘 09:22",
+          "pub_timestamp": "2026-12-01T09:22:00+09:00"
+        },
+        {
+          "title": "연습장·레슨 프로 따로 고른다...골프존, 무인 매장으로 가맹사업 확대",
+          "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273732",
+          "media": "ASIAA",
+          "time_label": "오늘 09:14",
+          "pub_timestamp": "2026-12-01T09:14:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://cdn.datasom.co.kr/news/thumbnail/202612/211068_40459_4947_v150.jpg",
+      "telegram_sent": true
+    },
     {
       "title": "우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
       "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108394",
@@ -178,6 +437,20 @@
           "media": "비욘드포스트",
           "time_label": "오늘 08:04",
           "pub_timestamp": "2026-12-01T08:04:00+09:00"
+        },
+        {
+          "title": "화성서부경찰서, 어린이보호구역 교통안전 캠페인 실시",
+          "link": "https://sports.donga.com/region/article/all/20261201/135122347/1",
+          "media": "동아일보",
+          "time_label": "오늘 14:56",
+          "pub_timestamp": "2026-12-01T14:56:00+09:00"
+        },
+        {
+          "title": "우성 '래핑찰리', 화성시유기동물보호센터서 '홈커밍데이' 캠페인 진행",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=730121",
+          "media": "CSTIMES",
+          "time_label": "오늘 14:14",
+          "pub_timestamp": "2026-12-01T14:14:00+09:00"
         }
       ],
       "is_major": true,
@@ -422,6 +695,30 @@
       "related_articles": [],
       "is_major": false,
       "image_url": "https://cdn.welfarenews.net/news/photo/202611/213169_313971_262.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "딸기 수확하는 분주한 손길",
+      "link": "https://www.yna.co.kr/view/PYH20261130121400061?input=1196m",
+      "originallink": "https://www.yna.co.kr/view/PYH20261130121400061?input=1196m",
+      "media": "연합뉴스",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 11.30 13:43",
+      "pub_timestamp": "2026-11-30T13:43:00+09:00",
+      "bullets": [
+        "- 딸기 수확하는 분주한 손길",
+        "- 홍기원 기자 구독 구독중 이전 다음 이미지 확대 (화성=연합뉴스) 홍기원 기자 = 30일 경기도 화성시 향남읍 늘푸른 딸기농원에서 관계자가 딸기를 수확하고 있다. 2026.11.30 xanadu@yna.co.kr 제...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://img4.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113012140006100_P4.jpg",
       "telegram_sent": false
     },
     {
@@ -883,6 +1180,20 @@
           "media": "NICEECONOMY",
           "time_label": "스크랩 11.30 16:22",
           "pub_timestamp": "2026-11-30T16:22:00+09:00"
+        },
+        {
+          "title": "삼표산업, KS인증심사원 대상 레미콘 품질관리 현장교육 지원",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=329325",
+          "media": "THEPUBLIC",
+          "time_label": "오늘 15:22",
+          "pub_timestamp": "2026-12-01T15:22:00+09:00"
+        },
+        {
+          "title": "삼표산업, 한국표준협회 KS인증심사원 양성과정 현장 실습 지원",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026120113300687402058691f86_30",
+          "media": "비욘드포스트",
+          "time_label": "오늘 13:32",
+          "pub_timestamp": "2026-12-01T13:32:00+09:00"
         }
       ],
       "is_major": true,
@@ -971,6 +1282,13 @@
           "media": "이데일리",
           "time_label": "스크랩 11.30 11:01",
           "pub_timestamp": "2026-11-30T11:01:00+09:00"
+        },
+        {
+          "title": "12월은 역시 '굴'의 계절…이달의 어촌 여행지는 거제 계도·제주 법환 ...",
+          "link": "https://www.mt.co.kr/economy/2026/12/01/2026120100193276392",
+          "media": "머니투데이",
+          "time_label": "스크랩 12.01 05:10",
+          "pub_timestamp": "2026-12-01T05:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -1178,6 +1496,48 @@
           "media": "KPINEWS",
           "time_label": "오늘 08:29",
           "pub_timestamp": "2026-12-01T08:29:00+09:00"
+        },
+        {
+          "title": "동탄·배곧 신도시서 강남 출퇴근길 빨라진다",
+          "link": "https://www.donga.com/news/Society/article/all/20261201/135121810/1",
+          "media": "동아일보",
+          "time_label": "오늘 15:41",
+          "pub_timestamp": "2026-12-01T15:41:00+09:00"
+        },
+        {
+          "title": "화성 동탄 신동 주민들 강남 출퇴근길 숨통…하루 40회 버스 달린다",
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196617",
+          "media": "HANKOOKI",
+          "time_label": "오늘 15:32",
+          "pub_timestamp": "2026-12-01T15:32:00+09:00"
+        },
+        {
+          "title": "화성동탄-서울 강남역 광역버스 신설",
+          "link": "https://www.dt.co.kr/article/12098261?ref=naver",
+          "media": "디지털타임스",
+          "time_label": "오늘 15:13",
+          "pub_timestamp": "2026-12-01T15:13:00+09:00"
+        },
+        {
+          "title": "화성시 동탄호수공원서 서울 신논현역과 강남역 향하는 광역버스 신설 ...",
+          "link": "https://www.newspim.com/news/view/20261201000880",
+          "media": "뉴스핌",
+          "time_label": "오늘 14:59",
+          "pub_timestamp": "2026-12-01T14:59:00+09:00"
+        },
+        {
+          "title": "화성 동탄호수공원-강남역 광역버스 노선 신설 확정",
+          "link": "https://news.skbroadband.com/news/articleView.html?idxno=244680",
+          "media": "SKBROADBAND",
+          "time_label": "오늘 13:42",
+          "pub_timestamp": "2026-12-01T13:42:00+09:00"
+        },
+        {
+          "title": "화성시, 동탄호수공원~강남역 광역버스 노선 신설",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042695",
+          "media": "기호일보",
+          "time_label": "오늘 12:02",
+          "pub_timestamp": "2026-12-01T12:02:00+09:00"
         }
       ],
       "is_major": true,
@@ -2715,6 +3075,20 @@
           "media": "경기일보",
           "time_label": "스크랩 11.28 08:43",
           "pub_timestamp": "2026-11-28T08:43:00+09:00"
+        },
+        {
+          "title": "일터 사고, VR로 먼저 배운다…화성에 외국인 노동자 안전교육장",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921870",
+          "media": "경기일보",
+          "time_label": "오늘 13:24",
+          "pub_timestamp": "2026-12-01T13:24:00+09:00"
+        },
+        {
+          "title": "외국인 근로자 언어장벽 낮춘 VR 안전교육 확대",
+          "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251881",
+          "media": "SAFETYNEWS",
+          "time_label": "오늘 09:46",
+          "pub_timestamp": "2026-12-01T09:46:00+09:00"
         }
       ],
       "is_major": true,
@@ -13207,6 +13581,13 @@
           "media": "HANSBIZ",
           "time_label": "오늘 11:30",
           "pub_timestamp": "2026-12-01T11:30:00+09:00"
+        },
+        {
+          "title": "수도권 아파트 평균 매매가 첫 9억원 돌파 … 서울은 16.4억원 웃돌아",
+          "link": "http://www.queen.co.kr/news/articleView.html?idxno=467212",
+          "media": "QUEEN",
+          "time_label": "오늘 14:50",
+          "pub_timestamp": "2026-12-01T14:50:00+09:00"
         }
       ],
       "is_major": true,
@@ -32532,6 +32913,13 @@
           "media": "NEWDAILY",
           "time_label": "오늘 14:42",
           "pub_timestamp": "2026-11-13T14:42:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 화성 공사장 가림막 수상작 23점 선정",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804096",
+          "media": "WEEKLYTODAY",
+          "time_label": "오늘 15:24",
+          "pub_timestamp": "2026-12-01T15:24:00+09:00"
         }
       ],
       "is_major": true,
@@ -37835,6 +38223,13 @@
           "media": "매일일보",
           "time_label": "스크랩 11.26 21:04",
           "pub_timestamp": "2026-11-26T21:04:00+09:00"
+        },
+        {
+          "title": "'전국체전·공연 축소' 우려…경기도 문화체육 예산 도마",
+          "link": "https://www.news1.kr/local/gyeonggi/6371921",
+          "media": "뉴스1",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-01T13:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -38257,6 +38652,13 @@
           "media": "브레이크뉴스",
           "time_label": "스크랩 11.30 16:32",
           "pub_timestamp": "2026-11-30T16:32:00+09:00"
+        },
+        {
+          "title": "경기남부권 6개 시의회 의장단, 광역 현안 공조 모색",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=921914",
+          "media": "경기일보",
+          "time_label": "오늘 13:44",
+          "pub_timestamp": "2026-12-01T13:44:00+09:00"
         }
       ],
       "is_major": true,
