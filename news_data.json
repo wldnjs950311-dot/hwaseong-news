@@ -1,56 +1,58 @@
 {
-  "updated_at": "2026.12.01. 08:00",
+  "updated_at": "2026.12.01. 12:00",
   "scrap_period": "전일(11.30) 08:00 ~ 금일(12.01) 08:00",
   "yesterday_label": "11.30",
   "macro_pulse": {
     "report_date": "2026-12-01",
-    "article_count": 2,
-    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「특례시·자치」(2건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+    "article_count": 4,
+    "overview": "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(2건) 및 「특례시·자치」(2건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
     "main_points": [
-      "- [화성특례시, 재생에너지 융복합지원사업 3년 연...] 브레이크뉴스 보도 - 화성특례시, 재생에너지 융복합지원사업 3년 연속 A등급 국비 13억 원 확...",
+      "- [우성 래핑찰리, 화성시유기동물보호센터서 '홈커...] 총 8개 언론사 집중 보도 - 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
+      "- [화성 중소기업, 동남아 시장서 81만6000달...] 총 8개 언론사 집중 보도 - 화성 중소기업, 동남아 시장서 81만6000달러 성과",
+      "- [화성특례시, 재생에너지 융복합지원사업 3년 연...] 총 4개 언론사 집중 보도 - 화성특례시, 재생에너지 융복합지원사업 3년 연속 A등급 국비 13억 원 확...",
       "- [배현경 화성시의회 기획행정위원장 \"시민 세금,...] 여론조사에 강한 신문- 천지일보 보도 - [인터뷰] 배현경 화성시의회 기획행정위원장 \"시민 세금, 일상 변화로 돌..."
     ],
     "risk_cautions": [],
     "summary_bullets": [
-      "화성특례시 출범과 민선8기 전략을 선도하는 「특례시·자치」(2건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
-      "- [화성특례시, 재생에너지 융복합지원사업 3년 연...] 브레이크뉴스 보도 - 화성특례시, 재생에너지 융복합지원사업 3년 연속 A등급 국비 13억 원 확...",
-      "- [배현경 화성시의회 기획행정위원장 \"시민 세금,...] 여론조사에 강한 신문- 천지일보 보도 - [인터뷰] 배현경 화성시의회 기획행정위원장 \"시민 세금, 일상 변화로 돌..."
+      "화성특례시 출범과 민선8기 전략을 선도하는 「산업·농정」(2건) 및 「특례시·자치」(2건) 분야를 중심으로 시정 핵심 정책 및 주요 현안 보도가 집중되었습니다.",
+      "- [우성 래핑찰리, 화성시유기동물보호센터서 '홈커...] 총 8개 언론사 집중 보도 - 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
+      "- [화성 중소기업, 동남아 시장서 81만6000달...] 총 8개 언론사 집중 보도 - 화성 중소기업, 동남아 시장서 81만6000달러 성과"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 1,
-        "ratio": 6
+        "count": 3,
+        "ratio": 16
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 4,
-        "ratio": 24
+        "ratio": 21
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
         "count": 2,
-        "ratio": 12
+        "ratio": 11
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
         "count": 4,
-        "ratio": 24
+        "ratio": 21
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
         "count": 6,
-        "ratio": 35
+        "ratio": 32
       }
     ]
   },
@@ -66,7 +68,7 @@
     {
       "rank": 2,
       "keyword": "시흥 양주",
-      "count": 17,
+      "count": 27,
       "category": "POLICY",
       "dept": "교통국 대중교통과",
       "summary": "시흥·양주·화성·검단서 강남까지…광역버스 6개 노선 신설"
@@ -81,33 +83,181 @@
     },
     {
       "rank": 4,
-      "keyword": "평생교육이용권 우수이용자",
-      "count": 6,
+      "keyword": "서해 낙조",
+      "count": 10,
       "category": "POLICY",
-      "dept": "돌봄복지국 장애인복지과",
-      "summary": "화성특례시, 평생교육이용권 우수이용자 추가 모집…총 414명"
+      "dept": "농정해양국 해양수산과",
+      "summary": "서해 낙조 명소 화성 궁평항 북방파제등대[12월 등대]"
     },
     {
       "rank": 5,
-      "keyword": "녹색건축물 접수",
-      "count": 5,
+      "keyword": "홈커밍데이",
+      "count": 8,
       "category": "POLICY",
       "dept": "화성시 소관부서 확인중",
-      "summary": "화성시, 녹색건축물 지원 접수…최대 1천만 원 지급"
+      "summary": "우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입..."
     }
   ],
   "stats": {
-    "total": 541,
-    "major_count": 282,
-    "live_count": 259,
-    "today_count": 0,
+    "total": 543,
+    "major_count": 285,
+    "live_count": 258,
+    "today_count": 2,
     "scrap_count": 17,
     "yesterday_count": 2,
-    "policy": 371,
+    "policy": 373,
     "culture": 121,
     "risk": 49
   },
   "articles": [
+    {
+      "title": "우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
+      "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108394",
+      "originallink": "https://www.discoverynews.kr/news/articleView.html?idxno=1108394",
+      "media": "DISCOVERYNEWS",
+      "category": "POLICY",
+      "department": "화성시 소관부서 확인중",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 10:50",
+      "pub_timestamp": "2026-12-01T10:50:00+09:00",
+      "bullets": [
+        "- 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
+        "- 지난달 26일 임직원 참여 시설 환경 정비·보호동물 산책·교감 활동 전개 우성 래핑찰리 홈커밍데이 캠페인 단체촬영 [사진=우성래핑찰리] [디스커버리뉴스=정기환 기자] 유기동물 보호...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "래핑찰리, 유기동물 보호시설 봉사활동 연계 '홈커밍데이' 캠페인",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201001039387",
+          "media": "ASIATODAY",
+          "time_label": "오늘 10:44",
+          "pub_timestamp": "2026-12-01T10:44:00+09:00"
+        },
+        {
+          "title": "래핑찰리, 화성시유기동물보호센터서 보호동물 입양 지원 ‘홈커밍데이...",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612010101",
+          "media": "SENTV",
+          "time_label": "오늘 10:42",
+          "pub_timestamp": "2026-12-01T10:42:00+09:00"
+        },
+        {
+          "title": "래핑찰리, 화성시유기동물보호센터에서 ‘홈커밍데이’ 캠페인 실시",
+          "link": "https://www.etoday.co.kr/news/view/2655162",
+          "media": "ETODAY",
+          "time_label": "오늘 10:30",
+          "pub_timestamp": "2026-12-01T10:30:00+09:00"
+        },
+        {
+          "title": "래핑찰리, 보호동물 입양 지원 '홈커핑 캠페인' 진행",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=730092",
+          "media": "CSTIMES",
+          "time_label": "오늘 09:40",
+          "pub_timestamp": "2026-12-01T09:40:00+09:00"
+        },
+        {
+          "title": "래핑찰리, 유기동물 보호센터서 사회공헌 봉사활동 진행",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122010",
+          "media": "BBSI",
+          "time_label": "오늘 09:24",
+          "pub_timestamp": "2026-12-01T09:24:00+09:00"
+        },
+        {
+          "title": "우성 래핑찰리, 보호동물 입양 홍보 콘텐츠 제작…책임있는 반려문화 실...",
+          "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6028",
+          "media": "NEWSMAP",
+          "time_label": "오늘 08:56",
+          "pub_timestamp": "2026-12-01T08:56:00+09:00"
+        },
+        {
+          "title": "래핑찰리, 유기동물 보호 및 입양 지원 봉사활동 진행",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=20261201080144624446a9e4dd7f_30",
+          "media": "비욘드포스트",
+          "time_label": "오늘 08:04",
+          "pub_timestamp": "2026-12-01T08:04:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://cdn.discoverynews.kr/news/thumbnail/202612/1108394_1153571_4714_v150.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성 중소기업, 동남아 시장서 81만6000달러 성과",
+      "link": "https://www.viva100.com/article/20261201500516",
+      "originallink": "https://www.viva100.com/article/20261201500516",
+      "media": "브릿지경제",
+      "category": "POLICY",
+      "department": "기업투자실 첨단산업과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 10:28",
+      "pub_timestamp": "2026-12-01T10:28:00+09:00",
+      "bullets": [
+        "- 화성 중소기업, 동남아 시장서 81만6000달러 성과",
+        "- 화성특례시 중소기업들이 태국과 싱가포르 시장에서 수출계약과 업무협약(MOU) 8건을 성사시키며 동남아시아 판로 확대의 가능성을 확인했다. 화성시는 ‘2026년 동남아 하이브리드 시...",
+        "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
+      ],
+      "related_articles": [
+        {
+          "title": "화성시 파견 동남아 시장개척단, 986만 달러 상담 성과",
+          "link": "https://www.yna.co.kr/view/AKR20261201064000061?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "오늘 10:13",
+          "pub_timestamp": "2026-12-01T10:13:00+09:00"
+        },
+        {
+          "title": "화성시 중소기업, 동남아 시장서 수출 성과… 계약·MOU 8건 체결",
+          "link": "https://www.asiatime.co.kr/article/20261201500066",
+          "media": "ASIATIME",
+          "time_label": "오늘 09:50",
+          "pub_timestamp": "2026-12-01T09:50:00+09:00"
+        },
+        {
+          "title": "화성특례시, 동남아 시장개척단 성과 수출계약·MOU 8건 체결",
+          "link": "https://www.ekn.kr/web/view.php?key=20261201029117013",
+          "media": "EKN",
+          "time_label": "오늘 09:40",
+          "pub_timestamp": "2026-12-01T09:40:00+09:00"
+        },
+        {
+          "title": "화성특례시, 동남아 시장개척단 파견해 수출 성과…계약·MOU 8건 체결",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160255790746180",
+          "media": "시민일보",
+          "time_label": "오늘 09:12",
+          "pub_timestamp": "2026-12-01T09:12:00+09:00"
+        },
+        {
+          "title": "화성 중소기업, 태국·싱가포르서 수출 성과",
+          "link": "https://www.g-enews.com/view.php?ud=202612010853527084d6b0ab7f1c_1",
+          "media": "G-ENEWS",
+          "time_label": "오늘 09:12",
+          "pub_timestamp": "2026-12-01T09:12:00+09:00"
+        },
+        {
+          "title": "화성시 동남아 시장개척단 '결실'…태국·싱가포르 수출 교두보 확보",
+          "link": "https://www.kpinews.kr/newsView/1065569610528157",
+          "media": "KPINEWS",
+          "time_label": "오늘 08:55",
+          "pub_timestamp": "2026-12-01T08:55:00+09:00"
+        },
+        {
+          "title": "화성특례시, 태국·싱가포르 시장개척단서 수출계약·MOU 8건 성과",
+          "link": "http://www.breaknews.com/1255479",
+          "media": "브레이크뉴스",
+          "time_label": "스크랩 12.01 07:54",
+          "pub_timestamp": "2026-12-01T07:54:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/01/.cache/512/20261201500510.png?v=20261201120102",
+      "telegram_sent": true
+    },
     {
       "title": "화성특례시, 재생에너지 융복합지원사업 3년 연속 A등급 국비 13억 원 확...",
       "link": "http://www.breaknews.com/1255478",
@@ -127,8 +277,30 @@
         "- 시작페이지로l즐겨찾기lRSSl편집 2026.12.01 [07:59] [브레이크뉴스경기남부=화성 김정은 기자] 화성특례시는 기후에너지환경부가 주관한 '2027년 재생에너지 융복합지원...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "[1일 화성시] 재생에너지 융복합지원사업 3년 연속 최우수 선정 등",
+          "link": "https://www.asiatime.co.kr/article/20261201500070",
+          "media": "ASIATIME",
+          "time_label": "오늘 10:58",
+          "pub_timestamp": "2026-12-01T10:58:00+09:00"
+        },
+        {
+          "title": "화성특례시, 재생에너지 융복합지원사업서 3년 연속 A등급 획득",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2025469",
+          "media": "매일일보",
+          "time_label": "오늘 10:32",
+          "pub_timestamp": "2026-12-01T10:32:00+09:00"
+        },
+        {
+          "title": "화성시, 재생에너지 공모 3년 연속 A등급",
+          "link": "https://www.viva100.com/article/20261201500529",
+          "media": "VIVA100",
+          "time_label": "오늘 10:28",
+          "pub_timestamp": "2026-12-01T10:28:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://www.breaknews.com/data/breaknews_com/upload/sns_thumbnail.jpg",
       "telegram_sent": false
     },
@@ -757,6 +929,48 @@
           "media": "뉴스1",
           "time_label": "스크랩 11.30 11:00",
           "pub_timestamp": "2026-11-30T11:00:00+09:00"
+        },
+        {
+          "title": "12월 이달의 등대에 궁평항 북방파제등대",
+          "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332857",
+          "media": "AFLNEWS",
+          "time_label": "오늘 10:56",
+          "pub_timestamp": "2026-12-01T10:56:00+09:00"
+        },
+        {
+          "title": "12월의 수산물에 굴·숭어…어촌여행지는 거제 계도마을·제주 법환마을...",
+          "link": "https://www.busan.com/view/busan/view.php?code=2026113011190394087",
+          "media": "BUSAN",
+          "time_label": "스크랩 11.30 11:52",
+          "pub_timestamp": "2026-11-30T11:52:00+09:00"
+        },
+        {
+          "title": "12월 제철 수산물은 굴·숭어… 거제 계도·제주 법환 어촌여행지 선정",
+          "link": "https://www.mediapen.com/news/view/1141032",
+          "media": "MEDIAPEN",
+          "time_label": "스크랩 11.30 11:04",
+          "pub_timestamp": "2026-11-30T11:04:00+09:00"
+        },
+        {
+          "title": "12월의 수산물 '굴·숭어'…어촌 여행지 '계도·법환마을'",
+          "link": "https://www.nocutnews.co.kr/news/6614316?utm_source=naver&utm_medium=article&utm_campaign=20261130110014",
+          "media": "노컷뉴스",
+          "time_label": "스크랩 11.30 11:01",
+          "pub_timestamp": "2026-11-30T11:01:00+09:00"
+        },
+        {
+          "title": "겨울 별미 굴·숭어…12월 어촌 여행지는 거제 계도·서귀포 법환마을",
+          "link": "https://biz.heraldcorp.com/article/10953492?ref=naver",
+          "media": "헤럴드경제",
+          "time_label": "스크랩 11.30 11:01",
+          "pub_timestamp": "2026-11-30T11:01:00+09:00"
+        },
+        {
+          "title": "12월의 수산물 '굴·숭어'…어촌 여행지엔 거제 계도·서귀포 법환마을",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02050006645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "media": "이데일리",
+          "time_label": "스크랩 11.30 11:01",
+          "pub_timestamp": "2026-11-30T11:01:00+09:00"
         }
       ],
       "is_major": true,
@@ -894,6 +1108,76 @@
           "media": "ASIATODAY",
           "time_label": "스크랩 11.30 16:30",
           "pub_timestamp": "2026-11-30T16:30:00+09:00"
+        },
+        {
+          "title": "화성 동탄2신도시~강남역 광역버스 신설 확정…2027년 하반기 운행",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/01/2026120150145.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 11:40",
+          "pub_timestamp": "2026-12-01T11:40:00+09:00"
+        },
+        {
+          "title": "화성시, 동탄2신도시~강남역 잇는 광역버스 노선 신설",
+          "link": "https://www.khan.co.kr/article/202612011139011",
+          "media": "경향신문",
+          "time_label": "오늘 11:39",
+          "pub_timestamp": "2026-12-01T11:39:00+09:00"
+        },
+        {
+          "title": "내년 하반기 동탄·배곧신도시서 강남역행 광역버스 노선 신설",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726960&ref=A",
+          "media": "KBS",
+          "time_label": "오늘 11:28",
+          "pub_timestamp": "2026-12-01T11:28:00+09:00"
+        },
+        {
+          "title": "'동탄호수공원~강남역' 광역버스 노선신설…내년 하반기",
+          "link": "https://www.newsis.com/view/NISX20261201_0003890333",
+          "media": "뉴시스",
+          "time_label": "오늘 10:59",
+          "pub_timestamp": "2026-12-01T10:59:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 동탄2~강남역 광역버스 신설 확정",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804098",
+          "media": "WEEKLYTODAY",
+          "time_label": "오늘 10:50",
+          "pub_timestamp": "2026-12-01T10:50:00+09:00"
+        },
+        {
+          "title": "화성특례시,'동탄호수공원~강남역' 광역버스 신설 확정…'시민 중심 광...",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=567728",
+          "media": "JOONGANGENEWS",
+          "time_label": "오늘 09:06",
+          "pub_timestamp": "2026-12-01T09:06:00+09:00"
+        },
+        {
+          "title": "화성 동탄호수공원~강남역 광역버스 신설",
+          "link": "https://www.sedaily.com/article/20121002?ref=naver",
+          "media": "서울경제",
+          "time_label": "오늘 09:04",
+          "pub_timestamp": "2026-12-01T09:04:00+09:00"
+        },
+        {
+          "title": "화성시, 동탄2신도시 ~ 신동 ~ 강남역 광역버스 노선 신설",
+          "link": "https://www.sportsseoul.com/news/read/1653349?ref=naver",
+          "media": "스포츠서울",
+          "time_label": "오늘 08:56",
+          "pub_timestamp": "2026-12-01T08:56:00+09:00"
+        },
+        {
+          "title": "화성시, 동탄~강남역 광역버스 신설",
+          "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96073",
+          "media": "더페어",
+          "time_label": "오늘 08:52",
+          "pub_timestamp": "2026-12-01T08:52:00+09:00"
+        },
+        {
+          "title": "화성시, 동탄2 주민 숙원 '동탄호수공원~강남역' 광역버스 신설 확정",
+          "link": "https://www.kpinews.kr/newsView/1065567967660973",
+          "media": "KPINEWS",
+          "time_label": "오늘 08:29",
+          "pub_timestamp": "2026-12-01T08:29:00+09:00"
         }
       ],
       "is_major": true,
@@ -1097,6 +1381,20 @@
           "media": "PAXETV",
           "time_label": "오늘 14:02",
           "pub_timestamp": "2026-11-30T14:02:00+09:00"
+        },
+        {
+          "title": "화성특례시, '2027년 축산 분야 지원사업' 40개에 76억원 투입",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2025549",
+          "media": "매일일보",
+          "time_label": "오늘 11:12",
+          "pub_timestamp": "2026-12-01T11:12:00+09:00"
+        },
+        {
+          "title": "[화성소식]시, 내년 '축산분야 지원사업' 1~18일 접수 등",
+          "link": "https://www.newsis.com/view/NISX20261201_0003890372",
+          "media": "뉴시스",
+          "time_label": "오늘 11:10",
+          "pub_timestamp": "2026-12-01T11:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -7028,6 +7326,13 @@
           "media": "S-JOURNAL",
           "time_label": "스크랩 11.30 19:22",
           "pub_timestamp": "2026-11-30T19:22:00+09:00"
+        },
+        {
+          "title": "화성시복지재단, 저소득 가정에 500만원 상당 쌀 전달",
+          "link": "http://www.metroseoul.co.kr/article/20261130500669",
+          "media": "서울신문",
+          "time_label": "오늘 10:12",
+          "pub_timestamp": "2026-12-01T10:12:00+09:00"
         }
       ],
       "is_major": true,
@@ -11949,6 +12254,13 @@
           "media": "인천일보",
           "time_label": "오늘 09:36",
           "pub_timestamp": "2026-11-24T09:36:00+09:00"
+        },
+        {
+          "title": "화성시의회, 경기도 남부권 의장들과 지역 현안 협력 방안 모색",
+          "link": "https://www.asiatime.co.kr/article/20261201500050",
+          "media": "ASIATIME",
+          "time_label": "오늘 09:48",
+          "pub_timestamp": "2026-12-01T09:48:00+09:00"
         }
       ],
       "is_major": true,
@@ -12888,6 +13200,13 @@
           "media": "뉴스1",
           "time_label": "스크랩 12.01 05:20",
           "pub_timestamp": "2026-12-01T05:20:00+09:00"
+        },
+        {
+          "title": "수도권 아파트 평균값 첫 9억 돌파…강북·경기 남부 강세",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888984",
+          "media": "HANSBIZ",
+          "time_label": "오늘 11:30",
+          "pub_timestamp": "2026-12-01T11:30:00+09:00"
         }
       ],
       "is_major": true,
@@ -25705,6 +26024,20 @@
           "media": "브레이크뉴스",
           "time_label": "스크랩 12.01 07:54",
           "pub_timestamp": "2026-12-01T07:54:00+09:00"
+        },
+        {
+          "title": "화성 중소기업, 태국·싱가포르 시장개척 통해 수출계약·MOU 8건 체결",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/01/2026120150160.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 11:40",
+          "pub_timestamp": "2026-12-01T11:40:00+09:00"
+        },
+        {
+          "title": "화성특례시, 동남아 시장개척단 수출계약·MOU 8건 체결",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2025553",
+          "media": "매일일보",
+          "time_label": "오늘 11:16",
+          "pub_timestamp": "2026-12-01T11:16:00+09:00"
         }
       ],
       "is_major": true,
@@ -35939,6 +36272,20 @@
           "media": "FNTIMES",
           "time_label": "오늘 08:58",
           "pub_timestamp": "2026-11-27T08:58:00+09:00"
+        },
+        {
+          "title": "용산구 '한남힐스테이트' 26평, 6.8억 오른 25억원에 거래 [일일 신고가...",
+          "link": "https://www.fntimes.com/html/view.php?ud=20261201085008533048b718333_18",
+          "media": "FNTIMES",
+          "time_label": "오늘 08:54",
+          "pub_timestamp": "2026-12-01T08:54:00+09:00"
+        },
+        {
+          "title": "서초구 '래미안원베일리' 26평, 6.3억 떨어진 50.7억원에 거래 [일일 하...",
+          "link": "https://www.fntimes.com/html/view.php?ud=202612010825281374b372994c95_18",
+          "media": "FNTIMES",
+          "time_label": "오늘 08:34",
+          "pub_timestamp": "2026-12-01T08:34:00+09:00"
         }
       ],
       "is_major": true,
