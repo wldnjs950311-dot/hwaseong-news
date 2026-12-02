@@ -1,129 +1,233 @@
 {
-  "updated_at": "2026.12.02. 16:00",
-  "scrap_period": "전일(12.01) 08:00 ~ 금일(12.02) 08:00",
-  "yesterday_label": "12.01",
+  "updated_at": "2026.12.03. 08:01",
+  "scrap_period": "전일(12.02) 08:00 ~ 금일(12.03) 08:00",
+  "yesterday_label": "12.02",
   "macro_pulse": {
-    "report_date": "2026-12-02",
-    "article_count": 9,
-    "overview": "금일 언론은 황금해안길 기초번호판 설치를 통한 해양 안전망 강화와 미래세대를 위한 청소년 ESG 교육 등 시민 체감형 안전 및 지속가능 시정 현안에 집중 보도했습니다.",
+    "report_date": "2026-12-03",
+    "article_count": 1,
+    "overview": "화성시 종합감사 결과 준공검사와 대가지급 등 행정 전반에 걸친 29건의 지적사항에 대한 시정 쇄신 및 책임 행정 요구가 주요 언론 현안으로 부각되었습니다.",
     "main_points": [
-      "- [황금해안길 해안데크 도로명 부여 및 위치번호 설치] 총 18개 언론사 집중 보도 - 바다 위 산책로에 도로명 4개를 부여하고 기초번호판 217개를 20m 간격으로 설치하여 긴급상황 시 인명구조 골든타임을 확보함",
-      "- [청소년 지속가능발전·ESG 교육] 총 11개 언론사 집중 보도 - 관내 4개 학교 청소년 118명을 대상으로 특례시 미래세대의 지속가능 발전 역량을 강화하는 ESG 교육을 성공적으로 마무리함",
-      "- [남양성모마리아성당 대성전 지위 부여] 기호일보 사설 보도 - 교황청으로부터 역사적·신앙적 가치를 인정받아 대성전 지위를 획득함으로써 화성시의 세계적 문화·관광 자원으로서의 위상이 제고됨",
-      "- [방바닥 AI 영화제 개최] 뉴데일리 보도 - 화성시미디어센터 주관으로 AI 영상 수상작을 선보이는 영화제를 개최하여 시민들의 첨단 미래 문화콘텐츠 접근성을 확대함"
+      "- [화성시 종합감사 처분요구] 베타뉴스 보도 - 준공검사, 대가지급, 상품권 관리 등 총 29건의 행정 처분요구 및 조치사항이 적발되어 단순 처분 건수 관리를 넘어선 근본적인 제도 개선과 실효성 있는 대책 마련이 요구됨"
     ],
     "risk_cautions": [
       {
-        "title": "화성 정순영 위원장의 행감...냉온탕 오갔지만 보이지 않는 질서 두각",
-        "media": "뉴스프리존",
-        "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722491",
-        "time_label": "오늘 15:12",
-        "pub_timestamp": "2026-12-02T15:12:00+09:00",
-        "department": "기획조정실 의회법무과",
+        "title": "29건의 감사 지적, 화성시가 답해야 할 것은 처분 숫자가 아니다",
+        "media": "베타뉴스",
+        "link": "https://www.betanews.net/article/view/beta202611280040",
+        "time_label": "스크랩 12.03 07:46",
+        "pub_timestamp": "2026-12-03T07:46:00+09:00",
+        "department": "감사관",
         "bullets": [
-          "- 화성시의회 정순영 의원이 제256회 정례회 도시건설위원회 행정사무감사에서 도시정책실을 상대로 질의를 진행함",
-          "- 예산 집행 실적 점검과 예산 조정 당부 및 시민 불편 관련 민원 사안에 대한 개선 방안 마련을 주문함",
-          "- 금곡지구 교통대책, 성장관리계획의 주민 재산권 영향, 오산천 관련 현안 등 도시 행정 전반을 점검함"
+          "- 화성시 종합감사 결과 준공검사, 대가지급, 상품권 관리 등 총 29건의 처분요구 및 조치사항이 적발됨",
+          "- 감사에서 지적된 29건에 대한 화성시 행정의 실질적인 개선 및 후속 조치 마련이 요구됨",
+          "- 단순 처분 결과 확인을 넘어 유사 사례 재발 방지를 위한 행정 책임성과 시스템 점검 필요성 제기"
         ]
       }
     ],
     "summary_bullets": [
-      "금일 언론은 황금해안길 기초번호판 설치를 통한 해양 안전망 강화와 미래세대를 위한 청소년 ESG 교육 등 시민 체감형 안전 및 지속가능 시정 현안에 집중 보도했습니다.",
-      "- [황금해안길 해안데크 도로명 부여 및 위치번호 설치] 총 18개 언론사 집중 보도 - 바다 위 산책로에 도로명 4개를 부여하고 기초번호판 217개를 20m 간격으로 설치하여 긴급상황 시 인명구조 골든타임을 확보함",
-      "- [청소년 지속가능발전·ESG 교육] 총 11개 언론사 집중 보도 - 관내 4개 학교 청소년 118명을 대상으로 특례시 미래세대의 지속가능 발전 역량을 강화하는 ESG 교육을 성공적으로 마무리함"
+      "화성시 종합감사 결과 준공검사와 대가지급 등 행정 전반에 걸친 29건의 지적사항에 대한 시정 쇄신 및 책임 행정 요구가 주요 언론 현안으로 부각되었습니다.",
+      "- [화성시 종합감사 처분요구] 베타뉴스 보도 - 준공검사, 대가지급, 상품권 관리 등 총 29건의 행정 처분요구 및 조치사항이 적발되어 단순 처분 건수 관리를 넘어선 근본적인 제도 개선과 실효성 있는 대책 마련이 요구됨"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 10,
-        "ratio": 42
+        "count": 2,
+        "ratio": 20
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
-        "count": 3,
-        "ratio": 12
+        "count": 1,
+        "ratio": 10
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 5,
-        "ratio": 21
+        "count": 2,
+        "ratio": 20
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 2,
-        "ratio": 8
+        "count": 1,
+        "ratio": 10
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
         "count": 4,
-        "ratio": 17
+        "ratio": 40
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "황금해안길 해안데크",
-      "count": 18,
-      "category": "POLICY",
-      "dept": "해양수산과",
-      "summary": "황금해안길 해안데크 구간에 도로명을 부여하고 긴급 구조를 위한 기초번호판 217개를 설치했습니다."
+      "keyword": "행정사무감사 복지행정",
+      "count": 6,
+      "category": "RISK",
+      "dept": "의회법무과",
+      "summary": "화성특례시의회 위영란 의원이 행정사무감사에서 복지 분야 사업 추진 실태와 예산 집행 현황을 집중 점검했습니다."
     },
     {
       "rank": 2,
-      "keyword": "유기동물보호센터 홈커밍데이",
-      "count": 15,
-      "category": "POLICY",
-      "dept": "화성시 소관부서 확인중",
-      "summary": "우성 래핑찰리가 유기동물보호센터에서 홈커밍데이 봉사활동과 입양 지원 행사를 진행했습니다."
+      "keyword": "종합감사 29건 적발",
+      "count": 1,
+      "category": "RISK",
+      "dept": "감사관",
+      "summary": "종합감사 결과 준공검사 및 상품권 관리 등 총 29건의 행정 처분요구 및 조치사항이 지적되었습니다."
     },
     {
       "rank": 3,
-      "keyword": "골프존 무인 골프연습장",
-      "count": 14,
+      "keyword": "황금해안길 도로명 부여",
+      "count": 2,
       "category": "POLICY",
-      "dept": "화성시 소관부서 확인중",
-      "summary": "골프존이 무인 골프연습장 가맹사업의 전국 첫 매장을 화성에 열었습니다."
+      "dept": "부동산관리과",
+      "summary": "인명구조 골든타임 확보를 위해 황금해안길 바다 위 산책로에 4개 도로명과 217개 기초번호판을 설치했습니다."
     },
     {
       "rank": 4,
-      "keyword": "청소년 ESG 교육",
-      "count": 11,
-      "category": "POLICY",
-      "dept": "기획조정실 균형발전과",
-      "summary": "관내 4개 학교 청소년 118명을 대상으로 청소년 지속가능발전 및 ESG 교육을 성공적으로 마무리했습니다."
+      "keyword": "남양성모대성전",
+      "count": 1,
+      "category": "CULTURE",
+      "dept": "문화예술과",
+      "summary": "남양성모마리아성당이 교황청으로부터 역사적·신앙적 가치를 공식 인정받아 '대성전' 지위를 부여받았습니다."
     },
     {
       "rank": 5,
-      "keyword": "중소기업 동남아 수출 성과",
-      "count": 11,
-      "category": "POLICY",
-      "dept": "기업투자실 첨단산업과",
-      "summary": "관내 중소기업들이 동남아 시장 개척을 통해 81만6000달러 규모의 수출 실적을 거두었습니다."
+      "keyword": "방바닥 AI 영화제",
+      "count": 1,
+      "category": "CULTURE",
+      "dept": "문화예술과",
+      "summary": "화성시미디어센터에서 AI 영상 공모전 수상작을 상영하는 '방바닥 AI 영화제'를 토요일마다 운영합니다."
     }
   ],
   "stats": {
-    "total": 567,
-    "major_count": 303,
-    "live_count": 264,
-    "today_count": 7,
-    "scrap_count": 17,
+    "total": 570,
+    "major_count": 305,
+    "live_count": 265,
+    "today_count": 0,
+    "scrap_count": 10,
     "yesterday_count": 2,
-    "policy": 388,
+    "policy": 389,
     "culture": 126,
-    "risk": 53
+    "risk": 55
   },
   "articles": [
+    {
+      "title": "29건의 감사 지적, 화성시가 답해야 할 것은 처분 숫자가 아니다",
+      "link": "https://www.betanews.net/article/view/beta202611280040",
+      "originallink": "https://www.betanews.net/article/view/beta202611280040",
+      "media": "베타뉴스",
+      "category": "RISK",
+      "department": "감사관",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 07:46",
+      "pub_timestamp": "2026-12-03T07:46:00+09:00",
+      "bullets": [
+        "- 화성시 종합감사 결과 준공검사, 대가지급, 상품권 관리 등 총 29건의 처분요구 및 조치사항이 적발됨",
+        "- 감사에서 지적된 29건에 대한 화성시 행정의 실질적인 개선 및 후속 조치 마련이 요구됨",
+        "- 단순 처분 결과 확인을 넘어 유사 사례 재발 방지를 위한 행정 책임성과 시스템 점검 필요성 제기"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://www.betanews.net/data/beta/image/2026/11/28/beta20261128000043.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성특례시의회 위영란 의원, 복지 분야 행정 촉구",
+      "link": "http://www.breaknews.com/1256159",
+      "originallink": "http://www.breaknews.com/1256159",
+      "media": "브레이크뉴스",
+      "category": "RISK",
+      "department": "의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 17:54",
+      "pub_timestamp": "2026-12-02T17:54:00+09:00",
+      "bullets": [
+        "- 화성특례시의회 위영란 의원이 행정사무감사에서 복지 분야 사업 추진 및 예산 집행 실태를 집중 점검함",
+        "- 종합사회복지관의 지적 사항 반복을 질타하며 형식적 시정을 탈피한 실질적 관리·감독 강화를 촉구함",
+        "- 종사자 처우개선 등 복지 예산의 잔액 발생을 지적하며 사전 수요 파악과 체감도 높은 복지행정을 당부함"
+      ],
+      "related_articles": [
+        {
+          "title": "위영란 화성시의원, 화성 복지관 시정 완료에도 문제 반복 질타",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612020198",
+          "media": "SENTV",
+          "time_label": "스크랩 12.02 17:36",
+          "pub_timestamp": "2026-12-02T17:36:00+09:00"
+        },
+        {
+          "title": "위영란 화성특례시의원, 행정사무감사서 복지사업 예산·관리체계 개선...",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160290111364476",
+          "media": "시민일보",
+          "time_label": "스크랩 12.02 17:36",
+          "pub_timestamp": "2026-12-02T17:36:00+09:00"
+        },
+        {
+          "title": "위영란 화성시의원, 복지 예산 남고 시설 하자 반복…행정 실효성 따져",
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196877",
+          "media": "HANKOOKI",
+          "time_label": "스크랩 12.02 16:32",
+          "pub_timestamp": "2026-12-02T16:32:00+09:00"
+        },
+        {
+          "title": "위영란 화성시의원, 행정사무감사서 복지사업 관리 강화 촉구",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2026369",
+          "media": "매일일보",
+          "time_label": "스크랩 12.02 16:32",
+          "pub_timestamp": "2026-12-02T16:32:00+09:00"
+        },
+        {
+          "title": "위영란 화성특례시의원, 행정사무감사서 복지행정 내실화·책임성 강화...",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500014",
+          "media": "이뉴스투데이",
+          "time_label": "스크랩 12.02 16:10",
+          "pub_timestamp": "2026-12-02T16:10:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://www.breaknews.com/data/breaknews_com/mainimages/202612/2026120200479185.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "[화성소식]화성도시공사, 시설관리경영시스템 ISO 신규 인증 등",
+      "link": "https://www.newsis.com/view/NISX20261202_0003892272",
+      "originallink": "https://www.newsis.com/view/NISX20261202_0003892272",
+      "media": "뉴시스",
+      "category": "POLICY",
+      "department": "예산법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 16:52",
+      "pub_timestamp": "2026-12-02T16:52:00+09:00",
+      "bullets": [
+        "- 화성도시공사가 환경경영시스템(ISO 14001) 사후심사 통과 및 시설관리경영시스템(ISO 41001) 신규 인증 취득",
+        "- 환경법규 준수와 환경오염 예방 등 국제표준 규격에 부합하는 관리체계 적정성 입증",
+        "- 두 시스템의 표준문서와 운영절차를 통합하고 내부심사를 연계해 공공시설 관리 운영 효율 제고"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://img1.newsis.com/2024/12/10/NISI20241210_0001724755_web.jpg",
+      "telegram_sent": false
+    },
     {
       "title": "[사설] 새 울림 전하는 화성 남양성모대성전",
       "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042869",
@@ -135,8 +239,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:34",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 15:34",
       "pub_timestamp": "2026-12-02T15:34:00+09:00",
       "bullets": [
         "- 화성시 남양읍 소재 남양성모마리아성당이 교황청으로부터 역사적·신앙적 가치를 인정받아 '대성전' 지위를 부여받음",
@@ -159,8 +263,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:16",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 15:16",
       "pub_timestamp": "2026-12-02T15:16:00+09:00",
       "bullets": [
         "- 화성시가 황금해안길 바다 위 산책로에 도로명 4개를 부여하고 기초번호판 217개를 20m 간격으로 설치함",
@@ -183,8 +287,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:12",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 15:12",
       "pub_timestamp": "2026-12-02T15:12:00+09:00",
       "bullets": [
         "- 화성시의회 정순영 의원이 제256회 정례회 도시건설위원회 행정사무감사에서 도시정책실을 상대로 질의를 진행함",
@@ -207,8 +311,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:10",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 15:10",
       "pub_timestamp": "2026-12-02T15:10:00+09:00",
       "bullets": [
         "- 화성시환경재단과 화성상공회의소가 공동 추진한 환경교육 프로그램 '감(축)탄(소) 기업' 성료",
@@ -231,8 +335,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:04",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 15:04",
       "pub_timestamp": "2026-12-02T15:04:00+09:00",
       "bullets": [
         "- 화성시문화관광재단 화성시미디어센터가 5일부터 26일까지 매주 토요일 '방바닥 AI 영화제' 개최",
@@ -255,8 +359,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:30",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 11:30",
       "pub_timestamp": "2026-12-02T11:30:00+09:00",
       "bullets": [
         "- 김정욱 농림축산식품부 농산업혁신정책실장이 화성시 관내 하우스 재배 농가를 방문해 겨울철 재해대비 현장점검 실시",
@@ -279,8 +383,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 10:08",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.02 10:08",
       "pub_timestamp": "2026-12-02T10:08:00+09:00",
       "bullets": [
         "- 화성시가 황금해안길 해안데크 구간에 도로명을 부여하고 기초번호판 217개 설치 완료",
@@ -303,8 +407,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 07:36",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 07:36",
       "pub_timestamp": "2026-12-02T07:36:00+09:00",
       "bullets": [
         "- 화성시가 10월부터 11월까지 관내 4개 학교 청소년 118명을 대상으로 '청소년 지속가능발전·ESG 교육'을 성공적으로 마무리함",
@@ -381,6 +485,27 @@
           "media": "CNBNEWS",
           "time_label": "오늘 13:08",
           "pub_timestamp": "2026-12-02T13:08:00+09:00"
+        },
+        {
+          "title": "화성특례시, 청소년 118명 학교 문제 해결에 직접 참여",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889729",
+          "media": "HANSBIZ",
+          "time_label": "스크랩 12.02 19:36",
+          "pub_timestamp": "2026-12-02T19:36:00+09:00"
+        },
+        {
+          "title": "화성특례시, 사회적 고립 예방 위한 지역 안전망 구축 추진",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160256276189774",
+          "media": "시민일보",
+          "time_label": "스크랩 12.02 17:34",
+          "pub_timestamp": "2026-12-02T17:34:00+09:00"
+        },
+        {
+          "title": "화성시 사회적 고립 예방, 전담기관 중심 지역 협력 체계 구축해야",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000653",
+          "media": "ASIATODAY",
+          "time_label": "스크랩 12.02 16:58",
+          "pub_timestamp": "2026-12-02T16:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -398,8 +523,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 07:26",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 07:26",
       "pub_timestamp": "2026-12-02T07:26:00+09:00",
       "bullets": [
         "- 화성시가 황금해안길 해안데크 구간에 도로명을 부여하고 기초번호판 217개를 설치함",
@@ -525,6 +650,20 @@
           "media": "SKBROADBAND",
           "time_label": "오늘 12:08",
           "pub_timestamp": "2026-12-02T12:08:00+09:00"
+        },
+        {
+          "title": "화성 황금해안길에 도로명 부여···긴급구조 체계 강화",
+          "link": "https://www.seoulfn.com/news/articleView.html?idxno=644694",
+          "media": "SEOULFN",
+          "time_label": "스크랩 12.02 18:20",
+          "pub_timestamp": "2026-12-02T18:20:00+09:00"
+        },
+        {
+          "title": "화성특례시,'황금해안길' 도로명·기초번호판 217개 구축…'빈틈없는 해...",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=568345",
+          "media": "JOONGANGENEWS",
+          "time_label": "스크랩 12.02 17:48",
+          "pub_timestamp": "2026-12-02T17:48:00+09:00"
         }
       ],
       "is_major": true,
@@ -542,8 +681,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 23:34",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 23:34",
       "pub_timestamp": "2026-12-01T23:34:00+09:00",
       "bullets": [
         "- 국토교통부가 7일 세종에서 제7차 공항개발 종합계획안 공청회를 개최하고 연내 확정 고시를 추진함",
@@ -566,8 +705,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 20:06",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 20:06",
       "pub_timestamp": "2026-12-01T20:06:00+09:00",
       "bullets": [
         "- 내년 전국체전을 앞두고 화성시체육회장 선거가 6인 경쟁 구도로 점화됨",
@@ -590,8 +729,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 18:52",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 18:52",
       "pub_timestamp": "2026-12-01T18:52:00+09:00",
       "bullets": [
         "- 화성시노사민정협의회가 1일 정남면 YBM연수원에서 노사민정 관계자 100여 명이 참석한 성과공유 콘퍼런스를 개최함",
@@ -633,6 +772,13 @@
           "media": "이뉴스투데이",
           "time_label": "스크랩 12.01 14:45",
           "pub_timestamp": "2026-12-01T14:45:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장 \"기업이 살아야 화성이 산다\"…친기업 정책으로 미래산...",
+          "link": "https://www.tournews21.com/news/articleView.html?idxno=149742",
+          "media": "투어뉴스21",
+          "time_label": "스크랩 12.02 20:58",
+          "pub_timestamp": "2026-12-02T20:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -650,8 +796,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 17:25",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 17:25",
       "pub_timestamp": "2026-12-01T17:25:00+09:00",
       "bullets": [
         "- 화성특례시가 76억 원 규모의 축산 분야 지원사업 40개에 참여할 관내 농가를 모집함",
@@ -674,8 +820,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 16:59",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 16:59",
       "pub_timestamp": "2026-12-01T16:59:00+09:00",
       "bullets": [
         "- 화성 FC가 홈구장 사용 문제로 인해 K리그2 승격 플레이오프 진출 시 대체 경기장 마련이 필요한 상황임",
@@ -698,8 +844,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 16:38",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 16:38",
       "pub_timestamp": "2026-12-01T16:38:00+09:00",
       "bullets": [
         "- 화성시장애인e스포츠연맹과 오케이미디어그룹이 장애인 선수 육성 및 발달장애인 자립 지원을 위한 업무협약(MOU) 체결",
@@ -730,8 +876,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 16:02",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 16:02",
       "pub_timestamp": "2026-12-01T16:02:00+09:00",
       "bullets": [
         "- 동탄2신도시 중흥S클래스 에듀하이에서 사전 안내 미흡 및 분양가 인상 논란 등으로 분양전환 갈등 확산",
@@ -754,8 +900,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 15:58",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 15:58",
       "pub_timestamp": "2026-12-01T15:58:00+09:00",
       "bullets": [
         "- 화성푸드통합지원센터, 인권경영 인증 첫 획득…“사회적 책임 강화”",
@@ -811,6 +957,13 @@
           "media": "동아일보",
           "time_label": "오늘 11:24",
           "pub_timestamp": "2026-12-02T11:24:00+09:00"
+        },
+        {
+          "title": "화성푸드통합지원센터, ‘인권경영시스템 인증’ 첫 획득",
+          "link": "https://www.joongang.co.kr/article/25484041",
+          "media": "중앙일보",
+          "time_label": "스크랩 12.02 19:40",
+          "pub_timestamp": "2026-12-02T19:40:00+09:00"
         }
       ],
       "is_major": true,
@@ -828,8 +981,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 15:16",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 15:16",
       "pub_timestamp": "2026-12-01T15:16:00+09:00",
       "bullets": [
         "- 화성시 \"우주항공 육성\"…이노스페이스 '시험 비행' 성공",
@@ -864,6 +1017,13 @@
           "media": "경인일보",
           "time_label": "스크랩 12.01 16:00",
           "pub_timestamp": "2026-12-01T16:00:00+09:00"
+        },
+        {
+          "title": "화성특례시 우주항공 육성 탄력…추진단 참여 ‘이노스페이스’ 로켓 발...",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922068",
+          "media": "경기일보",
+          "time_label": "스크랩 12.02 17:34",
+          "pub_timestamp": "2026-12-02T17:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -881,8 +1041,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 15:02",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 15:02",
       "pub_timestamp": "2026-12-01T15:02:00+09:00",
       "bullets": [
         "- 원주시민 자원순환 견학 3회…화성 수퍼빈·강동구자원센터 방문",
@@ -948,8 +1108,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 14:58",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 14:58",
       "pub_timestamp": "2026-12-01T14:58:00+09:00",
       "bullets": [
         "- 화성시노사민정협의회, 지역 노사민정 협력 성과 공유…상생 노동문화...",
@@ -980,8 +1140,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 13:20",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 13:20",
       "pub_timestamp": "2026-12-01T13:20:00+09:00",
       "bullets": [
         "- 가을 정취 가득한 화성, 자연 속에서 만나는 가볼 만한 곳",
@@ -1004,8 +1164,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 12:52",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 12:52",
       "pub_timestamp": "2026-12-01T12:52:00+09:00",
       "bullets": [
         "- 골프존, 무인 골프연습장 가맹사업···화성에 첫 매장",
@@ -1120,8 +1280,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 10:50",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 10:50",
       "pub_timestamp": "2026-12-01T10:50:00+09:00",
       "bullets": [
         "- 우성 래핑찰리, 화성시유기동물보호센터서 '홈커밍데이' 봉사활동 및 입...",
@@ -1226,6 +1386,13 @@
           "media": "연합뉴스",
           "time_label": "스크랩 12.02 06:30",
           "pub_timestamp": "2026-12-02T06:30:00+09:00"
+        },
+        {
+          "title": "래핑찰리, 화성 유기동물보호센터서 봉사활동 진행",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363620",
+          "media": "BIZTRIBUNE",
+          "time_label": "스크랩 12.02 20:58",
+          "pub_timestamp": "2026-12-02T20:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -1243,8 +1410,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.01 10:28",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 10:28",
       "pub_timestamp": "2026-12-01T10:28:00+09:00",
       "bullets": [
         "- 화성 중소기업, 동남아 시장서 81만6000달러 성과",
@@ -1338,8 +1505,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:54",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 07:54",
       "pub_timestamp": "2026-12-01T07:54:00+09:00",
       "bullets": [
         "- 화성특례시, 재생에너지 융복합지원사업 3년 연속 A등급 국비 13억 원 확...",
@@ -1398,8 +1565,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:02",
+      "date_group": "2026-12-01",
+      "time_label": "12.01 07:02",
       "pub_timestamp": "2026-12-01T07:02:00+09:00",
       "bullets": [
         "- [인터뷰] 배현경 화성시의회 기획행정위원장 \"시민 세금, 일상 변화로 돌...",
@@ -2710,6 +2877,13 @@
           "media": "경기일보",
           "time_label": "11.29 15:14",
           "pub_timestamp": "2026-11-29T15:14:00+09:00"
+        },
+        {
+          "title": "경기 14개 시군 경마공원 유치전…최대 변수는 '레저세 감면'",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874611&plink=ORI&cooper=NAVER",
+          "media": "SBS",
+          "time_label": "스크랩 12.02 16:52",
+          "pub_timestamp": "2026-12-02T16:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -2889,6 +3063,20 @@
           "media": "SIDAE",
           "time_label": "오늘 09:52",
           "pub_timestamp": "2026-12-02T09:52:00+09:00"
+        },
+        {
+          "title": "농진청, 농촌자원사업 성과공유회 개최··· 우수사례 12곳 선정",
+          "link": "http://www.jeollailbo.com/news/articleView.html?idxno=818579",
+          "media": "JEOLLAILBO",
+          "time_label": "스크랩 12.02 16:36",
+          "pub_timestamp": "2026-12-02T16:36:00+09:00"
+        },
+        {
+          "title": "농촌진흥청, 농촌자원사업 우수기관 선정…강원도·군산시 대상",
+          "link": "http://www.queen.co.kr/news/articleView.html?idxno=467291",
+          "media": "QUEEN",
+          "time_label": "스크랩 12.02 16:26",
+          "pub_timestamp": "2026-12-02T16:26:00+09:00"
         }
       ],
       "is_major": true,
@@ -6805,6 +6993,13 @@
           "media": "프레시안",
           "time_label": "스크랩 11.23 17:46",
           "pub_timestamp": "2026-11-23T17:46:00+09:00"
+        },
+        {
+          "title": "화성 궁평어촌체험휴양마을이 해수부 '일등어촌'인 이유는",
+          "link": "https://www.hankookilbo.com/news/article/A2026120217120003744?did=NA",
+          "media": "한국일보",
+          "time_label": "스크랩 12.02 18:14",
+          "pub_timestamp": "2026-12-02T18:14:00+09:00"
         }
       ],
       "is_major": true,
@@ -8383,6 +8578,13 @@
           "media": "CHUKKYUNG",
           "time_label": "오늘 14:28",
           "pub_timestamp": "2026-11-27T14:28:00+09:00"
+        },
+        {
+          "title": "한신대, 2026학년도 2학기 사회봉사단 ‘HAHA’ 17기 해단식",
+          "link": "https://dhnews.co.kr/news/view/1065607367691672",
+          "media": "DHNEWS",
+          "time_label": "스크랩 12.02 19:06",
+          "pub_timestamp": "2026-12-02T19:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -11075,6 +11277,41 @@
           "media": "뉴시스",
           "time_label": "오늘 14:03",
           "pub_timestamp": "2026-12-02T14:03:00+09:00"
+        },
+        {
+          "title": "이상일 \"국가철도 투자 103.6조…경기남부광역철도·경강선 연장 청신호...",
+          "link": "https://view.asiae.co.kr/article/2026120218580668237",
+          "media": "아시아경제",
+          "time_label": "스크랩 12.02 18:58",
+          "pub_timestamp": "2026-12-02T18:58:00+09:00"
+        },
+        {
+          "title": "이상일“재정투자 규모 103조 6000억원 확정...철도사업 청신호”",
+          "link": "https://www.sportsseoul.com/news/read/1653890?ref=naver",
+          "media": "스포츠서울",
+          "time_label": "스크랩 12.02 18:32",
+          "pub_timestamp": "2026-12-02T18:32:00+09:00"
+        },
+        {
+          "title": "이상일 용인시장 “국가철도 투자 103조6000억…용인 핵심 노선 반영 기...",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026120218081346194c878f8fa1_30",
+          "media": "비욘드포스트",
+          "time_label": "스크랩 12.02 18:30",
+          "pub_timestamp": "2026-12-02T18:30:00+09:00"
+        },
+        {
+          "title": "4개 市 염원 통하나… '경기남부광역철도' 국가철도망 반영",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042938",
+          "media": "기호일보",
+          "time_label": "스크랩 12.02 17:14",
+          "pub_timestamp": "2026-12-02T17:14:00+09:00"
+        },
+        {
+          "title": "이상일 \"경기남부광역철도·경강선 연장…기대하셔도 좋습니다\"",
+          "link": "https://www.etoday.co.kr/news/view/2656003",
+          "media": "ETODAY",
+          "time_label": "스크랩 12.02 16:58",
+          "pub_timestamp": "2026-12-02T16:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -13016,6 +13253,20 @@
           "media": "SHINAILBO",
           "time_label": "오늘 14:18",
           "pub_timestamp": "2026-12-02T14:18:00+09:00"
+        },
+        {
+          "title": "화성시의회, 봉담 급경사지·반월동 도서관 현장점검…내년 예산 타당성...",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=731991",
+          "media": "NEWSTNT",
+          "time_label": "스크랩 12.02 20:38",
+          "pub_timestamp": "2026-12-02T20:38:00+09:00"
+        },
+        {
+          "title": "화성시의회, 사유지 재해 예방부터 공사 재개까지…예산 투입 적정성 살...",
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196767",
+          "media": "HANKOOKI",
+          "time_label": "스크랩 12.02 16:26",
+          "pub_timestamp": "2026-12-02T16:26:00+09:00"
         }
       ],
       "is_major": true,
@@ -15363,6 +15614,13 @@
           "media": "세계일보",
           "time_label": "오늘 09:15",
           "pub_timestamp": "2026-12-02T09:15:00+09:00"
+        },
+        {
+          "title": "부동산플래닛 “10월 전국 상업업무용 빌딩 거래금액 88.0% 증가, 거래량...",
+          "link": "https://sports.khan.co.kr/article/202612022348003?pt=nv",
+          "media": "경향신문",
+          "time_label": "스크랩 12.02 23:49",
+          "pub_timestamp": "2026-12-02T23:49:00+09:00"
         }
       ],
       "is_major": true,
@@ -17965,6 +18223,13 @@
           "media": "뉴스1",
           "time_label": "스크랩 11.23 06:00",
           "pub_timestamp": "2026-11-23T06:00:00+09:00"
+        },
+        {
+          "title": "안국약품, 올해 660억 투자 승부수…고성장에 글로벌 더한다",
+          "link": "https://www.medipana.com/news/articleView.html?idxno=423210",
+          "media": "MEDIPANA",
+          "time_label": "스크랩 12.03 06:06",
+          "pub_timestamp": "2026-12-03T06:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -27646,6 +27911,13 @@
           "media": "AFLNEWS",
           "time_label": "스크랩 11.27 17:18",
           "pub_timestamp": "2026-11-27T17:18:00+09:00"
+        },
+        {
+          "title": "AI 시대, 돌봄 사각지대 줄이고 젠더 편향 막으려면",
+          "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285049",
+          "media": "WOMENNEWS",
+          "time_label": "스크랩 12.03 06:00",
+          "pub_timestamp": "2026-12-03T06:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -28011,6 +28283,13 @@
           "media": "뉴시스",
           "time_label": "스크랩 12.02 05:00",
           "pub_timestamp": "2026-12-02T05:00:00+09:00"
+        },
+        {
+          "title": "[오늘의 주요일정]경기남부(12월3일 목요일)",
+          "link": "https://www.newsis.com/view/NISX20261202_0003892805",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.03 05:00",
+          "pub_timestamp": "2026-12-03T05:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -37383,6 +37662,13 @@
           "media": "EFNEWS",
           "time_label": "오늘 14:16",
           "pub_timestamp": "2026-11-23T14:16:00+09:00"
+        },
+        {
+          "title": "화성시, 해안 안전 사각지대 줄인다…바다 위 산책로에도 '주소'",
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196762",
+          "media": "HANKOOKI",
+          "time_label": "스크랩 12.02 16:26",
+          "pub_timestamp": "2026-12-02T16:26:00+09:00"
         }
       ],
       "is_major": true,
@@ -40532,6 +40818,27 @@
           "media": "DAILYSPORTSHANKOOK",
           "time_label": "스크랩 11.25 17:34",
           "pub_timestamp": "2026-11-25T17:34:00+09:00"
+        },
+        {
+          "title": "전국장애인합창대회 시상식 개최…서울 루체온콰이어 대통령상 수상",
+          "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436235",
+          "media": "DAILYSPORTSHANKOOK",
+          "time_label": "스크랩 12.02 20:18",
+          "pub_timestamp": "2026-12-02T20:18:00+09:00"
+        },
+        {
+          "title": "장애인합창대회 대상에 서울 루체온콰이어…상금 1,000만원",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770279",
+          "media": "국제뉴스",
+          "time_label": "스크랩 12.02 17:24",
+          "pub_timestamp": "2026-12-02T17:24:00+09:00"
+        },
+        {
+          "title": "서울 루체온콰이어, '제34회 세계장애인의 날 기념 전국장애인합창대회...",
+          "link": "https://www.ablenews.co.kr/news/articleView.html?idxno=235061",
+          "media": "ABLENEWS",
+          "time_label": "스크랩 12.02 16:44",
+          "pub_timestamp": "2026-12-02T16:44:00+09:00"
         }
       ],
       "is_major": true,
