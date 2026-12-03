@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026.12.03. 12:00",
+  "updated_at": "2026.12.03. 16:00",
   "scrap_period": "전일(12.02) 08:00 ~ 금일(12.03) 08:00",
   "yesterday_label": "12.02",
   "macro_pulse": {
     "report_date": "2026-12-03",
-    "article_count": 8,
-    "overview": "급증하는 치안 수요에 대응한 화성중부경찰서 신설 국비 확보와 임신·출산 지원 복지 확대 등 시민 안전 및 체감형 보건·복지 분야에 언론 보도가 집중되었습니다.",
+    "article_count": 10,
+    "overview": "임신부 검사비 지원 등 출산 친화 복지 정책과 급증하는 치안 수요 대응을 위한 화성중부경찰서 신설 국비 확보 등 시민 체감형 복지 및 안전 현안에 언론의 관심이 집중되었습니다.",
     "main_points": [
-      "- [(가칭)화성중부경찰서 신설 추진] 총 5개 언론사 집중 보도 - 국회 본회의에서 부지매입비 및 기본설계비 18억 8,400만 원이 통과되며 총사업비 약 970억 원 규모의 관내 치안 인프라 확충 사업이 본격화되었습니다.",
-      "- [임신부 검사비 및 난임부부 엽산제 지원] 총 3개 언론사 집중 보도 - 내년 6월부터 임신 초기 필수검사 비용 최대 10만 원을 전액 시비로 지원하고 난임부부에게 엽산제를 제공하는 등 출산 지원 정책이 확대됩니다.",
-      "- [화성시 종합감사 처분요구 사안] 베타뉴스 보도 - 시 종합감사 결과 준공검사, 대가지급, 상품권 관리 등 총 29건의 지적 및 처분요구가 발생함에 따라 행정 신뢰도 제고와 철저한 개선 조치가 요구되고 있습니다.",
-      "- [청소년유해환경감시단 우수상 수상] 아시아타임즈 보도 - 화성시 청소년유해환경감시단이 정부 주최 활동 보고대회에서 우수상을 수상하며 안전한 청소년 보호 환경 구축 성과를 인정받았습니다."
+      "- [임신부 검사비 지원 및 난임부부 엽산제 지원] 총 10개 언론사 집중 보도 - 내년 6월부터 임신 초기 필수검사 비용 1인당 최대 10만 원을 전액 시비로 지원하고 난임부부 대상 엽산제를 제공하여 저출생 대응 복지를 강화함",
+      "- [가칭 화성중부경찰서 신설 사업] 총 4개 언론사 집중 보도 - 부지매입비와 기본설계비 18억 8,400만 원이 국회 본회의를 통과함에 따라 총사업비 970억 원 규모의 경찰서 신설 사업이 본격 추진 궤도에 오름",
+      "- [대중교통 소외지역 행복택시 운영 조례 개정] 총 2개 언론사 집중 보도 - 대중교통 소외지역 주민 이동권 강화를 위한 행복택시 운행 마을 및 요금 체계 정비 조례안이 시의회에 발의되며 생활 밀착형 의정 활동이 주목받음",
+      "- [화성시 종합감사 29건 처분 지적] 베타뉴스 보도 - 준공검사, 대가지급, 상품권 관리 등 시정 전반에서 총 29건의 처분요구 및 조치사항이 적발되어 재발 방지와 행정 신뢰도 제고 과제가 대두됨"
     ],
     "risk_cautions": [
       {
@@ -28,9 +28,9 @@
       }
     ],
     "summary_bullets": [
-      "급증하는 치안 수요에 대응한 화성중부경찰서 신설 국비 확보와 임신·출산 지원 복지 확대 등 시민 안전 및 체감형 보건·복지 분야에 언론 보도가 집중되었습니다.",
-      "- [(가칭)화성중부경찰서 신설 추진] 총 5개 언론사 집중 보도 - 국회 본회의에서 부지매입비 및 기본설계비 18억 8,400만 원이 통과되며 총사업비 약 970억 원 규모의 관내 치안 인프라 확충 사업이 본격화되었습니다.",
-      "- [임신부 검사비 및 난임부부 엽산제 지원] 총 3개 언론사 집중 보도 - 내년 6월부터 임신 초기 필수검사 비용 최대 10만 원을 전액 시비로 지원하고 난임부부에게 엽산제를 제공하는 등 출산 지원 정책이 확대됩니다."
+      "임신부 검사비 지원 등 출산 친화 복지 정책과 급증하는 치안 수요 대응을 위한 화성중부경찰서 신설 국비 확보 등 시민 체감형 복지 및 안전 현안에 언론의 관심이 집중되었습니다.",
+      "- [임신부 검사비 지원 및 난임부부 엽산제 지원] 총 10개 언론사 집중 보도 - 내년 6월부터 임신 초기 필수검사 비용 1인당 최대 10만 원을 전액 시비로 지원하고 난임부부 대상 엽산제를 제공하여 저출생 대응 복지를 강화함",
+      "- [가칭 화성중부경찰서 신설 사업] 총 4개 언론사 집중 보도 - 부지매입비와 기본설계비 18억 8,400만 원이 국회 본회의를 통과함에 따라 총사업비 970억 원 규모의 경찰서 신설 사업이 본격 추진 궤도에 오름"
     ],
     "theme_stats": [
       {
@@ -38,92 +38,148 @@
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
         "count": 2,
-        "ratio": 12
+        "ratio": 11
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 1,
-        "ratio": 6
+        "ratio": 5
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
         "count": 3,
-        "ratio": 18
+        "ratio": 16
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
         "count": 7,
-        "ratio": 41
+        "ratio": 37
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 4,
-        "ratio": 24
+        "count": 6,
+        "ratio": 32
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "복지 분야 행정사무감사",
-      "count": 8,
-      "category": "RISK",
-      "dept": "의회법무과",
-      "summary": "시의회 행정사무감사에서 복지 분야 사업 추진 및 예산 집행 실태에 대한 집중 점검과 행정 촉구가 이뤄졌습니다."
+      "keyword": "임신부 필수검사비 지원",
+      "count": 10,
+      "category": "POLICY",
+      "dept": "건강증진과",
+      "summary": "임신 초기 필수검사 비용 1인당 최대 10만 원 시비 지원 및 난임부부 엽산제 3개월분 제공"
     },
     {
       "rank": 2,
       "keyword": "중부경찰서 신설",
-      "count": 5,
+      "count": 8,
       "category": "POLICY",
       "dept": "안전정책과",
-      "summary": "급증하는 치안 수요 대응을 위한 중부경찰서 신설 부지매입비 및 기본설계비 예산안이 국회 본회의를 통과했습니다."
+      "summary": "치안 수요 급증 해소를 위한 총사업비 약 970억 원 규모의 경찰서 신설 부지매입비 등 국비 예산안 통과"
     },
     {
       "rank": 3,
-      "keyword": "임신부 필수검사비 지원",
-      "count": 3,
-      "category": "POLICY",
-      "dept": "건강증진과",
-      "summary": "내년 6월부터 임신 초기 필수검사 비용 최대 10만 원 전액 시비 지원 및 난임부부 엽산제 제공이 시행됩니다."
+      "keyword": "복지 행정사무감사",
+      "count": 8,
+      "category": "RISK",
+      "dept": "의회법무과",
+      "summary": "시의회 행정사무감사에서 복지 분야 사업 추진 현황 및 예산 집행 실태에 대한 집중 점검과 개선 촉구"
     },
     {
       "rank": 4,
-      "keyword": "종합감사 29건 지적",
-      "count": 1,
-      "category": "RISK",
-      "dept": "감사관",
-      "summary": "준공검사, 대가지급, 상품권 관리 등 시정 전반에서 총 29건의 종합감사 처분요구 및 조치사항이 적발되었습니다."
+      "keyword": "행복택시 운영 조례",
+      "count": 3,
+      "category": "POLICY",
+      "dept": "의회법무과",
+      "summary": "대중교통 소외지역 주민 편의 향상을 위한 행복택시 운행 마을 및 요금 정비 조례 일부개정 발의"
     },
     {
       "rank": 5,
-      "keyword": "청소년유해환경감시단 우수상",
-      "count": 1,
+      "keyword": "어르신 식사 나눔",
+      "count": 2,
       "category": "CULTURE",
-      "dept": "청소년정책과",
-      "summary": "정부 주최 청소년 유해환경감시단 활동 보고대회에서 청소년 보호 활동 성과를 인정받아 우수상을 수상했습니다."
+      "dept": "복지정책과",
+      "summary": "동탄치동천종합사회복지관에서 관내 어르신 300명을 대상으로 외식 기업의 식사 지원 봉사활동 진행"
     }
   ],
   "stats": {
-    "total": 577,
-    "major_count": 309,
-    "live_count": 268,
-    "today_count": 7,
+    "total": 579,
+    "major_count": 312,
+    "live_count": 267,
+    "today_count": 9,
     "scrap_count": 10,
     "yesterday_count": 2,
-    "policy": 393,
+    "policy": 395,
     "culture": 129,
     "risk": 55
   },
   "articles": [
+    {
+      "title": "[3일 화성시의회] 행복택시 운행 마을∙요금 정비 조례안 발의 등",
+      "link": "https://www.asiatime.co.kr/article/20261203500347",
+      "originallink": "https://www.asiatime.co.kr/article/20261203500347",
+      "media": "아시아타임즈",
+      "category": "POLICY",
+      "department": "기획조정실 의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 15:00",
+      "pub_timestamp": "2026-12-03T15:00:00+09:00",
+      "bullets": [
+        "- 최청환 화성시의원이 '대중교통 소외지역 행복택시 운영 및 지원에 관한 조례 일부개정조례안'을 대표 발의함",
+        "- 대중교통 이용이 어려운 지역 주민들의 실질적인 이동 편의 보장과 운영체계 개선에 초점을 맞춤",
+        "- 지역별 교통 여건 및 실제 이용 수요를 반영하여 행복택시 운행 대상 마을과 요금 기준 등을 정비할 계획임"
+      ],
+      "related_articles": [
+        {
+          "title": "최청환 화성시의원, 화성 행복택시 운영체계 개선",
+          "link": "http://www.breaknews.com/1256419",
+          "media": "브레이크뉴스",
+          "time_label": "오늘 14:48",
+          "pub_timestamp": "2026-12-03T14:48:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/03/.cache/512/20261203500348.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성시의회, 시민 생활 밀착형 조례 개정 잇따라",
+      "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/03/2026120350263.html",
+      "originallink": "https://gg.newdaily.co.kr/site/data/html/2026/12/03/2026120350263.html",
+      "media": "뉴데일리",
+      "category": "POLICY",
+      "department": "의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 14:56",
+      "pub_timestamp": "2026-12-03T14:56:00+09:00",
+      "bullets": [
+        "- 화성시의회가 1인가구 지원 확대, 건축물 이행강제금 부담 완화, 행복택시 정비 등 시민 생활 밀착형 조례 개정 추진",
+        "- 김상균 도시건설위원장이 1인가구 지원 사업 확대 및 건축 조례 개정안을 대표발의함",
+        "- 최청환 의원이 대중교통 소외지역 주민의 이동권 보장을 위한 행복택시 운영체계 정비 조례를 발의함"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://image.newdaily.co.kr/site/data/img/2026/12/03/2026120350263_0.jpg?u=20261203145546?u=20261203145546",
+      "telegram_sent": false
+    },
     {
       "title": "권칠승 의원, 화성에 경찰서 추가 신설 추진…970억원 사업 시동",
       "link": "https://www.cwn.kr/news/articleView.html?idxno=63301",
@@ -150,6 +206,13 @@
           "media": "KMAEIL",
           "time_label": "오늘 09:24",
           "pub_timestamp": "2026-12-03T09:24:00+09:00"
+        },
+        {
+          "title": "화성시 '화성중부경찰서' 신설 탄력…권칠승 \"차질 없이 문을 열 수 있도...",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043004",
+          "media": "기호일보",
+          "time_label": "오늘 12:58",
+          "pub_timestamp": "2026-12-03T12:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -182,6 +245,20 @@
           "media": "NEWDAILY",
           "time_label": "오늘 10:30",
           "pub_timestamp": "2026-12-03T10:30:00+09:00"
+        },
+        {
+          "title": "'인구 100만 시대' 화성시에 화성중부경찰서 신설된다",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001276",
+          "media": "ASIATODAY",
+          "time_label": "오늘 15:44",
+          "pub_timestamp": "2026-12-03T15:44:00+09:00"
+        },
+        {
+          "title": "화성중부경찰서 신설 예산 국회 통과…2033년 개서 목표",
+          "link": "https://www.pressian.com/pages/articles/2026120314001025885?utm_source=naver&utm_medium=search",
+          "media": "프레시안",
+          "time_label": "오늘 14:00",
+          "pub_timestamp": "2026-12-03T14:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -221,6 +298,55 @@
           "media": "파이낸셜뉴스",
           "time_label": "오늘 10:56",
           "pub_timestamp": "2026-12-03T10:56:00+09:00"
+        },
+        {
+          "title": "화성특례시, 임산부 검사비·난임부부 엽산제 지원…'출산·신생아 든든...",
+          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403235",
+          "media": "FNTODAY",
+          "time_label": "오늘 14:28",
+          "pub_timestamp": "2026-12-03T14:28:00+09:00"
+        },
+        {
+          "title": "화성시, 임신 초기 검사비 최대 10만 원 지원",
+          "link": "https://www.news1.kr/local/gyeonggi/6375011",
+          "media": "뉴스1",
+          "time_label": "오늘 14:09",
+          "pub_timestamp": "2026-12-03T14:09:00+09:00"
+        },
+        {
+          "title": "화성시, 임신 초기 필수검사 비용 10만원 지원",
+          "link": "https://www.jasm.co.kr/news/view/327286/?sc=Naver",
+          "media": "JASM",
+          "time_label": "오늘 13:18",
+          "pub_timestamp": "2026-12-03T13:18:00+09:00"
+        },
+        {
+          "title": "화성특례시, 민선 9기 신규 공약 '출산·신생아 든든 토탈케어' 추진",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=288572",
+          "media": "PAXETV",
+          "time_label": "오늘 13:14",
+          "pub_timestamp": "2026-12-03T13:14:00+09:00"
+        },
+        {
+          "title": "화성시, 출산·신생아 든든 토탈케어 추진",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043005",
+          "media": "기호일보",
+          "time_label": "오늘 13:06",
+          "pub_timestamp": "2026-12-03T13:06:00+09:00"
+        },
+        {
+          "title": "화성시 출산·신생아 토탈케어",
+          "link": "http://www.breaknews.com/1256376",
+          "media": "브레이크뉴스",
+          "time_label": "오늘 13:04",
+          "pub_timestamp": "2026-12-03T13:04:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 임신 준비부터 초기 건강관리까지…출산·신생아 토탈...",
+          "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33634",
+          "media": "현장뉴스",
+          "time_label": "오늘 12:00",
+          "pub_timestamp": "2026-12-03T12:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -294,8 +420,16 @@
         "- 관내 지역 어르신 300명을 대상으로 쌀국수 등 점심 식사 제공 봉사활동 진행",
         "- 화성시 복지시설과 민간 기업이 협력해 관내 취약 어르신 대상 나눔 복지 실천"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "‘포메인 사랑나눔 DAY’, 화성 동탄 어르신 300명 위한 쌀국수 급식 봉...",
+          "link": "https://view.asiae.co.kr/article/2026120309193728003",
+          "media": "아시아경제",
+          "time_label": "오늘 09:20",
+          "pub_timestamp": "2026-12-03T09:20:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "",
       "telegram_sent": false
     },
@@ -888,6 +1022,13 @@
           "media": "ASIATODAY",
           "time_label": "오늘 10:38",
           "pub_timestamp": "2026-12-03T10:38:00+09:00"
+        },
+        {
+          "title": "[경기] 화성시, 황금해안길에 도로명·기초번호 부여",
+          "link": "https://www.ytn.co.kr/_ln/0115_202612031419003464",
+          "media": "YTN",
+          "time_label": "오늘 14:19",
+          "pub_timestamp": "2026-12-03T14:19:00+09:00"
         }
       ],
       "is_major": true,
@@ -1031,6 +1172,20 @@
           "media": "서울신문",
           "time_label": "오늘 10:53",
           "pub_timestamp": "2026-12-03T10:53:00+09:00"
+        },
+        {
+          "title": "화성특례시, 내년 6월부터 '출산·신생아 든든 토탈케어' 가동…아이 낳...",
+          "link": "https://www.eroun.net/news/articleView.html?idxno=97460",
+          "media": "EROUN",
+          "time_label": "오늘 14:36",
+          "pub_timestamp": "2026-12-03T14:36:00+09:00"
+        },
+        {
+          "title": "[화성 24시] 화성시, 임신 준비부터 출산까지 '든든 토탈케어' 지원 확대",
+          "link": "https://www.sisajournal.com/news/articleView.html?idxno=396189",
+          "media": "SISAJOURNAL",
+          "time_label": "오늘 13:45",
+          "pub_timestamp": "2026-12-03T13:45:00+09:00"
         }
       ],
       "is_major": true,
@@ -3066,6 +3221,20 @@
           "media": "뉴시스",
           "time_label": "오늘 11:10",
           "pub_timestamp": "2026-12-01T11:10:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 화성시, 2027년 임신·출산 지원 확대",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804460",
+          "media": "WEEKLYTODAY",
+          "time_label": "오늘 15:38",
+          "pub_timestamp": "2026-12-03T15:38:00+09:00"
+        },
+        {
+          "title": "화성특례시, 산부인과 임신 초기 검사비도 지원…2027년 ‘든든 토탈케...",
+          "link": "https://www.g-enews.com/view.php?ud=202612031112116468d6b0ab7f1c_1",
+          "media": "G-ENEWS",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-03T13:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -3336,6 +3505,13 @@
           "media": "브레이크뉴스",
           "time_label": "오늘 09:32",
           "pub_timestamp": "2026-12-03T09:32:00+09:00"
+        },
+        {
+          "title": "화성특례시 동탄구보건소, 맞춤형 재활서비스 성과 인정···경기도지사...",
+          "link": "https://www.kmaeil.com/news/articleView.html?idxno=660919",
+          "media": "KMAEIL",
+          "time_label": "오늘 15:40",
+          "pub_timestamp": "2026-12-03T15:40:00+09:00"
         }
       ],
       "is_major": true,
@@ -5388,8 +5564,16 @@
         "- 사조씨푸드(014710)가 경기도 화성시 하인즈 남양물류센터의 토지와 건물을 900억원에 취득하는 거래를 마무리했다. 회사가 26일 제출한 합병등종료보고서(자산양수도)에 따르면 잔...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "[Biz뷰] 900억 물류센터 인수한 사조씨푸드, 부채비율 148%로 껑충",
+          "link": "https://theviewers.co.kr/View.aspx?No=4342210",
+          "media": "THEVIEWERS",
+          "time_label": "오늘 15:52",
+          "pub_timestamp": "2026-12-03T15:52:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://www.vegannews.co.kr/data/photos/aimaker/2026112686057c.gif",
       "telegram_sent": false
     },
@@ -10910,6 +11094,13 @@
           "media": "PHARMNEWS",
           "time_label": "오늘 10:40",
           "pub_timestamp": "2026-12-03T10:40:00+09:00"
+        },
+        {
+          "title": "건강보험 일산병원, 경기도 보건소 지역사회중심재활사업 성과 공유",
+          "link": "https://www.rapportian.com/news/articleView.html?idxno=243233",
+          "media": "RAPPORTIAN",
+          "time_label": "오늘 15:24",
+          "pub_timestamp": "2026-12-03T15:24:00+09:00"
         }
       ],
       "is_major": true,
@@ -11606,6 +11797,20 @@
           "media": "투어뉴스21",
           "time_label": "스크랩 12.02 19:14",
           "pub_timestamp": "2026-12-02T19:14:00+09:00"
+        },
+        {
+          "title": "2035년까지 'GTX D·E·F' 추진…국가철도망에 반영",
+          "link": "https://www.newsis.com/view/NISX20261203_0003893810",
+          "media": "뉴시스",
+          "time_label": "오늘 13:44",
+          "pub_timestamp": "2026-12-03T13:44:00+09:00"
+        },
+        {
+          "title": "2, 3기 신도시 검단-왕숙 등 지나는 GTX-D·E·F 2035년까지 추진",
+          "link": "https://www.donga.com/news/Economy/article/all/20261203/135133855/2",
+          "media": "동아일보",
+          "time_label": "스크랩 12.03 04:33",
+          "pub_timestamp": "2026-12-03T04:33:00+09:00"
         }
       ],
       "is_major": true,
@@ -15291,6 +15496,20 @@
           "media": "VEGANNEWS",
           "time_label": "오늘 08:20",
           "pub_timestamp": "2026-12-03T08:20:00+09:00"
+        },
+        {
+          "title": "\"주거여건 다 갖췄다\" KCC건설 '향남역 그로브 스위첸' 선착순 분양",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=03086486645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "media": "이데일리",
+          "time_label": "오늘 13:49",
+          "pub_timestamp": "2026-12-03T13:49:00+09:00"
+        },
+        {
+          "title": "대체 불가한 입지 “공품아가 뜬다” KCC건설, ‘향남역 그로브 스위첸...",
+          "link": "https://view.asiae.co.kr/article/2026120313304257146",
+          "media": "아시아경제",
+          "time_label": "오늘 13:40",
+          "pub_timestamp": "2026-12-03T13:40:00+09:00"
         }
       ],
       "is_major": true,
@@ -17821,6 +18040,20 @@
           "media": "경기일보",
           "time_label": "스크랩 11.30 17:44",
           "pub_timestamp": "2026-11-30T17:44:00+09:00"
+        },
+        {
+          "title": "오진택 경기도의원, 추미애 지사에 신안산선 새솔역 신설 건의…새솔동...",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=838979",
+          "media": "NSPNA",
+          "time_label": "오늘 14:12",
+          "pub_timestamp": "2026-12-03T14:12:00+09:00"
+        },
+        {
+          "title": "오진택 경기도의원, 신안산선 새솔역 신설·광역교통대책 마련 촉구",
+          "link": "https://www.kmaeil.com/news/articleView.html?idxno=660883",
+          "media": "KMAEIL",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-03T13:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -20682,6 +20915,13 @@
           "media": "서울신문",
           "time_label": "스크랩 11.22 11:00",
           "pub_timestamp": "2026-11-22T11:00:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 경기도, 창업기업 성장 단계별 지원 강화",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804461",
+          "media": "WEEKLYTODAY",
+          "time_label": "오늘 15:40",
+          "pub_timestamp": "2026-12-03T15:40:00+09:00"
         }
       ],
       "is_major": true,
@@ -26865,6 +27105,13 @@
           "media": "인천일보",
           "time_label": "오늘 09:16",
           "pub_timestamp": "2026-12-03T09:16:00+09:00"
+        },
+        {
+          "title": "김근엽 화성특례시 주민자치협의회장, 지방자치발전 유공 대통령 표창",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922271",
+          "media": "경기일보",
+          "time_label": "오늘 14:04",
+          "pub_timestamp": "2026-12-03T14:04:00+09:00"
         }
       ],
       "is_major": true,
@@ -29961,6 +30208,13 @@
           "media": "WEEKLYTODAY",
           "time_label": "오늘 13:24",
           "pub_timestamp": "2026-11-03T13:24:00+09:00"
+        },
+        {
+          "title": "김상균 화성시의원, 주거용 건축물 이행강제금 감경",
+          "link": "http://www.breaknews.com/1256420",
+          "media": "브레이크뉴스",
+          "time_label": "오늘 14:48",
+          "pub_timestamp": "2026-12-03T14:48:00+09:00"
         }
       ],
       "is_major": true,
@@ -32793,6 +33047,111 @@
           "media": "NEWSWORKS",
           "time_label": "오늘 15:46",
           "pub_timestamp": "2026-12-02T15:46:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 140주 만에 하락 전환…강남3구 이어 '마용성'도 약세",
+          "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126172",
+          "media": "DELIGHTI",
+          "time_label": "오늘 15:46",
+          "pub_timestamp": "2026-12-03T15:46:00+09:00"
+        },
+        {
+          "title": "서울아파트값 2년 8개월만에 하락 전환",
+          "link": "https://www.viewsnnews.com/article?q=240126",
+          "media": "VIEWSNNEWS",
+          "time_label": "오늘 15:36",
+          "pub_timestamp": "2026-12-03T15:36:00+09:00"
+        },
+        {
+          "title": "KB부동산 서울 매수우위지수, 1년 9개월래 최저",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447919",
+          "media": "EINFOMAX",
+          "time_label": "오늘 15:16",
+          "pub_timestamp": "2026-12-03T15:16:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 94주 연속 상승 끝에 '뚝'…2년 8개월 만에 하락 전환",
+          "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234393",
+          "media": "매일경제",
+          "time_label": "오늘 15:10",
+          "pub_timestamp": "2026-12-03T15:10:00+09:00"
+        },
+        {
+          "title": "서울 아파트 매매가격 0.01% 떨어져…2년 8개월 만에 하락 전환",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876263&plink=ORI&cooper=NAVER",
+          "media": "SBS",
+          "time_label": "오늘 15:07",
+          "pub_timestamp": "2026-12-03T15:07:00+09:00"
+        },
+        {
+          "title": "끝내 서울 아파트값 140주 만에 하락 전환…강남3구 이어 한강벨트도 약...",
+          "link": "http://www.segyebiz.com/newsView/20261203513056?OutUrl=naver",
+          "media": "SEGYEBIZ",
+          "time_label": "오늘 14:54",
+          "pub_timestamp": "2026-12-03T14:54:00+09:00"
+        },
+        {
+          "title": "서울 아파트 매맷값 0.01%↓... 2년8개월만에 감소 전환",
+          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889405",
+          "media": "GETNEWS",
+          "time_label": "오늘 14:52",
+          "pub_timestamp": "2026-12-03T14:52:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 94주 상승 행진 끝났다…강남3구 이어 마용성도 하락",
+          "link": "https://www.ekn.kr/web/view.php?key=20261203023138206",
+          "media": "EKN",
+          "time_label": "오늘 14:38",
+          "pub_timestamp": "2026-12-03T14:38:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 2년 8개월 만에 하락 전환…140주 상승세 마침표",
+          "link": "https://www.goodnews1.com/news/articleView.html?idxno=466967",
+          "media": "GOODNEWS1",
+          "time_label": "오늘 14:30",
+          "pub_timestamp": "2026-12-03T14:30:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 0.01% 하락 전환...강남3구 하락세 지속",
+          "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141695",
+          "media": "NEWSLOCK",
+          "time_label": "오늘 14:26",
+          "pub_timestamp": "2026-12-03T14:26:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 하락 전환…강남3구 이어 마용성도 '마이너스'",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733851",
+          "media": "EBN",
+          "time_label": "오늘 14:16",
+          "pub_timestamp": "2026-12-03T14:16:00+09:00"
+        },
+        {
+          "title": "강남 급매물 속출한다더니…서울 아파트 2년8개월 만에 꺾였다",
+          "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030115&t=NN",
+          "media": "WOWTV",
+          "time_label": "오늘 14:16",
+          "pub_timestamp": "2026-12-03T14:16:00+09:00"
+        },
+        {
+          "title": "140주 만에 멈춘 '서울 아파트값'…0.01% 하락 전환",
+          "link": "https://www.youthdaily.co.kr/news/article.html?no=230710",
+          "media": "YOUTHDAILY",
+          "time_label": "오늘 14:10",
+          "pub_timestamp": "2026-12-03T14:10:00+09:00"
+        },
+        {
+          "title": "서울 아파트 매매가격 0.01%↓…2년8개월만에 하락 전환",
+          "link": "https://www.yna.co.kr/view/AKR20261203094200003?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "오늘 14:00",
+          "pub_timestamp": "2026-12-03T14:00:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 95주 만에 하락 반전···마포구 하락 전환 등 10개 자치...",
+          "link": "https://www.khan.co.kr/article/202612031400001",
+          "media": "경향신문",
+          "time_label": "오늘 14:00",
+          "pub_timestamp": "2026-12-03T14:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -39933,6 +40292,13 @@
           "media": "4TH",
           "time_label": "오늘 09:36",
           "pub_timestamp": "2026-12-02T09:36:00+09:00"
+        },
+        {
+          "title": "발언하는 강신철 국방부 장관",
+          "link": "https://www.newsis.com/view/NISI20261203_0021554845",
+          "media": "뉴시스",
+          "time_label": "오늘 15:35",
+          "pub_timestamp": "2026-12-03T15:35:00+09:00"
         }
       ],
       "is_major": true,
