@@ -1,129 +1,324 @@
 {
-  "updated_at": "2026.12.03. 16:00",
-  "scrap_period": "전일(12.02) 08:00 ~ 금일(12.03) 08:00",
-  "yesterday_label": "12.02",
+  "updated_at": "2026.12.04. 08:00",
+  "scrap_period": "전일(12.03) 08:00 ~ 금일(12.04) 08:00",
+  "yesterday_label": "12.03",
   "macro_pulse": {
-    "report_date": "2026-12-03",
-    "article_count": 10,
-    "overview": "임신부 검사비 지원 등 출산 친화 복지 정책과 급증하는 치안 수요 대응을 위한 화성중부경찰서 신설 국비 확보 등 시민 체감형 복지 및 안전 현안에 언론의 관심이 집중되었습니다.",
+    "report_date": "2026-12-04",
+    "article_count": 2,
+    "overview": "금일 언론은 1인가구 맞춤형 지원 강화를 위한 자치법규 정비 동향과 함께, 야생조류 구제 과정에서 제기된 총기 행정의 안전성 확보 필요성을 주요 현안으로 다루었습니다.",
     "main_points": [
-      "- [임신부 검사비 지원 및 난임부부 엽산제 지원] 총 10개 언론사 집중 보도 - 내년 6월부터 임신 초기 필수검사 비용 1인당 최대 10만 원을 전액 시비로 지원하고 난임부부 대상 엽산제를 제공하여 저출생 대응 복지를 강화함",
-      "- [가칭 화성중부경찰서 신설 사업] 총 4개 언론사 집중 보도 - 부지매입비와 기본설계비 18억 8,400만 원이 국회 본회의를 통과함에 따라 총사업비 970억 원 규모의 경찰서 신설 사업이 본격 추진 궤도에 오름",
-      "- [대중교통 소외지역 행복택시 운영 조례 개정] 총 2개 언론사 집중 보도 - 대중교통 소외지역 주민 이동권 강화를 위한 행복택시 운행 마을 및 요금 체계 정비 조례안이 시의회에 발의되며 생활 밀착형 의정 활동이 주목받음",
-      "- [화성시 종합감사 29건 처분 지적] 베타뉴스 보도 - 준공검사, 대가지급, 상품권 관리 등 시정 전반에서 총 29건의 처분요구 및 조치사항이 적발되어 재발 방지와 행정 신뢰도 제고 과제가 대두됨"
+      "- [화성시 1인가구 지원 조례 일부개정조례안 대표발의] 총 5개 언론사 집중 보도 - 화성특례시의회 김상균 도시건설위원장이 1인가구 지원 체계를 고도화하기 위한 조례 일부개정조례안을 대표발의함",
+      "- [민물 가마우지 구제 공기총 포획 승인 논란] 경기일보 보도 - 낚시터 가마우지 구제를 위해 군부대 및 민가 인근 지역에 공기총 포획을 승인함에 따라 안전 관리를 위한 총기 행정 쇄신 필요성이 제기됨"
     ],
     "risk_cautions": [
       {
-        "title": "29건의 감사 지적, 화성시가 답해야 할 것은 처분 숫자가 아니다",
-        "media": "베타뉴스",
-        "link": "https://www.betanews.net/article/view/beta202611280040",
-        "time_label": "스크랩 12.03 07:46",
-        "pub_timestamp": "2026-12-03T07:46:00+09:00",
-        "department": "감사관",
+        "title": "[연무대] ‘사거리 1km 총구’… 화성시 총기 행정 쇄신 시급",
+        "media": "경기일보",
+        "link": "http://www.kgnews.co.kr/news/article.html?no=922258",
+        "time_label": "스크랩 12.04 06:02",
+        "pub_timestamp": "2026-12-04T06:02:00+09:00",
+        "department": "환경정책과",
         "bullets": [
-          "- 화성시 종합감사 결과 준공검사, 대가지급, 상품권 관리 등 총 29건의 처분요구 및 조치사항이 적발됨",
-          "- 감사에서 지적된 29건에 대한 화성시 행정의 실질적인 개선 및 후속 조치 마련이 요구됨",
-          "- 단순 처분 결과 확인을 넘어 유사 사례 재발 방지를 위한 행정 책임성과 시스템 점검 필요성 제기"
+          "- 화성시가 관내 낚시터 민물 가마우지 구제를 위해 군부대와 민가 인근 지역에 공기총 포획 허가를 승인함",
+          "- 유효·최대 사거리가 1km에 달하는 고위험 총기 사용을 주거지 인근에 허가해 안전불감증 논란 야기",
+          "- 비살상 대안 검토 없는 관행적 승인 등 지자체 유해조수 총기 허가 행정의 쇄신 필요성 제기"
         ]
       }
     ],
     "summary_bullets": [
-      "임신부 검사비 지원 등 출산 친화 복지 정책과 급증하는 치안 수요 대응을 위한 화성중부경찰서 신설 국비 확보 등 시민 체감형 복지 및 안전 현안에 언론의 관심이 집중되었습니다.",
-      "- [임신부 검사비 지원 및 난임부부 엽산제 지원] 총 10개 언론사 집중 보도 - 내년 6월부터 임신 초기 필수검사 비용 1인당 최대 10만 원을 전액 시비로 지원하고 난임부부 대상 엽산제를 제공하여 저출생 대응 복지를 강화함",
-      "- [가칭 화성중부경찰서 신설 사업] 총 4개 언론사 집중 보도 - 부지매입비와 기본설계비 18억 8,400만 원이 국회 본회의를 통과함에 따라 총사업비 970억 원 규모의 경찰서 신설 사업이 본격 추진 궤도에 오름"
+      "금일 언론은 1인가구 맞춤형 지원 강화를 위한 자치법규 정비 동향과 함께, 야생조류 구제 과정에서 제기된 총기 행정의 안전성 확보 필요성을 주요 현안으로 다루었습니다.",
+      "- [화성시 1인가구 지원 조례 일부개정조례안 대표발의] 총 5개 언론사 집중 보도 - 화성특례시의회 김상균 도시건설위원장이 1인가구 지원 체계를 고도화하기 위한 조례 일부개정조례안을 대표발의함",
+      "- [민물 가마우지 구제 공기총 포획 승인 논란] 경기일보 보도 - 낚시터 가마우지 구제를 위해 군부대 및 민가 인근 지역에 공기총 포획을 승인함에 따라 안전 관리를 위한 총기 행정 쇄신 필요성이 제기됨"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 2,
-        "ratio": 11
+        "count": 1,
+        "ratio": 6
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 1,
-        "ratio": 5
+        "ratio": 6
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 3,
-        "ratio": 16
+        "count": 1,
+        "ratio": 6
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 7,
-        "ratio": 37
+        "count": 10,
+        "ratio": 62
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 6,
-        "ratio": 32
+        "count": 3,
+        "ratio": 19
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "임신부 필수검사비 지원",
-      "count": 10,
+      "keyword": "임신부 검사비 지원",
+      "count": 17,
       "category": "POLICY",
       "dept": "건강증진과",
-      "summary": "임신 초기 필수검사 비용 1인당 최대 10만 원 시비 지원 및 난임부부 엽산제 3개월분 제공"
+      "summary": "임신 초기 필수검사 비용 최대 10만 원 전액 시비 지원 및 난임부부 엽산제 제공 정책 추진"
     },
     {
       "rank": 2,
       "keyword": "중부경찰서 신설",
-      "count": 8,
+      "count": 10,
       "category": "POLICY",
       "dept": "안전정책과",
-      "summary": "치안 수요 급증 해소를 위한 총사업비 약 970억 원 규모의 경찰서 신설 부지매입비 등 국비 예산안 통과"
+      "summary": "치안 수요 급증 대응을 위한 총사업비 약 970억 원 규모의 중부경찰서 신설 예산안 국회 본회의 통과"
     },
     {
       "rank": 3,
-      "keyword": "복지 행정사무감사",
-      "count": 8,
-      "category": "RISK",
+      "keyword": "1인가구 지원 조례",
+      "count": 5,
+      "category": "POLICY",
       "dept": "의회법무과",
-      "summary": "시의회 행정사무감사에서 복지 분야 사업 추진 현황 및 예산 집행 실태에 대한 집중 점검과 개선 촉구"
+      "summary": "1인가구 맞춤형 복지 및 지원 강화를 위한 시의회 조례 일부개정안 대표발의"
     },
     {
       "rank": 4,
-      "keyword": "행복택시 운영 조례",
-      "count": 3,
+      "keyword": "행복택시 조례",
+      "count": 4,
       "category": "POLICY",
       "dept": "의회법무과",
-      "summary": "대중교통 소외지역 주민 편의 향상을 위한 행복택시 운행 마을 및 요금 정비 조례 일부개정 발의"
+      "summary": "대중교통 소외지역 주민 이동 편의를 위한 행복택시 운행 마을 및 요금 정비 조례안 발의"
     },
     {
       "rank": 5,
-      "keyword": "어르신 식사 나눔",
+      "keyword": "가마우지 총기 포획",
       "count": 2,
-      "category": "CULTURE",
-      "dept": "복지정책과",
-      "summary": "동탄치동천종합사회복지관에서 관내 어르신 300명을 대상으로 외식 기업의 식사 지원 봉사활동 진행"
+      "category": "RISK",
+      "dept": "환경정책과",
+      "summary": "어천저수지 일대 군부대 및 민가 인근 유해조수 포획 목적의 공기총 사용 허가 승인으로 안전 논란 대두"
     }
   ],
   "stats": {
-    "total": 579,
-    "major_count": 312,
-    "live_count": 267,
-    "today_count": 9,
-    "scrap_count": 10,
-    "yesterday_count": 2,
-    "policy": 395,
-    "culture": 129,
-    "risk": 55
+    "total": 586,
+    "major_count": 317,
+    "live_count": 269,
+    "today_count": 0,
+    "scrap_count": 16,
+    "yesterday_count": 1,
+    "policy": 397,
+    "culture": 130,
+    "risk": 59
   },
   "articles": [
+    {
+      "title": "김상균 도시건설위원장, '화성시 1인가구 지원 조례 일부개정조례안' 대...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2027052",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2027052",
+      "media": "매일일보",
+      "category": "POLICY",
+      "department": "의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.04 07:20",
+      "pub_timestamp": "2026-12-04T07:20:00+09:00",
+      "bullets": [
+        "- 화성특례시의회 김상균 도시건설위원장이 '화성시 1인가구 지원 조례 일부개정조례안'을 대표발의함",
+        "- 1인가구 증가 및 사회구조 변화에 대응해 지원사업 범위를 넓히고 관계 기관 간 협력체계를 명확화함",
+        "- 기존 커뮤니티 지원을 넘어 사회관계망 형성과 공동체 활성화 등 안정적인 생활환경 조성 추진"
+      ],
+      "related_articles": [
+        {
+          "title": "김상균 화성시의원, 1인가구 지원 조례 개정안 대표발의…지원대상 확대",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771976",
+          "media": "국제뉴스",
+          "time_label": "스크랩 12.03 23:10",
+          "pub_timestamp": "2026-12-03T23:10:00+09:00"
+        },
+        {
+          "title": "화성특례시의회 김상균 위원장, 1인가구 지원·건축행정 개선 조례안 2건...",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160285373588521",
+          "media": "시민일보",
+          "time_label": "스크랩 12.03 18:10",
+          "pub_timestamp": "2026-12-03T18:10:00+09:00"
+        },
+        {
+          "title": "화성시의회 김상균 도시건설위원장, 1인가구 지원 확대 나서",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500574",
+          "media": "이뉴스투데이",
+          "time_label": "스크랩 12.03 16:00",
+          "pub_timestamp": "2026-12-03T16:00:00+09:00"
+        },
+        {
+          "title": "김상균 화성시의원, 주거용 건축물 이행강제금 감경",
+          "link": "http://www.breaknews.com/1256420",
+          "media": "브레이크뉴스",
+          "time_label": "스크랩 12.03 14:48",
+          "pub_timestamp": "2026-12-03T14:48:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://cdn.m-i.kr/news/photo/202612/2027052_2027984_236.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "[연무대] ‘사거리 1km 총구’… 화성시 총기 행정 쇄신 시급",
+      "link": "http://www.kgnews.co.kr/news/article.html?no=922258",
+      "originallink": "http://www.kgnews.co.kr/news/article.html?no=922258",
+      "media": "경기일보",
+      "category": "RISK",
+      "department": "환경정책과",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.04 06:02",
+      "pub_timestamp": "2026-12-04T06:02:00+09:00",
+      "bullets": [
+        "- 화성시가 관내 낚시터 민물 가마우지 구제를 위해 군부대와 민가 인근 지역에 공기총 포획 허가를 승인함",
+        "- 유효·최대 사거리가 1km에 달하는 고위험 총기 사용을 주거지 인근에 허가해 안전불감증 논란 야기",
+        "- 비살상 대안 검토 없는 관행적 승인 등 지자체 유해조수 총기 허가 행정의 쇄신 필요성 제기"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://www.kgnews.co.kr/data/photos/20261249/art_17962718882533_0e1fce.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "안성시 구제역에 경기남부 방역 강화…화성시 역학농장 정보는 제한적 ...",
+      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722774",
+      "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722774",
+      "media": "뉴스프리존",
+      "category": "RISK",
+      "department": "축산정책과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 18:22",
+      "pub_timestamp": "2026-12-03T18:22:00+09:00",
+      "bullets": [
+        "- 안성시 구제역 발생 여파로 화성시 양감면 소재 2,000두 규모 역학 관련 농장에 이동제한 조치 단행",
+        "- 화성시는 개인정보 보호 등을 이유로 역학농장 관련 세부 정보 및 추가 설명 공개를 유보",
+        "- 인접 지자체와 비교해 방역 정보 공개에 소극적이라며 행정의 설명 책임을 묻는 비판 제기"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/722774_772625_1833_v150.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "[바뀌는 우리동네] 화성시, 내년부터 출산 비용 덜어준다",
+      "link": "https://www.nspna.com/news/?mode=view&newsid=839031",
+      "originallink": "https://www.nspna.com/news/?mode=view&newsid=839031",
+      "media": "NSP통신",
+      "category": "POLICY",
+      "department": "화성시보건소",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 17:36",
+      "pub_timestamp": "2026-12-03T17:36:00+09:00",
+      "bullets": [
+        "- 화성시가 내년부터 관내 임산부와 난임부부 등을 대상으로 출산 비용 부담을 덜어주는 지원 정책을 추진함",
+        "- 엽산제 제공 및 난임 지원 등 임신 준비부터 출산까지 실질적인 혜택을 확대할 예정임",
+        "- 출산 가정의 경제적 부담을 경감하고 아이 낳기 좋은 출산 친화적 환경을 조성하고자 함"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://file.nspna.com/news/2026/12/03/20261203160917_839031_1.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "군부대·민가 코앞에서 ‘총기 포획 허가’… 화성시 효행구청, 주먹구...",
+      "link": "https://www.kgnews.co.kr/news/article.html?no=922366",
+      "originallink": "https://www.kgnews.co.kr/news/article.html?no=922366",
+      "media": "경기일보",
+      "category": "RISK",
+      "department": "환경정책과",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 17:04",
+      "pub_timestamp": "2026-12-03T17:04:00+09:00",
+      "bullets": [
+        "- 화성시 매송면 어천저수지 일대에 유해조수(민물가마우지) 퇴치 목적의 총기 포획 허가가 발급됨",
+        "- 포획 허가지가 51사단 군부대 및 민가와 인접해 주민 불안과 총기 안전사고 우려가 제기됨",
+        "- 사전 입지 검토와 안전 대책 없이 무리하게 총기 포획을 허가했다는 비판이 일고 있음"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://www.kgnews.co.kr/data/photos/20261249/art_1796277063318_8df352.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성소방서, 어린이 불조심 포스터 공모전 입상작 7점 선정",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091189",
+      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091189",
+      "media": "신아일보",
+      "category": "CULTURE",
+      "department": "안전정책과",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 16:34",
+      "pub_timestamp": "2026-12-03T16:34:00+09:00",
+      "bullets": [
+        "- 화성소방서가 불조심 강조의 달을 맞아 관내 초등학생 대상 '어린이 불조심 포스터 공모전' 입상작 7점 선정",
+        "- 화재 대피요령, 소화기 비치 등 일상 화재예방 수칙을 주제로 총 33점 출품작 중 창의성·완성도 심사",
+        "- 관내 어린이들의 화재예방 의식 제고 및 안전문화 확산 도모"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.shinailbo.co.kr/news/photo/202612/5091189_2088356_231.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "[신도시 광역철도, 어긋난 궤도] ② 위례는 개발사가 100%, 타 시군은 도...",
+      "link": "https://www.kgnews.co.kr/news/article.html?no=922135",
+      "originallink": "https://www.kgnews.co.kr/news/article.html?no=922135",
+      "media": "경기일보",
+      "category": "RISK",
+      "department": "트램건설추진단",
+      "dept_label": "참고",
+      "theme_id": "TRANSIT_INFRA",
+      "theme": "광역 교통망 · 균형발전 도시인프라",
+      "theme_short": "교통·도시",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 16:16",
+      "pub_timestamp": "2026-12-03T16:16:00+09:00",
+      "bullets": [
+        "- 화성시가 2031년 개통 목표인 동탄도시철도(트램)의 건설비 증가분을 고스란히 떠안을 위기에 직면함",
+        "- LH·GH 분담금이 정액 고정된 상황에서 경기도마저 시군 주관 사업을 이유로 도비 지원에 소극적임",
+        "- 용인·의정부 등 타 시군과의 재원 분담 형평성 문제가 제기되며 화성시의 과도한 재정 부담이 우려됨"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://www.kgnews.co.kr/data/photos/20261249/art_17961848525171_b35106.jpg",
+      "telegram_sent": true
+    },
     {
       "title": "[3일 화성시의회] 행복택시 운행 마을∙요금 정비 조례안 발의 등",
       "link": "https://www.asiatime.co.kr/article/20261203500347",
@@ -135,8 +330,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:00",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 15:00",
       "pub_timestamp": "2026-12-03T15:00:00+09:00",
       "bullets": [
         "- 최청환 화성시의원이 '대중교통 소외지역 행복택시 운영 및 지원에 관한 조례 일부개정조례안'을 대표 발의함",
@@ -150,6 +345,20 @@
           "media": "브레이크뉴스",
           "time_label": "오늘 14:48",
           "pub_timestamp": "2026-12-03T14:48:00+09:00"
+        },
+        {
+          "title": "화성시의회 최청환 도시건설위원회 부위원장, 행복택시 운영 개선 조례...",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2027051",
+          "media": "매일일보",
+          "time_label": "스크랩 12.04 07:20",
+          "pub_timestamp": "2026-12-04T07:20:00+09:00"
+        },
+        {
+          "title": "화성시의회 최청환 도시건설부위원장, 행복택시 운영체계 개선 추진",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500576",
+          "media": "이뉴스투데이",
+          "time_label": "스크랩 12.03 16:10",
+          "pub_timestamp": "2026-12-03T16:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -167,8 +376,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 14:56",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 14:56",
       "pub_timestamp": "2026-12-03T14:56:00+09:00",
       "bullets": [
         "- 화성시의회가 1인가구 지원 확대, 건축물 이행강제금 부담 완화, 행복택시 정비 등 시민 생활 밀착형 조례 개정 추진",
@@ -191,8 +400,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:48",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 11:48",
       "pub_timestamp": "2026-12-03T11:48:00+09:00",
       "bullets": [
         "- 화성 관내 치안 수요 급증 대응을 위해 총사업비 약 970억 원 규모의 (가칭)화성중부경찰서 신설 사업 본격 추진",
@@ -213,6 +422,27 @@
           "media": "기호일보",
           "time_label": "오늘 12:58",
           "pub_timestamp": "2026-12-03T12:58:00+09:00"
+        },
+        {
+          "title": "권칠승 국회의원, 화성중부경찰서 신설 예산 확보…부지 매입·설계비 ...",
+          "link": "https://www.etnews.com/20261203000499",
+          "media": "전자신문",
+          "time_label": "스크랩 12.03 20:09",
+          "pub_timestamp": "2026-12-03T20:09:00+09:00"
+        },
+        {
+          "title": "화성중부경찰서 신설 예산 19억 반영, 2030년까지 경기남부에 경찰서 4곳...",
+          "link": "https://www.joongboo.com/news/articleView.html?idxno=363744427",
+          "media": "중부일보",
+          "time_label": "스크랩 12.03 17:32",
+          "pub_timestamp": "2026-12-03T17:32:00+09:00"
+        },
+        {
+          "title": "권칠승 의원, 화성중부경찰서 신설 예산 확보…사업 본격화",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091181",
+          "media": "SHINAILBO",
+          "time_label": "스크랩 12.03 16:34",
+          "pub_timestamp": "2026-12-03T16:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -230,8 +460,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:30",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 11:30",
       "pub_timestamp": "2026-12-03T11:30:00+09:00",
       "bullets": [
         "- 가칭 화성중부경찰서 신설을 위한 부지매입비 및 기본설계비 18억 8,400만 원이 국회 본회의를 통과함",
@@ -276,8 +506,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:22",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 11:22",
       "pub_timestamp": "2026-12-03T11:22:00+09:00",
       "bullets": [
         "- 화성시가 내년 6월부터 임신 초기(6~11주) 필수검사 비용을 1인당 최대 10만 원 전액 시비로 지원함",
@@ -347,6 +577,48 @@
           "media": "현장뉴스",
           "time_label": "오늘 12:00",
           "pub_timestamp": "2026-12-03T12:00:00+09:00"
+        },
+        {
+          "title": "화성특례시, 임신 초기 검사비·난임부부 엽산제 지원 확대",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160272232685963",
+          "media": "시민일보",
+          "time_label": "스크랩 12.03 18:10",
+          "pub_timestamp": "2026-12-03T18:10:00+09:00"
+        },
+        {
+          "title": "화성시, 내년 6월부터 임산부 필수검사비 지원",
+          "link": "https://news-s.kr/view.html?id=L2612031727262a05",
+          "media": "NEWS-S",
+          "time_label": "스크랩 12.03 17:32",
+          "pub_timestamp": "2026-12-03T17:32:00+09:00"
+        },
+        {
+          "title": "화성특례시, 2027년 6월부터 산부인과 초기 검사비 최대 10만 원 지원",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922377",
+          "media": "경기일보",
+          "time_label": "스크랩 12.03 17:20",
+          "pub_timestamp": "2026-12-03T17:20:00+09:00"
+        },
+        {
+          "title": "화성특례시, 내년 6월 임산부 초기검사비·난임부부 엽산 지원",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905531",
+          "media": "NEWSWORKS",
+          "time_label": "스크랩 12.03 16:54",
+          "pub_timestamp": "2026-12-03T16:54:00+09:00"
+        },
+        {
+          "title": "임신 준비부터 건강관리까지…화성시, 출산 지원 사각지대 좁힌다",
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196995",
+          "media": "HANKOOKI",
+          "time_label": "스크랩 12.03 16:40",
+          "pub_timestamp": "2026-12-03T16:40:00+09:00"
+        },
+        {
+          "title": "화성시, 내년 6월부터 '화성시민 출산·신생아 든든 토탈케어' 추진",
+          "link": "https://www.newspim.com/news/view/20261203001156",
+          "media": "뉴스핌",
+          "time_label": "스크랩 12.03 16:14",
+          "pub_timestamp": "2026-12-03T16:14:00+09:00"
         }
       ],
       "is_major": true,
@@ -364,8 +636,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:12",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 11:12",
       "pub_timestamp": "2026-12-03T11:12:00+09:00",
       "bullets": [
         "- 화성시 청소년유해환경감시단이 정부 주최 '청소년 유해환경감시단 활동 보고대회'에서 우수상을 수상함",
@@ -388,8 +660,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 10:18",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 10:18",
       "pub_timestamp": "2026-12-03T10:18:00+09:00",
       "bullets": [
         "- 권칠승 국회의원이 제22대 총선 공약인 (가칭)화성중부경찰서 신설 사업 본격 추진을 발표함",
@@ -412,8 +684,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 09:00",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 09:00",
       "pub_timestamp": "2026-12-03T09:00:00+09:00",
       "bullets": [
         "- 포메인(데일리킹), 화성시동탄치동천종합사회복지관서 '사랑나눔 DAY' 행사 개최",
@@ -444,8 +716,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 08:40",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.03 08:40",
       "pub_timestamp": "2026-12-03T08:40:00+09:00",
       "bullets": [
         "- 화성특례시와 화성시문화관광재단이 지원하는 어린이 클래식 뮤지컬 '애니멀 심포니'가 8일 화성아트홀에서 공연됨",
@@ -468,8 +740,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.03 07:46",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 07:46",
       "pub_timestamp": "2026-12-03T07:46:00+09:00",
       "bullets": [
         "- 화성시 종합감사 결과 준공검사, 대가지급, 상품권 관리 등 총 29건의 처분요구 및 조치사항이 적발됨",
@@ -492,8 +764,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 17:54",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 17:54",
       "pub_timestamp": "2026-12-02T17:54:00+09:00",
       "bullets": [
         "- 화성특례시의회 위영란 의원이 행정사무감사에서 복지 분야 사업 추진 및 예산 집행 실태를 집중 점검함",
@@ -566,8 +838,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 16:52",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 16:52",
       "pub_timestamp": "2026-12-02T16:52:00+09:00",
       "bullets": [
         "- 화성도시공사가 환경경영시스템(ISO 14001) 사후심사 통과 및 시설관리경영시스템(ISO 41001) 신규 인증 취득",
@@ -590,8 +862,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 15:34",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 15:34",
       "pub_timestamp": "2026-12-02T15:34:00+09:00",
       "bullets": [
         "- 화성시 남양읍 소재 남양성모마리아성당이 교황청으로부터 역사적·신앙적 가치를 인정받아 '대성전' 지위를 부여받음",
@@ -614,8 +886,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 15:16",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 15:16",
       "pub_timestamp": "2026-12-02T15:16:00+09:00",
       "bullets": [
         "- 화성시가 황금해안길 바다 위 산책로에 도로명 4개를 부여하고 기초번호판 217개를 20m 간격으로 설치함",
@@ -638,8 +910,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 15:12",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 15:12",
       "pub_timestamp": "2026-12-02T15:12:00+09:00",
       "bullets": [
         "- 화성시의회 정순영 의원이 제256회 정례회 도시건설위원회 행정사무감사에서 도시정책실을 상대로 질의를 진행함",
@@ -662,8 +934,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 15:10",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 15:10",
       "pub_timestamp": "2026-12-02T15:10:00+09:00",
       "bullets": [
         "- 화성시환경재단과 화성상공회의소가 공동 추진한 환경교육 프로그램 '감(축)탄(소) 기업' 성료",
@@ -686,8 +958,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 15:04",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 15:04",
       "pub_timestamp": "2026-12-02T15:04:00+09:00",
       "bullets": [
         "- 화성시문화관광재단 화성시미디어센터가 5일부터 26일까지 매주 토요일 '방바닥 AI 영화제' 개최",
@@ -710,8 +982,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 11:30",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 11:30",
       "pub_timestamp": "2026-12-02T11:30:00+09:00",
       "bullets": [
         "- 김정욱 농림축산식품부 농산업혁신정책실장이 화성시 관내 하우스 재배 농가를 방문해 겨울철 재해대비 현장점검 실시",
@@ -734,8 +1006,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.02 10:08",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 10:08",
       "pub_timestamp": "2026-12-02T10:08:00+09:00",
       "bullets": [
         "- 화성시가 황금해안길 해안데크 구간에 도로명을 부여하고 기초번호판 217개 설치 완료",
@@ -758,8 +1030,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:36",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 07:36",
       "pub_timestamp": "2026-12-02T07:36:00+09:00",
       "bullets": [
         "- 화성시가 10월부터 11월까지 관내 4개 학교 청소년 118명을 대상으로 '청소년 지속가능발전·ESG 교육'을 성공적으로 마무리함",
@@ -874,8 +1146,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:26",
+      "date_group": "2026-12-02",
+      "time_label": "12.02 07:26",
       "pub_timestamp": "2026-12-02T07:26:00+09:00",
       "bullets": [
         "- 화성시가 황금해안길 해안데크 구간에 도로명을 부여하고 기초번호판 217개를 설치함",
@@ -1431,6 +1703,13 @@
           "media": "경기일보",
           "time_label": "스크랩 12.02 17:34",
           "pub_timestamp": "2026-12-02T17:34:00+09:00"
+        },
+        {
+          "title": "화성시 우주항공 육성 탄력…이노스페이스 ‘세빛’ 비행 성공",
+          "link": "https://www.segye.com/newsView/20261204500769?OutUrl=naver",
+          "media": "세계일보",
+          "time_label": "스크랩 12.04 02:05",
+          "pub_timestamp": "2026-12-04T02:05:00+09:00"
         }
       ],
       "is_major": true,
@@ -3512,6 +3791,20 @@
           "media": "KMAEIL",
           "time_label": "오늘 15:40",
           "pub_timestamp": "2026-12-03T15:40:00+09:00"
+        },
+        {
+          "title": "동탄구보건소 직장인 금연 돕는다… 참여 기업 연중 모집",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085420",
+          "media": "NEWSCLAIM",
+          "time_label": "스크랩 12.03 16:46",
+          "pub_timestamp": "2026-12-03T16:46:00+09:00"
+        },
+        {
+          "title": "동탄구보건소 장애인 재활 지원 성과로 경기도지사 표창",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085415",
+          "media": "NEWSCLAIM",
+          "time_label": "스크랩 12.03 16:46",
+          "pub_timestamp": "2026-12-03T16:46:00+09:00"
         }
       ],
       "is_major": true,
@@ -6396,6 +6689,13 @@
           "media": "SHINAILBO",
           "time_label": "스크랩 11.25 16:24",
           "pub_timestamp": "2026-11-25T16:24:00+09:00"
+        },
+        {
+          "title": "화성시문화관광재단 시민과 함께 문화자치 정책 방향 모색",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085449",
+          "media": "NEWSCLAIM",
+          "time_label": "스크랩 12.03 17:34",
+          "pub_timestamp": "2026-12-03T17:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -9035,6 +9335,13 @@
           "media": "경기일보",
           "time_label": "오늘 10:08",
           "pub_timestamp": "2026-12-03T10:08:00+09:00"
+        },
+        {
+          "title": "건강보험 일산병원, 지역사회 중심 장애인 재활 활성화 모색",
+          "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018029",
+          "media": "BOSA",
+          "time_label": "스크랩 12.03 16:08",
+          "pub_timestamp": "2026-12-03T16:08:00+09:00"
         }
       ],
       "is_major": true,
@@ -11101,6 +11408,13 @@
           "media": "RAPPORTIAN",
           "time_label": "오늘 15:24",
           "pub_timestamp": "2026-12-03T15:24:00+09:00"
+        },
+        {
+          "title": "일산병원, 경기도 지역사회중심재활사업 성과대회 성료…보건소 협력 사...",
+          "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215545",
+          "media": "THEFIRSTMEDIA",
+          "time_label": "스크랩 12.03 23:34",
+          "pub_timestamp": "2026-12-03T23:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -11811,6 +12125,34 @@
           "media": "동아일보",
           "time_label": "스크랩 12.03 04:33",
           "pub_timestamp": "2026-12-03T04:33:00+09:00"
+        },
+        {
+          "title": "[사설] 경기남부철도 청신호, 본격 ‘역 유치전’ 오나",
+          "link": "https://www.kyeonggi.com/article/20261203580617",
+          "media": "경기일보",
+          "time_label": "스크랩 12.04 03:05",
+          "pub_timestamp": "2026-12-04T03:05:00+09:00"
+        },
+        {
+          "title": "경기남부광역철도 내일 윤곽 … 수원 내 지역별 유치 경쟁 ‘활활’",
+          "link": "https://news-s.kr/view.html?id=L261203195643175c",
+          "media": "NEWS-S",
+          "time_label": "스크랩 12.03 20:32",
+          "pub_timestamp": "2026-12-03T20:32:00+09:00"
+        },
+        {
+          "title": "GTX-D·E·F는 경제성, C 연장은 지자체 합의…개통까지 험로",
+          "link": "https://www.newspim.com/news/view/20261203001219",
+          "media": "뉴스핌",
+          "time_label": "스크랩 12.03 17:11",
+          "pub_timestamp": "2026-12-03T17:11:00+09:00"
+        },
+        {
+          "title": "2035년까지 'GTX D·E·F' 신설 본격화…제5차 국가철도망 계획에 총 103조...",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=305577",
+          "media": "WIDEDAILY",
+          "time_label": "스크랩 12.03 16:52",
+          "pub_timestamp": "2026-12-03T16:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -12710,6 +13052,13 @@
           "media": "ASIATIME",
           "time_label": "오늘 09:36",
           "pub_timestamp": "2026-12-03T09:36:00+09:00"
+        },
+        {
+          "title": "정부·국회·경기도 동시 가동…수원 군공항 이전 돌파구 열리나",
+          "link": "https://www.nocutnews.co.kr/news/6616607?utm_source=naver&utm_medium=article&utm_campaign=20261204071359",
+          "media": "노컷뉴스",
+          "time_label": "스크랩 12.04 05:01",
+          "pub_timestamp": "2026-12-04T05:01:00+09:00"
         }
       ],
       "is_major": true,
@@ -12826,6 +13175,13 @@
           "media": "EKN",
           "time_label": "오늘 16:00",
           "pub_timestamp": "2026-12-02T16:00:00+09:00"
+        },
+        {
+          "title": "[패트롤] 수원시-화성시의회",
+          "link": "https://www.ekn.kr/web/view.php?key=20261203024178509",
+          "media": "EKN",
+          "time_label": "스크랩 12.03 16:38",
+          "pub_timestamp": "2026-12-03T16:38:00+09:00"
         }
       ],
       "is_major": true,
@@ -15510,6 +15866,27 @@
           "media": "아시아경제",
           "time_label": "오늘 13:40",
           "pub_timestamp": "2026-12-03T13:40:00+09:00"
+        },
+        {
+          "title": "서울 아파트 매매가 2년8개월여 만에 하락…강남3구 이어 마용성도 약세",
+          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403354",
+          "media": "FNTODAY",
+          "time_label": "스크랩 12.03 17:10",
+          "pub_timestamp": "2026-12-03T17:10:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 140주 만에 하락 전환…강남 이어 마용성도 꺾였다",
+          "link": "https://www.ziksir.com/news/articleView.html?idxno=155679",
+          "media": "ZIKSIR",
+          "time_label": "스크랩 12.03 16:12",
+          "pub_timestamp": "2026-12-03T16:12:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 2년8개월 만에 하락",
+          "link": "https://www.khan.co.kr/article/202612031400001",
+          "media": "경향신문",
+          "time_label": "스크랩 12.03 14:00",
+          "pub_timestamp": "2026-12-03T14:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -16162,6 +16539,13 @@
           "media": "경향신문",
           "time_label": "스크랩 12.02 23:49",
           "pub_timestamp": "2026-12-02T23:49:00+09:00"
+        },
+        {
+          "title": "10월 울산 상업·업무용 빌딩 거래 36.8% 감소",
+          "link": "https://www.usmbc.co.kr/NewsArticle/876877",
+          "media": "USMBC",
+          "time_label": "스크랩 12.03 17:38",
+          "pub_timestamp": "2026-12-03T17:38:00+09:00"
         }
       ],
       "is_major": true,
@@ -16658,6 +17042,27 @@
           "media": "WEEKLYTODAY",
           "time_label": "오늘 10:48",
           "pub_timestamp": "2026-12-03T10:48:00+09:00"
+        },
+        {
+          "title": "화성FC, 창단 2년 만에 준플레이오프 진출…프로축구 무대에 성장 가능...",
+          "link": "https://www.tournews21.com/news/articleView.html?idxno=149832",
+          "media": "투어뉴스21",
+          "time_label": "스크랩 12.04 00:14",
+          "pub_timestamp": "2026-12-04T00:14:00+09:00"
+        },
+        {
+          "title": "화성FC, 대구 원정 1-1 무승부…구단 첫 준플레이오프 마무리",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771977",
+          "media": "국제뉴스",
+          "time_label": "스크랩 12.03 23:12",
+          "pub_timestamp": "2026-12-03T23:12:00+09:00"
+        },
+        {
+          "title": "[화성시 소식] 화성FC, 대구와 1-1 무승부…창단 첫 준플레이오프서 도...",
+          "link": "https://www.betanews.net/article/view/beta202612030094",
+          "media": "베타뉴스",
+          "time_label": "스크랩 12.03 20:50",
+          "pub_timestamp": "2026-12-03T20:50:00+09:00"
         }
       ],
       "is_major": true,
@@ -18054,6 +18459,13 @@
           "media": "KMAEIL",
           "time_label": "오늘 13:52",
           "pub_timestamp": "2026-12-03T13:52:00+09:00"
+        },
+        {
+          "title": "오진택 의원, 추미애 지사에 '새솔동 교통 현안 및 광역교통대책' 요청",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890147",
+          "media": "HANSBIZ",
+          "time_label": "스크랩 12.03 16:44",
+          "pub_timestamp": "2026-12-03T16:44:00+09:00"
         }
       ],
       "is_major": true,
@@ -20005,6 +20417,13 @@
           "media": "경기일보",
           "time_label": "오늘 14:14",
           "pub_timestamp": "2026-12-02T14:14:00+09:00"
+        },
+        {
+          "title": "민선 3기 인천광역시체육회장 선거… 이규생·강인덕 첫날 후보등록",
+          "link": "https://www.kyeongin.com/article/1775935",
+          "media": "경인일보",
+          "time_label": "스크랩 12.03 17:08",
+          "pub_timestamp": "2026-12-03T17:08:00+09:00"
         }
       ],
       "is_major": true,
@@ -23783,6 +24202,20 @@
           "media": "뉴스타운",
           "time_label": "스크랩 11.09 07:45",
           "pub_timestamp": "2026-11-09T07:45:00+09:00"
+        },
+        {
+          "title": "[부고종합·3일] 장병완 전 기획예산처 장관 모친상 등",
+          "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248198",
+          "media": "세이프타임즈",
+          "time_label": "스크랩 12.03 17:00",
+          "pub_timestamp": "2026-12-03T17:00:00+09:00"
+        },
+        {
+          "title": "[부고] 장병완씨(전 기획예산처 장관) 모친상 외",
+          "link": "https://www.sedaily.com/article/20122466?ref=naver",
+          "media": "서울경제",
+          "time_label": "스크랩 12.03 16:56",
+          "pub_timestamp": "2026-12-03T16:56:00+09:00"
         }
       ],
       "is_major": true,
@@ -27112,6 +27545,13 @@
           "media": "경기일보",
           "time_label": "오늘 14:04",
           "pub_timestamp": "2026-12-03T14:04:00+09:00"
+        },
+        {
+          "title": "김근엽 화성시 주민자치협의회장, 지방자치발전 유공 대통령 표창 대상...",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2027047",
+          "media": "매일일보",
+          "time_label": "스크랩 12.04 07:20",
+          "pub_timestamp": "2026-12-04T07:20:00+09:00"
         }
       ],
       "is_major": true,
@@ -28880,6 +29320,20 @@
           "media": "뉴시스",
           "time_label": "스크랩 12.03 05:00",
           "pub_timestamp": "2026-12-03T05:00:00+09:00"
+        },
+        {
+          "title": "[오늘의 주요일정]경기남부(12월4일 금요일)",
+          "link": "https://www.newsis.com/view/NISX20261203_0003894274",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.04 05:00",
+          "pub_timestamp": "2026-12-04T05:00:00+09:00"
+        },
+        {
+          "title": "12월4일 궂긴 소식",
+          "link": "https://www.hani.co.kr/arti/society/obituary/1290442.html",
+          "media": "한겨레",
+          "time_label": "스크랩 12.03 18:36",
+          "pub_timestamp": "2026-12-03T18:36:00+09:00"
         }
       ],
       "is_major": true,
@@ -31234,6 +31688,13 @@
           "media": "경기일보",
           "time_label": "스크랩 11.30 17:28",
           "pub_timestamp": "2026-11-30T17:28:00+09:00"
+        },
+        {
+          "title": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비...",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922146",
+          "media": "경기일보",
+          "time_label": "스크랩 12.03 17:18",
+          "pub_timestamp": "2026-12-03T17:18:00+09:00"
         }
       ],
       "is_major": true,
@@ -33152,6 +33613,41 @@
           "media": "경향신문",
           "time_label": "오늘 14:00",
           "pub_timestamp": "2026-12-03T14:00:00+09:00"
+        },
+        {
+          "title": "경기도, \"아파트 전세 매물 1년 새 33% 감소…주택정책, 세입자 주거 안...",
+          "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448169",
+          "media": "ECONONEWS",
+          "time_label": "스크랩 12.04 07:10",
+          "pub_timestamp": "2026-12-04T07:10:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 상승세 둔화 … 매수심리 1년 9개월 만에 50선 밑으로",
+          "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93169",
+          "media": "WORKTODAY",
+          "time_label": "스크랩 12.04 00:50",
+          "pub_timestamp": "2026-12-04T00:50:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 140주 만에 하락 반전",
+          "link": "https://www.khan.co.kr/article/202612032153005",
+          "media": "경향신문",
+          "time_label": "스크랩 12.03 21:53",
+          "pub_timestamp": "2026-12-03T21:53:00+09:00"
+        },
+        {
+          "title": "서울 아파트 140주 만에 하락…거래 29% 급감",
+          "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200686",
+          "media": "MSTODAY",
+          "time_label": "스크랩 12.03 17:34",
+          "pub_timestamp": "2026-12-03T17:34:00+09:00"
+        },
+        {
+          "title": "서울 아파트값 하락 전환···95주 만에 0.01% 내려",
+          "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269441",
+          "media": "WHITEPAPER",
+          "time_label": "스크랩 12.03 16:18",
+          "pub_timestamp": "2026-12-03T16:18:00+09:00"
         }
       ],
       "is_major": true,
@@ -40299,6 +40795,188 @@
           "media": "뉴시스",
           "time_label": "오늘 15:35",
           "pub_timestamp": "2026-12-03T15:35:00+09:00"
+        },
+        {
+          "title": "해병대사령관 이취임식서 훈시하는 강신철 국방부장관",
+          "link": "https://www.news1.kr/photos/8246650",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 16:13",
+          "pub_timestamp": "2026-12-03T16:13:00+09:00"
+        },
+        {
+          "title": "경례하는 강신철 장관",
+          "link": "https://www.news1.kr/photos/8246651",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 16:13",
+          "pub_timestamp": "2026-12-03T16:13:00+09:00"
+        },
+        {
+          "title": "열병하는 신임·이임 해병대사령관",
+          "link": "https://www.news1.kr/photos/8246643",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 16:13",
+          "pub_timestamp": "2026-12-03T16:13:00+09:00"
+        },
+        {
+          "title": "열병하는 주일석 이임 사령관과 박성순 신임 사령관",
+          "link": "https://www.news1.kr/photos/8246642",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 16:13",
+          "pub_timestamp": "2026-12-03T16:13:00+09:00"
+        },
+        {
+          "title": "해병대사령관 이취임식 예포 발사",
+          "link": "https://www.news1.kr/photos/8246648",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 16:13",
+          "pub_timestamp": "2026-12-03T16:13:00+09:00"
+        },
+        {
+          "title": "제38·39대 해병대사령관 이·취임식",
+          "link": "https://www.newsis.com/view/NISI20261203_0021554950",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.03 16:12",
+          "pub_timestamp": "2026-12-03T16:12:00+09:00"
+        },
+        {
+          "title": "부대기 이양받는 박성순 신임 해병대 사령관",
+          "link": "https://www.yna.co.kr/view/PYH20261203172500061?input=1196m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.03 16:12",
+          "pub_timestamp": "2026-12-03T16:12:00+09:00"
+        },
+        {
+          "title": "훈시하는 강신철 국방부 장관",
+          "link": "https://www.yna.co.kr/view/PYH20261203172300061?input=1196m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.03 16:10",
+          "pub_timestamp": "2026-12-03T16:10:00+09:00"
+        },
+        {
+          "title": "해병대 사령관 이취임식, 인사명령 낭독",
+          "link": "https://www.yna.co.kr/view/PYH20261203170400061?input=1196m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.03 16:06",
+          "pub_timestamp": "2026-12-03T16:06:00+09:00"
+        },
+        {
+          "title": "제38ㆍ39대 해병대사령관 이취임식",
+          "link": "https://www.yna.co.kr/view/PYH20261203169600061?input=1196m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.03 16:02",
+          "pub_timestamp": "2026-12-03T16:02:00+09:00"
+        },
+        {
+          "title": "취임사 하는 박성순 신임 해병대사령관",
+          "link": "https://www.newsis.com/view/NISI20261203_0021554903",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.03 15:52",
+          "pub_timestamp": "2026-12-03T15:52:00+09:00"
+        },
+        {
+          "title": "경례하는 박성순 신임 해병대사령관",
+          "link": "https://www.newsis.com/view/NISI20261203_0021554904",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.03 15:52",
+          "pub_timestamp": "2026-12-03T15:52:00+09:00"
+        },
+        {
+          "title": "경례하는 주일석 해병대사령관",
+          "link": "https://www.newsis.com/view/NISI20261203_0021554902",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.03 15:51",
+          "pub_timestamp": "2026-12-03T15:51:00+09:00"
+        },
+        {
+          "title": "해병대 사령관 이취임식, 이임사 하는 주일석 사령관",
+          "link": "https://www.yna.co.kr/view/PYH20261203165700013?input=1196m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.03 15:51",
+          "pub_timestamp": "2026-12-03T15:51:00+09:00"
+        },
+        {
+          "title": "해병대 사령관 이취임식",
+          "link": "https://www.yna.co.kr/view/PYH20261203164400013?input=1196m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.03 15:46",
+          "pub_timestamp": "2026-12-03T15:46:00+09:00"
+        },
+        {
+          "title": "취임사하는 박성순 해병대 사령관",
+          "link": "https://www.news1.kr/photos/8246558",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 15:42",
+          "pub_timestamp": "2026-12-03T15:42:00+09:00"
+        },
+        {
+          "title": "이임사 하는 주일석 해병대사령관",
+          "link": "https://www.newsis.com/view/NISI20261203_0021554846",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.03 15:40",
+          "pub_timestamp": "2026-12-03T15:40:00+09:00"
+        },
+        {
+          "title": "부대 사열하는 전·현 해병대 사령관",
+          "link": "https://www.yna.co.kr/view/PYH20261203160100013?input=1196m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.03 15:39",
+          "pub_timestamp": "2026-12-03T15:39:00+09:00"
+        },
+        {
+          "title": "해병대기 바라보는 강신철 장관",
+          "link": "https://www.newsis.com/view/NISI20261203_0021554843",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.03 15:35",
+          "pub_timestamp": "2026-12-03T15:35:00+09:00"
+        },
+        {
+          "title": "이임사하는 주일석 해병대사령관",
+          "link": "https://www.news1.kr/photos/8246528",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 15:35",
+          "pub_timestamp": "2026-12-03T15:35:00+09:00"
+        },
+        {
+          "title": "박성순 제39대 해병대사령관 취임 \"미래 선도할 강한 '호국충성 해병대...",
+          "link": "https://www.fnnews.com/news/202612031426574851",
+          "media": "파이낸셜뉴스",
+          "time_label": "스크랩 12.03 15:32",
+          "pub_timestamp": "2026-12-03T15:32:00+09:00"
+        },
+        {
+          "title": "해병대사령관 이취임식",
+          "link": "https://www.news1.kr/photos/8246492",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 15:32",
+          "pub_timestamp": "2026-12-03T15:32:00+09:00"
+        },
+        {
+          "title": "신임 박성순 해병대사령관 열병식",
+          "link": "https://www.news1.kr/photos/8246500",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 15:27",
+          "pub_timestamp": "2026-12-03T15:27:00+09:00"
+        },
+        {
+          "title": "열병하는 박성순 신임 해병대사령관",
+          "link": "https://www.news1.kr/photos/8246496",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 15:26",
+          "pub_timestamp": "2026-12-03T15:26:00+09:00"
+        },
+        {
+          "title": "\"전통 계승·미래 선도 해병대 건설\"…박성순 신임 사령관 취임",
+          "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5234381",
+          "media": "매일경제",
+          "time_label": "스크랩 12.03 15:12",
+          "pub_timestamp": "2026-12-03T15:12:00+09:00"
+        },
+        {
+          "title": "박성순 해병사령관 취임…\"첨단 기술 갖춘 국가전략기동부대 건설\"",
+          "link": "https://www.news1.kr/diplomacy/defense-diplomacy/6375123",
+          "media": "뉴스1",
+          "time_label": "스크랩 12.03 15:10",
+          "pub_timestamp": "2026-12-03T15:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -40625,6 +41303,13 @@
           "media": "중부일보",
           "time_label": "오늘 15:28",
           "pub_timestamp": "2026-12-02T15:28:00+09:00"
+        },
+        {
+          "title": "이내응 화성시 전국체전 시민추진단장, 민선 3기 경기도체육회장 선거 ...",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922403",
+          "media": "경기일보",
+          "time_label": "스크랩 12.03 16:22",
+          "pub_timestamp": "2026-12-03T16:22:00+09:00"
         }
       ],
       "is_major": true,
