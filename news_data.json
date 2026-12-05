@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026.12.05. 08:00",
-  "scrap_period": "전일(12.04) 08:00 ~ 금일(12.05) 08:00",
-  "yesterday_label": "12.04",
+  "updated_at": "2026.12.06. 08:00",
+  "scrap_period": "전일(12.05) 08:00 ~ 금일(12.06) 08:00",
+  "yesterday_label": "12.05",
   "macro_pulse": {
-    "report_date": "2026-12-05",
+    "report_date": "2026-12-06",
     "article_count": 1,
-    "overview": "유기동물 보호 및 복지 증진을 위한 화성시민동물보호센터의 현장 운영 성과가 언론의 주목을 받았습니다.",
+    "overview": "화성 봉담에서 서울 잠실을 잇는 경기남부광역철도의 국가철도망 계획안 반영 등 수도권 남부 핵심 광역교통망 구축 현안에 언론의 이목이 집중되었습니다.",
     "main_points": [
-      "- [화성시민동물보호센터 현장 운영] 연합뉴스 보도 - 유기동물 자연사 및 안락사 감소와 입양률 상승을 이끌어낸 보호센터의 현장 중심 운영 성과 보도"
+      "- [경기남부광역철도(봉담~잠실) 구축 사업] 더리포트 보도 - 화성 봉담과 서울 잠실을 연결하는 광역철도 노선이 국토교통부 제5차 국가철도망 구축계획안에 신규 사업으로 포함되어 시정 광역교통 인프라 개선 기대감 확산"
     ],
     "risk_cautions": [],
     "summary_bullets": [
-      "유기동물 보호 및 복지 증진을 위한 화성시민동물보호센터의 현장 운영 성과가 언론의 주목을 받았습니다.",
-      "- [화성시민동물보호센터 현장 운영] 연합뉴스 보도 - 유기동물 자연사 및 안락사 감소와 입양률 상승을 이끌어낸 보호센터의 현장 중심 운영 성과 보도"
+      "화성 봉담에서 서울 잠실을 잇는 경기남부광역철도의 국가철도망 계획안 반영 등 수도권 남부 핵심 광역교통망 구축 현안에 언론의 이목이 집중되었습니다.",
+      "- [경기남부광역철도(봉담~잠실) 구축 사업] 더리포트 보도 - 화성 봉담과 서울 잠실을 연결하는 광역철도 노선이 국토교통부 제5차 국가철도망 구축계획안에 신규 사업으로 포함되어 시정 광역교통 인프라 개선 기대감 확산"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 0,
-        "ratio": 0
+        "count": 1,
+        "ratio": 7
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
-        "count": 2,
-        "ratio": 18
+        "count": 3,
+        "ratio": 20
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
         "count": 2,
-        "ratio": 18
+        "ratio": 13
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 6,
-        "ratio": 55
+        "count": 7,
+        "ratio": 47
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 1,
-        "ratio": 9
+        "count": 2,
+        "ratio": 13
       }
     ]
   },
@@ -56,56 +56,104 @@
     {
       "rank": 1,
       "keyword": "경기남부 광역철도",
-      "count": 21,
+      "count": 26,
       "category": "POLICY",
       "dept": "철도트램과",
-      "summary": "화성시가 수원·성남·용인시와 연대해 서울 3호선 연장 대안인 경기남부 광역철도 사업의 공동 추진에 나섰습니다."
+      "summary": "서울 3호선 연장 대안인 경기남부 광역철도가 제5차 국가철도망 구축계획 신규 사업으로 부각되며 지자체 연대 추진이 집중 조명됨"
     },
     {
       "rank": 2,
-      "keyword": "HU공사 적극행정 교육",
+      "keyword": "HU공사 적극행정",
       "count": 8,
       "category": "POLICY",
       "dept": "감사관",
-      "summary": "화성도시공사가 임직원을 대상으로 시민 중심의 공직문화 조성을 위한 적극행정 역량 강화 교육을 실시했습니다."
+      "summary": "화성도시공사가 시민 중심 업무문화 조성을 위해 임직원 대상 적극행정 역량 강화 교육을 진행함"
     },
     {
       "rank": 3,
-      "keyword": "안전보건경영시스템 ISO 45001",
-      "count": 3,
+      "keyword": "1인가구 지원 조례",
+      "count": 7,
       "category": "POLICY",
-      "dept": "중대재해예방과",
-      "summary": "국제표준 안전보건경영시스템인 'ISO 45001' 사후심사를 통과해 인증 자격을 성공적으로 유지했습니다."
+      "dept": "의회법무과",
+      "summary": "시의회 김상균 도시건설위원장이 1인가구 맞춤형 정책 강화를 위한 조례 일부개정안을 대표발의함"
     },
     {
       "rank": 4,
+      "keyword": "ISO 45001",
+      "count": 3,
+      "category": "POLICY",
+      "dept": "중대재해예방과",
+      "summary": "국제 안전보건경영시스템 표준인 ISO 45001의 1차 사후심사를 통과해 인증 자격을 안정적으로 유지함"
+    },
+    {
+      "rank": 5,
       "keyword": "중소기업대상",
       "count": 2,
       "category": "CULTURE",
       "dept": "기업정책과",
-      "summary": "지역 우수 중소기업을 발굴하고 격려하기 위한 '제4회 화성시 중소기업대상' 수상 기업 8개사를 선정했습니다."
-    },
-    {
-      "rank": 5,
-      "keyword": "시민동물보호센터",
-      "count": 1,
-      "category": "POLICY",
-      "dept": "반려동물과",
-      "summary": "화성시민동물보호센터의 현장 운영 개선을 통해 유기동물 자연사 및 안락사를 줄이고 입양률을 높였습니다."
+      "summary": "지역 경제 활성화 및 산업 발전에 기여한 우수 관내 중소기업 8곳을 중소기업대상 수상기업으로 최종 선정함"
     }
   ],
   "stats": {
-    "total": 598,
-    "major_count": 324,
-    "live_count": 274,
+    "total": 600,
+    "major_count": 327,
+    "live_count": 273,
     "today_count": 0,
-    "scrap_count": 11,
-    "yesterday_count": 3,
-    "policy": 407,
+    "scrap_count": 2,
+    "yesterday_count": 1,
+    "policy": 408,
     "culture": 132,
-    "risk": 59
+    "risk": 60
   },
   "articles": [
+    {
+      "title": "봉담~잠실 철도에 고양 식사동 연장까지… 경기 5개 시가 주목한 철도망...",
+      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94064",
+      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=94064",
+      "media": "더리포트",
+      "category": "POLICY",
+      "department": "교통국 철도전략과",
+      "dept_label": "참고",
+      "theme_id": "TRANSIT_INFRA",
+      "theme": "광역 교통망 · 균형발전 도시인프라",
+      "theme_short": "교통·도시",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.06 01:54",
+      "pub_timestamp": "2026-12-06T01:54:00+09:00",
+      "bullets": [
+        "- 화성 봉담에서 서울 잠실을 잇는 경기남부광역철도가 국토교통부 제5차 국가철도망 구축계획안에 신규 사업으로 포함됨",
+        "- 화성시를 비롯한 경기 남부 4개 지자체가 일자리 거점 연결 및 통근 편의를 위해 공동 건의한 핵심 노선임",
+        "- 국토부는 공청회를 열고 해당 노선을 포함한 10년 단위 국가철도망 신규 사업 계획을 공개함"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.thereport.co.kr/news/photo/202612/94064_121735_4621.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "밤바다에 뜬 흰 점 108개…갈매기들은 왜 전광판 앞에 모였을까 [밀착취...",
+      "link": "https://www.segye.com/newsView/20261204503881?OutUrl=naver",
+      "originallink": "https://www.segye.com/newsView/20261204503881?OutUrl=naver",
+      "media": "세계일보",
+      "category": "RISK",
+      "department": "해양수산과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.05 20:02",
+      "pub_timestamp": "2026-12-05T20:02:00+09:00",
+      "bullets": [
+        "- 화성시 궁평항 방파제에 설치된 해양안전 전광판의 강한 불빛으로 인한 괭이갈매기 야간 생태 교란 실태 포착",
+        "- 평택해수청이 운영하는 해당 전광판이 밤 시간대의 53% 동안 점등되며 심각한 빛공해를 유발하고 있음",
+        "- 현행 빛공해 규제가 사람 중심에 머물러 있어 야생동물 보호를 위한 조도 조절 및 대책 마련 필요성 제기"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://www.segye.com/content/image/2026/12/04/20261204504222.jpg",
+      "telegram_sent": true
+    },
     {
       "title": "[반려동물] 생활고에 버려지고 몸집 커져 외면받고…사비로 버티는 보호...",
       "link": "https://www.yna.co.kr/view/AKR20261204138300030?input=1195m",
@@ -117,8 +165,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.05 07:00",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 07:00",
       "pub_timestamp": "2026-12-05T07:00:00+09:00",
       "bullets": [
         "- 화성시민동물보호센터 현장 운영을 통해 유기동물 자연사 및 안락사가 감소하고 입양률이 상승함",
@@ -141,8 +189,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 19:16",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 19:16",
       "pub_timestamp": "2026-12-04T19:16:00+09:00",
       "bullets": [
         "- 화성시문화관광재단 운영 화성시립가족만세센터작은도서관이 경기도 독서문화 진흥 사업 '리딩ON경기' 수행기관으로 선정됨",
@@ -165,8 +213,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 17:16",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 17:16",
       "pub_timestamp": "2026-12-04T17:16:00+09:00",
       "bullets": [
         "- 화성시를 비롯한 경기남부 주요 지자체의 역점 철도 사업이 제5차 국가철도망 구축계획안에 대거 반영됨",
@@ -189,8 +237,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 15:24",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 15:24",
       "pub_timestamp": "2026-12-04T15:24:00+09:00",
       "bullets": [
         "- 화성시가 수원·성남·용인시와 연대해 서울 3호선 연장 대안인 경기남부 광역철도 공동 추진에 나섬",
@@ -337,6 +385,27 @@
           "media": "HANSBIZ",
           "time_label": "스크랩 12.04 16:02",
           "pub_timestamp": "2026-12-04T16:02:00+09:00"
+        },
+        {
+          "title": "성남시 핵심 철도사업 '국가계획안' 반영…오리동천·도촌야탑역 청신호",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=730800",
+          "media": "CSTIMES",
+          "time_label": "스크랩 12.05 21:28",
+          "pub_timestamp": "2026-12-05T21:28:00+09:00"
+        },
+        {
+          "title": "성남시 '핵심 철도 4개 사업' 반영…제5차 국가철도망 계획안 포함",
+          "link": "https://www.etnews.com/20261205000046",
+          "media": "전자신문",
+          "time_label": "스크랩 12.05 10:17",
+          "pub_timestamp": "2026-12-05T10:17:00+09:00"
+        },
+        {
+          "title": "용인 철도망 확충 국가계획 반영 청신호.. ‘3개 구 연결’ 가시화",
+          "link": "https://sports.donga.com/region/article/all/20261205/135147350/1",
+          "media": "동아일보",
+          "time_label": "스크랩 12.05 08:41",
+          "pub_timestamp": "2026-12-05T08:41:00+09:00"
         }
       ],
       "is_major": true,
@@ -354,8 +423,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 15:12",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 15:12",
       "pub_timestamp": "2026-12-04T15:12:00+09:00",
       "bullets": [
         "- 화성시가 WHO 고령친화도시 인증 1년을 맞아 도시 정책 전반에 노년층 복지를 반영하는 정책을 점검함",
@@ -378,8 +447,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 15:08",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 15:08",
       "pub_timestamp": "2026-12-04T15:08:00+09:00",
       "bullets": [
         "- 화성시 만세구보건소와 화성시복지재단이 화성시민대학에서 '지역사회 정신건강 정책 연구용역 최종보고회'를 개최함",
@@ -402,8 +471,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 13:32",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 13:32",
       "pub_timestamp": "2026-12-04T13:32:00+09:00",
       "bullets": [
         "- 화성시가 중국 선전시와 첨단 산업 협력 강화를 위한 참관단 파견 추진",
@@ -426,8 +495,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 10:50",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 10:50",
       "pub_timestamp": "2026-12-04T10:50:00+09:00",
       "bullets": [
         "- 화성도시공사가 임직원 50여 명을 대상으로 적극행정 역량 강화 교육을 실시함",
@@ -500,8 +569,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 10:27",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 10:27",
       "pub_timestamp": "2026-12-04T10:27:00+09:00",
       "bullets": [
         "- 화성시가 안전보건경영시스템 국제표준인 'ISO 45001' 1차 사후심사를 통과해 인증 자격을 유지함",
@@ -539,8 +608,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 10:26",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 10:26",
       "pub_timestamp": "2026-12-04T10:26:00+09:00",
       "bullets": [
         "- 화성특례시가 우수 중소기업을 격려하기 위한 '제4회 화성시 중소기업대상' 수상 기업 8개사를 선정함",
@@ -571,8 +640,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.04 09:02",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 09:02",
       "pub_timestamp": "2026-12-04T09:02:00+09:00",
       "bullets": [
         "- 화성특례시가 국제표준 안전보건경영시스템(ISO 45001) 1차 사후심사를 통과하며 인증을 유지함",
@@ -595,8 +664,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:56",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 07:56",
       "pub_timestamp": "2026-12-04T07:56:00+09:00",
       "bullets": [
         "- 화성시가 전국 특례시 최초로 획득한 국제표준 안전보건경영시스템(ISO 45001)의 현장 실효성을 입증함",
@@ -619,8 +688,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:20",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 07:20",
       "pub_timestamp": "2026-12-04T07:20:00+09:00",
       "bullets": [
         "- 화성특례시의회 김상균 도시건설위원장이 '화성시 1인가구 지원 조례 일부개정조례안'을 대표발의함",
@@ -686,8 +755,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 06:02",
+      "date_group": "2026-12-04",
+      "time_label": "12.04 06:02",
       "pub_timestamp": "2026-12-04T06:02:00+09:00",
       "bullets": [
         "- 화성시가 관내 낚시터 민물 가마우지 구제를 위해 군부대와 민가 인근 지역에 공기총 포획 허가를 승인함",
@@ -2357,6 +2426,13 @@
           "media": "KADO",
           "time_label": "스크랩 12.04 16:07",
           "pub_timestamp": "2026-12-04T16:07:00+09:00"
+        },
+        {
+          "title": "원주시여성단체협의회, 시민들과 타지역 자원순환 우수시설 견학",
+          "link": "https://www.kwnews.co.kr/article/20261204500159",
+          "media": "KWNEWS",
+          "time_label": "스크랩 12.05 15:50",
+          "pub_timestamp": "2026-12-05T15:50:00+09:00"
         }
       ],
       "is_major": true,
@@ -4870,8 +4946,16 @@
         "- /사진=KB부동산 서울 아파트값 상승률이 소폭 증가한 가운데 강남3구와 외곽지역의 희비가 엇갈렸다. 강남3구는 하락세를 이어간 반면 중랑·도봉·성북구 등 외곽지역은 상대적으로 높은 상승률을 기록했다. 다만 외곽지역에...",
         "- 상세 내용은 기사 원문을 확인하시기 바랍니다."
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "서울·경기 아파트값 상승세 둔화…서울 매수심리 1년9개월 만에 최저",
+          "link": "https://www.mt.co.kr/estate/2026/12/06/2026120410484167631",
+          "media": "머니투데이",
+          "time_label": "스크랩 12.06 06:05",
+          "pub_timestamp": "2026-12-06T06:05:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=932,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026112716524393110_1.jpg",
       "telegram_sent": false
     },
@@ -17066,8 +17150,16 @@
         "- 한지로 전통등을 만드는 지화(紙花) 공예를 비롯해 사찰음식, 세시풍속 체험 등 우리 문화 계승 활동 진행",
         "- 배움과 나눔을 통해 어르신들의 유대감을 높이고 고유 전통문화의 아름다움을 이어가는 계기를 마련함"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성시정조효노인복지관, 어르신들의 열정부대 ‘정조효예술제’ 개최",
+          "link": "https://news-s.kr/view.html?id=L2612051208052353",
+          "media": "NEWS-S",
+          "time_label": "스크랩 12.05 12:16",
+          "pub_timestamp": "2026-12-05T12:16:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.hyunbulnews.com/news/photo/202611/506354_231353_2943.jpg",
       "telegram_sent": false
     },
@@ -21550,6 +21642,13 @@
           "media": "중부일보",
           "time_label": "스크랩 12.04 19:22",
           "pub_timestamp": "2026-12-04T19:22:00+09:00"
+        },
+        {
+          "title": "민선 3기 경기도체육회장 선거, 정창훈·이내응·정훈 3파전 확정",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922525",
+          "media": "경기일보",
+          "time_label": "스크랩 12.05 15:46",
+          "pub_timestamp": "2026-12-05T15:46:00+09:00"
         }
       ],
       "is_major": true,
@@ -34844,6 +34943,13 @@
           "media": "아주경제",
           "time_label": "스크랩 12.05 06:02",
           "pub_timestamp": "2026-12-05T06:02:00+09:00"
+        },
+        {
+          "title": "2년 8개월 상승장 막 내린 서울 부동산…'강남발 조정' 한강벨트 전면 ...",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=329909",
+          "media": "THEPUBLIC",
+          "time_label": "스크랩 12.05 09:08",
+          "pub_timestamp": "2026-12-05T09:08:00+09:00"
         }
       ],
       "is_major": true,
