@@ -1,181 +1,304 @@
 {
-  "updated_at": "2026.12.07. 16:00",
-  "scrap_period": "전일(12.06) 08:00 ~ 금일(12.07) 08:00",
-  "yesterday_label": "12.06",
+  "updated_at": "2026.12.08. 08:00",
+  "scrap_period": "전일(12.07) 08:00 ~ 금일(12.08) 08:00",
+  "yesterday_label": "12.07",
   "macro_pulse": {
-    "report_date": "2026-12-07",
-    "article_count": 14,
-    "overview": "소나무재선충병 박멸을 위한 재난관리기금 긴급 투입과 전국 최초 청년 마음이음 허브사업 등 긴급 방제 대응 및 선도적 복지 정책을 중심으로 주요 시정 현안 보도가 집중되었습니다.",
+    "report_date": "2026-12-08",
+    "article_count": 3,
+    "overview": "미래 첨단산업 육성을 위한 반도체 협의회 개최와 시민 생활 안전 강화를 위한 공사장 관리 조례 제정 등 적극 행정이 부각된 한편, 봉담 소로 개설 지연에 따른 행정 신뢰도 개선 과제가 함께 대두되었습니다.",
     "main_points": [
-      "- [소나무재선충병 방제 총력전] 총 13개 언론사 집중 보도 - 재난관리기금 10억 원을 긴급 투입해 서해안발 내륙 확산을 차단하고 2028년 청정지역 지정에 도전함",
-      "- [청년 마음이음 허브사업] 총 8개 언론사 집중 보도 - 전국 최초로 청년과 임산부를 대상으로 심리 지원 및 건강관리를 제공하는 특화 복지 사업을 내년 3월부터 운영함",
-      "- [토마토갈색주름과실바이러스(ToBRFV) 긴급 방역] 총 6개 언론사 집중 보도 - 관내 방울토마토 재배 농가에서 경기도 내 최초로 바이러스가 발생함에 따라 전면적인 긴급 방역 조치에 돌입함",
-      "- [제5차 국가철도망 구축계획 반영 및 균형개발 촉구] 머니투데이 및 매일일보 보도 - 화성~송파 이동시간 단축 등 철도망 확충에 따른 기대감과 향남 등 서남부권 주민들의 동서균형개발 촉구 성명이 동시에 제기됨"
+      "- [봉담 소로 2-14호선 개설 지연] NEWSROAD 보도 - 봉담읍 동화리 일원 189m 도시계획도로가 결정 12년째 미완공 상태로 사업기간만 재연장되며 늑장 행정에 대한 지적과 시민 불편 우려 제기",
+      "- [공사장 관리 조례 제정] 스포츠서울 보도 - 학생 통학로 안전 확보와 시민 생활 위해 요소 방지를 목표로 체계적인 건설공사 안전사고 예방 제도 마련",
+      "- [반도체산업발전협의회 하반기 회의] 비욘드포스트 보도 - 산학연관 전문가 18명이 참석하여 시청 대회의실에서 화성시 반도체산업 중장기 육성전략 및 미래 경쟁력 강화 방안 논의"
     ],
     "risk_cautions": [
       {
-        "title": "[속보] 화성시 동탄구 금곡동 일원 긴급 누수 복구…동탄6동 단수",
-        "media": "국제뉴스",
-        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3774632",
-        "time_label": "오늘 15:40",
-        "pub_timestamp": "2026-12-07T15:40:00+09:00",
-        "department": "맑은물운영과",
+        "title": "화성시, 봉담 소로 2-14호선 늑장 행정...189m 도로 하나에 12년",
+        "media": "NEWSROAD",
+        "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69073",
+        "time_label": "스크랩 12.08 07:44",
+        "pub_timestamp": "2026-12-08T07:44:00+09:00",
+        "department": "도로과",
         "bullets": [
-          "- 화성시 동탄구 금곡동 일원에서 발생한 상수도 긴급 누수 복구 공사 시행",
-          "- 7일 오후 3시부터 6시까지 약 3시간 동안 동탄6동 일부 지역 수돗물 공급 중단",
-          "- 화성시청 긴급 재난문자 발송 및 주민 대상 사전 식용수·생활용수 확보 당부"
-        ]
-      },
-      {
-        "title": "화성시 방울토마토 농가서 갈색주름과실바이러스 발생...경기도 긴급 방...",
-        "media": "https://idsn.co.kr/news/view/1065594288124840",
-        "link": "https://idsn.co.kr/news/view/1065594288124840",
-        "time_label": "오늘 15:26",
-        "pub_timestamp": "2026-12-07T15:26:00+09:00",
-        "department": "농업기술센터 기술보급과",
-        "bullets": [
-          "- 화성시 소재 방울토마토 재배 농가에서 토마토갈색주름과실바이러스(ToBRFV) 경기도 내 첫 발생 확인",
-          "- 간이진단 양성 반응에 따라 해당 농가 재배시설에 대한 출입 즉시 제한 조치",
-          "- 바이러스 확산 방지를 위한 긴급 방제 작업 및 도내 재배농가 전수조사 추진"
-        ]
-      },
-      {
-        "title": "오산 아파트 공사에 화성 주민 피해 호소… 관리·감독은 뒷전",
-        "media": "중부일보 - 경기·인천의 든든한 친구",
-        "link": "https://www.joongboo.com/news/articleView.html?idxno=363744666",
-        "time_label": "오늘 15:12",
-        "pub_timestamp": "2026-12-07T15:12:00+09:00",
-        "department": "환경지도과",
-        "bullets": [
-          "- 오산시 양산동 아파트 건설현장 인근 화성시 안녕동 주민들이 공사 소음과 비산먼지로 인한 피해를 호소함",
-          "- 시공사의 미온적 대책과 관할 행정기관인 오산시의 소음측정기 설치 관리 소홀 등 행정 허점이 지적됨",
-          "- 인접 지자체 공사로 인한 관내 주민 피해 민원이 커지고 있어 현장 상황 확인 및 오산시와의 협조 대책 마련 필요"
-        ]
-      },
-      {
-        "title": "‘토마토 바이러스’ 경기도 첫 발생…화성 농가 긴급 방역",
-        "media": "한겨레",
-        "link": "https://www.hani.co.kr/arti/area/capital/1290844.html",
-        "time_label": "오늘 14:24",
-        "pub_timestamp": "2026-12-07T14:24:00+09:00",
-        "department": "농업기술센터 기술보급과",
-        "bullets": [
-          "- 화성시 방울토마토 재배 농가에서 '토마토갈색주름과실바이러스(ToBRFV)'가 경기도 내 최초로 발생함",
-          "- 의심 신고 접수 당일 간이진단 양성 판정 직후 해당 농가 시설 출입을 전면 통제함",
-          "- 방역 당국은 유전자 정밀검사를 거쳐 추가 확산 방지를 위한 긴급 차단방역 조치에 착수함"
-        ]
-      },
-      {
-        "title": "향남 더좋은 도시 시민 모임, 철도망 공청회 결과에 동서균형개발 촉구",
-        "media": "매일일보",
-        "link": "https://www.m-i.kr/news/articleView.html?idxno=2027760",
-        "time_label": "오늘 11:04",
-        "pub_timestamp": "2026-12-07T11:04:00+09:00",
-        "department": "철도전략과",
-        "bullets": [
-          "- '향남 더좋은 도시 시민 모임'이 제5차 국가철도망 구축계획 공청회 결과와 관련해 화성 서남부권 홀대를 주장하며 성명서 발표",
-          "- 신안산선 송산그린시티 연장 등의 추가검토사업 분류 및 신분당선 향남~우정 연장 배제에 대해 화성시 대응을 비판",
-          "- 서남부권 철도 인프라 확충과 동서균형개발을 위한 실질적인 대책 마련 촉구"
+          "- 화성시 봉담읍 동화리 일원 189m 도시계획도로(소로 2-14호선)가 결정 12년째 미완공된 채 사업기간만 재연장됨",
+          "- 화성시가 실시계획 변경인가 정정 고시를 게시하면서 구체적인 정정 사유나 내용을 밝히지 않아 불투명 행정 지적 제기",
+          "- 기한을 넘긴 뒤 1년 연장된 새 사업 기한이 임박했음에도 도로 개설이 지연되며 늑장 행정 논란 발생"
         ]
       }
     ],
     "summary_bullets": [
-      "소나무재선충병 박멸을 위한 재난관리기금 긴급 투입과 전국 최초 청년 마음이음 허브사업 등 긴급 방제 대응 및 선도적 복지 정책을 중심으로 주요 시정 현안 보도가 집중되었습니다.",
-      "- [소나무재선충병 방제 총력전] 총 13개 언론사 집중 보도 - 재난관리기금 10억 원을 긴급 투입해 서해안발 내륙 확산을 차단하고 2028년 청정지역 지정에 도전함",
-      "- [청년 마음이음 허브사업] 총 8개 언론사 집중 보도 - 전국 최초로 청년과 임산부를 대상으로 심리 지원 및 건강관리를 제공하는 특화 복지 사업을 내년 3월부터 운영함"
+      "미래 첨단산업 육성을 위한 반도체 협의회 개최와 시민 생활 안전 강화를 위한 공사장 관리 조례 제정 등 적극 행정이 부각된 한편, 봉담 소로 개설 지연에 따른 행정 신뢰도 개선 과제가 함께 대두되었습니다.",
+      "- [봉담 소로 2-14호선 개설 지연] NEWSROAD 보도 - 봉담읍 동화리 일원 189m 도시계획도로가 결정 12년째 미완공 상태로 사업기간만 재연장되며 늑장 행정에 대한 지적과 시민 불편 우려 제기",
+      "- [공사장 관리 조례 제정] 스포츠서울 보도 - 학생 통학로 안전 확보와 시민 생활 위해 요소 방지를 목표로 체계적인 건설공사 안전사고 예방 제도 마련"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 6,
-        "ratio": 21
+        "count": 4,
+        "ratio": 24
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
-        "count": 3,
-        "ratio": 11
+        "count": 2,
+        "ratio": 12
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 4,
-        "ratio": 14
+        "count": 2,
+        "ratio": 12
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 11,
-        "ratio": 39
+        "count": 4,
+        "ratio": 24
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 4,
-        "ratio": 14
+        "count": 5,
+        "ratio": 29
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "폐기물 불법매립",
-      "count": 19,
+      "keyword": "토마토갈색주름과실바이러스",
+      "count": 17,
       "category": "RISK",
-      "dept": "환경지도과",
-      "summary": "농지에 수만 톤의 폐기물을 불법 매립한 재활용업체의 추가 불법 매립 혐의가 적발되어 엄정 조치가 요구되고 있습니다."
+      "dept": "농업기술센터 기술보급과",
+      "summary": "관내 방울토마토 재배 농가에서 경기도 내 최초로 바이러스가 발생해 긴급 방역 조치가 시행되었습니다."
     },
     {
       "rank": 2,
-      "keyword": "소나무재선충병 방제",
-      "count": 17,
+      "keyword": "소나무재선충병",
+      "count": 14,
       "category": "POLICY",
       "dept": "산림휴양과",
-      "summary": "소나무재선충병 확산 차단과 완전 박멸을 위해 재난관리기금을 투입하고 선제적 총력 방제에 착수했습니다."
+      "summary": "2028년 청정지역 달성을 목표로 재난관리기금을 투입해 전방위적인 방제 작업에 돌입했습니다."
     },
     {
       "rank": 3,
-      "keyword": "토마토갈색주름과실바이러스",
-      "count": 9,
-      "category": "RISK",
-      "dept": "농업기술센터 기술보급과",
-      "summary": "방울토마토 재배 농가에서 경기도 내 최초로 바이러스가 발생함에 따라 확산 방지를 위한 긴급 방역 조치가 시행되었습니다."
+      "keyword": "스마트도시 안전관리",
+      "count": 2,
+      "category": "POLICY",
+      "dept": "AI스마트전략실",
+      "summary": "시의회 예산결산특별위원회가 AI 기반 스마트도시 현장을 방문해 예산 투자의 실효성을 현장 점검했습니다."
     },
     {
       "rank": 4,
-      "keyword": "청년 마음이음 허브",
-      "count": 8,
-      "category": "POLICY",
-      "dept": "청년정책과",
-      "summary": "청년과 임산부의 심리·정서적 지원을 돕기 위해 전국 최초 맞춤형 마음 건강 허브사업을 추진합니다."
+      "keyword": "외국인복지센터 사업보고회",
+      "count": 2,
+      "category": "CULTURE",
+      "dept": "여성다문화과",
+      "summary": "내·외국인의 상생과 화합을 도모하기 위해 외국인복지센터에서 사업보고회를 개최했습니다."
     },
     {
       "rank": 5,
-      "keyword": "자율방범연합대",
-      "count": 3,
-      "category": "CULTURE",
-      "dept": "의회법무과",
-      "summary": "지역 안전과 야간 순찰 등 시민 치안 활동에 헌신한 민간기동자율방범대 우수 대원 및 지대에 표창을 수여했습니다."
+      "keyword": "공사장 관리 조례",
+      "count": 1,
+      "category": "POLICY",
+      "dept": "건축안전과",
+      "summary": "학생 통학로와 시민 생활 안전을 확보하고 건설공사 사고를 예방하기 위한 관리 조례를 제정했습니다."
     }
   ],
   "stats": {
-    "total": 628,
-    "major_count": 347,
-    "live_count": 281,
-    "today_count": 10,
-    "scrap_count": 18,
-    "yesterday_count": 1,
-    "policy": 421,
-    "culture": 136,
-    "risk": 71
+    "total": 635,
+    "major_count": 350,
+    "live_count": 285,
+    "today_count": 0,
+    "scrap_count": 17,
+    "yesterday_count": 4,
+    "policy": 424,
+    "culture": 138,
+    "risk": 73
   },
   "articles": [
+    {
+      "title": "화성시,학생통학·시민생활 안전 ‘공사장 관리 조례’ 제정",
+      "link": "https://www.sportsseoul.com/news/read/1654993?ref=naver",
+      "originallink": "https://www.sportsseoul.com/news/read/1654993?ref=naver",
+      "media": "스포츠서울",
+      "category": "POLICY",
+      "department": "건축안전과",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.08 07:47",
+      "pub_timestamp": "2026-12-08T07:47:00+09:00",
+      "bullets": [
+        "- 화성시가 건설공사 안전사고 예방과 환경 위해 요소 관리를 위한 ‘공사장 관리 조례’를 제정함",
+        "- 학교 및 150세대 이상 아파트 인접 공사장을 중점 관리 대상으로 확대하고 착공신고 시 안전관리계획 제출 의무화",
+        "- 공사장 환경 및 공공도로 관리, 현장점검과 개선 조치를 통해 안전한 통학로 및 보행환경 조성 추진"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://file.sportsseoul.com/news/cms/2026/12/08/news-p.v1.20261208.4806b35902a04de2b8b8a4b06b2cd926_T1.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성시, 봉담 소로 2-14호선 늑장 행정...189m 도로 하나에 12년",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69073",
+      "originallink": "http://www.newsroad.co.kr/news/articleView.html?idxno=69073",
+      "media": "NEWSROAD",
+      "category": "RISK",
+      "department": "도로과",
+      "dept_label": "참고",
+      "theme_id": "TRANSIT_INFRA",
+      "theme": "광역 교통망 · 균형발전 도시인프라",
+      "theme_short": "교통·도시",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.08 07:44",
+      "pub_timestamp": "2026-12-08T07:44:00+09:00",
+      "bullets": [
+        "- 화성시 봉담읍 동화리 일원 189m 도시계획도로(소로 2-14호선)가 결정 12년째 미완공된 채 사업기간만 재연장됨",
+        "- 화성시가 실시계획 변경인가 정정 고시를 게시하면서 구체적인 정정 사유나 내용을 밝히지 않아 불투명 행정 지적 제기",
+        "- 기한을 넘긴 뒤 1년 연장된 새 사업 기한이 임박했음에도 도로 개설이 지연되며 늑장 행정 논란 발생"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://cdn.newsroad.co.kr/news/thumbnail/202612/69073_93842_456_v150.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성시, 반도체산업발전협의회 열고 중장기 육성전략 논의",
+      "link": "http://www.beyondpost.co.kr/view.php?ud=2026120807324993344c878f8fa1_30",
+      "originallink": "http://www.beyondpost.co.kr/view.php?ud=2026120807324993344c878f8fa1_30",
+      "media": "비욘드포스트",
+      "category": "POLICY",
+      "department": "반도체산업과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.08 07:38",
+      "pub_timestamp": "2026-12-08T07:38:00+09:00",
+      "bullets": [
+        "- 화성시는 7일 시청 대회의실에서 산학연관 전문가 18명이 참석한 가운데 반도체산업발전협의회 하반기 회의를 개최함",
+        "- 삼성전자, ASML 및 대학·연구기관 관계자들과 함께 반도체 산업 종합계획 최종보고와 국가 공모사업 대응 방향을 점검함",
+        "- 화성시 반도체 산업의 경쟁력을 높이고 중장기 육성 전략 및 정책 추진 방향을 심도 있게 논의함"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612080736070413904c878f8fa11224017169.jpg&nmt=30",
+      "telegram_sent": false
+    },
+    {
+      "title": "[사람사는 이야기] 정미경 호박넝쿨가족봉사단장",
+      "link": "https://www.kyeongin.com/article/1776152",
+      "originallink": "https://www.kyeongin.com/article/1776152",
+      "media": "경인일보",
+      "category": "CULTURE",
+      "department": "시민협력과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 19:40",
+      "pub_timestamp": "2026-12-07T19:40:00+09:00",
+      "bullets": [
+        "- 화성시청 대강당에서 개최된 자원봉사자의 날 기념식에서 정미경 호박넝쿨가족봉사단장이 대상 수상",
+        "- 16년간 취약계층 대상 짜장면 배식, 농작물 재배, 도시락 배달 등 지역사회 나눔 봉사 지속 실천",
+        "- 지역 내 소외된 이웃을 위한 자발적 자원봉사 활성화 및 따뜻한 공동체 문화 확산에 기여"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://wimg.kyeongin.com/news/cms/2026/12/07/news-p.v1.20261207.33294b659c2046cd8a09c67d41af3361_R.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "[사설] 감시는 날카롭게, 언행은 품위 있게",
+      "link": "https://www.joongboo.com/news/articleView.html?idxno=363744673",
+      "originallink": "https://www.joongboo.com/news/articleView.html?idxno=363744673",
+      "media": "중부일보 - 경기·인천의 든든한 친구",
+      "category": "RISK",
+      "department": "기획조정실 의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 19:06",
+      "pub_timestamp": "2026-12-07T19:06:00+09:00",
+      "bullets": [
+        "- 화성특례시의회의 행정사무감사 및 본예산 심의 중 일부 시의원의 과도한 질책과 비하 발언 논란 발생",
+        "- 시청 내부게시판에 근거 없는 호통을 멈춰 달라는 공무원 글이 높은 공감을 얻으며 공직사회 불만 확산",
+        "- 사설을 통해 지방의회의 엄정한 시정 감시 기능과 더불어 품위 있는 언행과 상호 존중의 필요성 촉구"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성시의회, 스마트도시 투자에 현미경…내년 재정심사 실효성 따진다",
+      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197669",
+      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7197669",
+      "media": "주간한국",
+      "category": "POLICY",
+      "department": "AI스마트전략실",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 19:00",
+      "pub_timestamp": "2026-12-07T19:00:00+09:00",
+      "bullets": [
+        "- 화성시의회 예산결산특별위원회가 내년도 예산 심사를 앞두고 AI 기반 스마트도시 안전관리 현장을 직접 방문 점검함",
+        "- 예산 규모와 계획 중심의 심사를 탈피하여 디지털 기술 활용 공공서비스의 현장 가치와 재정투자 실효성을 중점 확인",
+        "- 최태양 예결위원장을 중심으로 시민 편익과 디지털 전환 가치에 부합하는 효율적인 재정 투자 방향 모색 강조"
+      ],
+      "related_articles": [
+        {
+          "title": "화성시의회 예결위, AI 사업 실효성 점검…예산심사 돌입",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612070222",
+          "media": "SENTV",
+          "time_label": "스크랩 12.07 16:30",
+          "pub_timestamp": "2026-12-07T16:30:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7197669_258124_228_v150.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성특례시, 아동·가족과 함께한 송년회 ‘수고했어, 올해도’ 성료",
+      "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160258856755690",
+      "originallink": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160258856755690",
+      "media": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160258856755690",
+      "category": "CULTURE",
+      "department": "서부보건소 건강증진과",
+      "dept_label": "참고",
+      "theme_id": "WELFARE_SAFETY",
+      "theme": "포용 복지안전 · 생활환경 돌봄",
+      "theme_short": "복지·안전",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 16:34",
+      "pub_timestamp": "2026-12-07T16:34:00+09:00",
+      "bullets": [
+        "- 화성시가 지난 5일 푸르미르 호텔에서 아동청소년정신건강복지센터 등록 아동과 가족 100여 명이 참여한 송년회 개최",
+        "- 아동의 한 해 성장 과정을 격려하고 유대감을 다지기 위한 꿈자랑 발표회, 매직쇼, 케이크 만들기 등 진행",
+        "- 아동들의 재능 발휘 및 가족 간 소통을 도모하였으며 센터 누리집과 SNS를 통해 관련 프로그램 정보 제공 안내"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://www.siminilbo.co.kr/news/data/20261206/p1160258856755690_507_thum.jpg",
+      "telegram_sent": false
+    },
     {
       "title": "[속보] 화성시 동탄구 금곡동 일원 긴급 누수 복구…동탄6동 단수",
       "link": "https://www.gukjenews.com/news/articleView.html?idxno=3774632",
@@ -187,8 +310,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:40",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 15:40",
       "pub_timestamp": "2026-12-07T15:40:00+09:00",
       "bullets": [
         "- 화성시 동탄구 금곡동 일원에서 발생한 상수도 긴급 누수 복구 공사 시행",
@@ -211,8 +334,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:26",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 15:26",
       "pub_timestamp": "2026-12-07T15:26:00+09:00",
       "bullets": [
         "- 화성시 소재 방울토마토 재배 농가에서 토마토갈색주름과실바이러스(ToBRFV) 경기도 내 첫 발생 확인",
@@ -233,6 +356,48 @@
           "media": "머니투데이",
           "time_label": "오늘 13:45",
           "pub_timestamp": "2026-12-07T13:45:00+09:00"
+        },
+        {
+          "title": "'토마토 바이러스' 경기 출현…병해충 확산 원천 차단 온 힘",
+          "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338814",
+          "media": "인천일보",
+          "time_label": "스크랩 12.07 20:56",
+          "pub_timestamp": "2026-12-07T20:56:00+09:00"
+        },
+        {
+          "title": "‘경기도 뚫은 바이러스’ 토마토 농가 깊은 주름",
+          "link": "https://www.kyeongin.com/article/1776157",
+          "media": "경인일보",
+          "time_label": "스크랩 12.07 19:46",
+          "pub_timestamp": "2026-12-07T19:46:00+09:00"
+        },
+        {
+          "title": "경기서도 '토마토 바이러스'...화성 농가 첫 확진",
+          "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409523",
+          "media": "AGRINET",
+          "time_label": "스크랩 12.07 17:42",
+          "pub_timestamp": "2026-12-07T17:42:00+09:00"
+        },
+        {
+          "title": "경기도, 토마토 바이러스 도내 첫 발생에 차단방역 강화… 17일까지 재배...",
+          "link": "https://www.lawissue.co.kr/view.php?ud=202612071521505422d94aa4ada6_12",
+          "media": "로이슈",
+          "time_label": "스크랩 12.07 17:20",
+          "pub_timestamp": "2026-12-07T17:20:00+09:00"
+        },
+        {
+          "title": "토마토 바이러스 경기도 첫 발생…17일까지 도내 농가 전수조사",
+          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723225",
+          "media": "뉴스프리존",
+          "time_label": "스크랩 12.07 16:36",
+          "pub_timestamp": "2026-12-07T16:36:00+09:00"
+        },
+        {
+          "title": "화성서 '토마토 바이러스' 첫 발생…경기도, 확산 차단 총력",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043398",
+          "media": "기호일보",
+          "time_label": "스크랩 12.07 16:26",
+          "pub_timestamp": "2026-12-07T16:26:00+09:00"
         }
       ],
       "is_major": true,
@@ -250,8 +415,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:12",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 15:12",
       "pub_timestamp": "2026-12-07T15:12:00+09:00",
       "bullets": [
         "- 오산시 양산동 아파트 건설현장 인근 화성시 안녕동 주민들이 공사 소음과 비산먼지로 인한 피해를 호소함",
@@ -274,8 +439,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 14:24",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 14:24",
       "pub_timestamp": "2026-12-07T14:24:00+09:00",
       "bullets": [
         "- 화성시 방울토마토 재배 농가에서 '토마토갈색주름과실바이러스(ToBRFV)'가 경기도 내 최초로 발생함",
@@ -317,6 +482,20 @@
           "media": "서울신문",
           "time_label": "오늘 13:46",
           "pub_timestamp": "2026-12-07T13:46:00+09:00"
+        },
+        {
+          "title": "경기도서 첫 '토마토 바이러스'…화성 농가 긴급 방제",
+          "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546284",
+          "media": "OBSNEWS",
+          "time_label": "스크랩 12.07 20:06",
+          "pub_timestamp": "2026-12-07T20:06:00+09:00"
+        },
+        {
+          "title": "경기 화성서 토마토갈색주름과실바이러스 첫 발생…긴급 방제 돌입",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922801",
+          "media": "경기일보",
+          "time_label": "스크랩 12.07 17:42",
+          "pub_timestamp": "2026-12-07T17:42:00+09:00"
         }
       ],
       "is_major": true,
@@ -334,8 +513,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:44",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 11:44",
       "pub_timestamp": "2026-12-07T11:44:00+09:00",
       "bullets": [
         "- 서해안발 소나무재선충병 감염목 급증에 대응해 재난관리기금 10억 원을 포함한 20억여 원의 방제 예산 투입",
@@ -358,8 +537,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:08",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 11:08",
       "pub_timestamp": "2026-12-07T11:08:00+09:00",
       "bullets": [
         "- 화성시가 소나무재선충병 완전 박멸을 위해 재난관리기금을 투입하며 방제 총력전에 돌입함",
@@ -450,6 +629,13 @@
           "media": "TF",
           "time_label": "오늘 13:05",
           "pub_timestamp": "2026-12-07T13:05:00+09:00"
+        },
+        {
+          "title": "화성시, 소나무재선충병 내륙 확산 막는다… 29개 리 잇는 방제벨트 조...",
+          "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94116",
+          "media": "THEREPORT",
+          "time_label": "스크랩 12.07 18:18",
+          "pub_timestamp": "2026-12-07T18:18:00+09:00"
         }
       ],
       "is_major": true,
@@ -467,8 +653,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:04",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 11:04",
       "pub_timestamp": "2026-12-07T11:04:00+09:00",
       "bullets": [
         "- '향남 더좋은 도시 시민 모임'이 제5차 국가철도망 구축계획 공청회 결과와 관련해 화성 서남부권 홀대를 주장하며 성명서 발표",
@@ -491,8 +677,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 10:36",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 10:36",
       "pub_timestamp": "2026-12-07T10:36:00+09:00",
       "bullets": [
         "- 화성시외국인복지센터가 지난 6일 내·외국인 주민 200여 명이 참석한 가운데 사업보고회를 개최함",
@@ -515,8 +701,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 10:16",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 10:16",
       "pub_timestamp": "2026-12-07T10:16:00+09:00",
       "bullets": [
         "- 화성특례시가 6일 화성시외국인복지센터에서 '2026년 사업보고회'를 개최함",
@@ -547,8 +733,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 09:14",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.07 09:14",
       "pub_timestamp": "2026-12-07T09:14:00+09:00",
       "bullets": [
         "- 화성산업진흥원이 '모두의 창업 프로젝트' 멘토기관으로 참여해 예비창업자 37명을 집중 육성하는 1라운드 보육을 완료함",
@@ -571,8 +757,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.07 07:30",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 07:30",
       "pub_timestamp": "2026-12-07T07:30:00+09:00",
       "bullets": [
         "- 화성시가 소나무재선충병의 내륙 확산 차단을 위해 재난관리기금 10억 원을 긴급 투입해 선제 방제에 착수함",
@@ -600,6 +786,55 @@
           "media": "아주경제",
           "time_label": "오늘 11:10",
           "pub_timestamp": "2026-12-07T11:10:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 기업 유치 넘어 인재 확보까지…첨단산업 생태계 완성...",
+          "link": "https://www.geconomy.co.kr/news/article.html?no=326648",
+          "media": "GECONOMY",
+          "time_label": "스크랩 12.07 19:16",
+          "pub_timestamp": "2026-12-07T19:16:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 한국폴리텍대학과 첨단산업 인재 키운다",
+          "link": "https://www.ajunews.com/view/20261207172724612",
+          "media": "아주경제",
+          "time_label": "스크랩 12.07 17:32",
+          "pub_timestamp": "2026-12-07T17:32:00+09:00"
+        },
+        {
+          "title": "[오늘의 정책 픽] 화성시-폴리텍대학, ‘첨단산업 인재’ 키운다",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=839464",
+          "media": "NSPNA",
+          "time_label": "스크랩 12.07 17:32",
+          "pub_timestamp": "2026-12-07T17:32:00+09:00"
+        },
+        {
+          "title": "화성특례시, 폴리텍대학과 첨단산업 인력 양성…기업 수요 맞춘다",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002784",
+          "media": "ASIATODAY",
+          "time_label": "스크랩 12.07 17:22",
+          "pub_timestamp": "2026-12-07T17:22:00+09:00"
+        },
+        {
+          "title": "화성특례시, 한국폴리텍대학과 첨단산업 전문인력 양성 협력",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=288824",
+          "media": "PAXETV",
+          "time_label": "스크랩 12.07 16:48",
+          "pub_timestamp": "2026-12-07T16:48:00+09:00"
+        },
+        {
+          "title": "화성 제조업 2만 5천 곳…첨단산업 기술인재 양성",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612070229",
+          "media": "SENTV",
+          "time_label": "스크랩 12.07 16:32",
+          "pub_timestamp": "2026-12-07T16:32:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 반도체·모빌리티 전문인력 양성 나서…기업 맞춤형 ...",
+          "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33721",
+          "media": "현장뉴스",
+          "time_label": "스크랩 12.07 16:00",
+          "pub_timestamp": "2026-12-07T16:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -617,8 +852,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.07 07:02",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 07:02",
       "pub_timestamp": "2026-12-07T07:02:00+09:00",
       "bullets": [
         "- 신세계프라퍼티의 사업법인 신세계화성이 송산그린시티 내 '화성 스타베이시티' 조성을 추진함",
@@ -641,8 +876,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.07 06:58",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 06:58",
       "pub_timestamp": "2026-12-07T06:58:00+09:00",
       "bullets": [
         "- 화성시가 전국 최초로 청년과 임산부를 대상으로 한 '청년 마음이음 허브사업'을 내년 3월부터 운영함",
@@ -698,6 +933,13 @@
           "media": "NEWS-S",
           "time_label": "오늘 12:56",
           "pub_timestamp": "2026-12-07T12:56:00+09:00"
+        },
+        {
+          "title": "화성시, 청년·임산부 정신건강 문제 해결 위해 팔 걷었다",
+          "link": "https://www.newspim.com/news/view/20261207000852",
+          "media": "뉴스핌",
+          "time_label": "스크랩 12.07 16:11",
+          "pub_timestamp": "2026-12-07T16:11:00+09:00"
         }
       ],
       "is_major": true,
@@ -715,8 +957,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.07 03:00",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 03:00",
       "pub_timestamp": "2026-12-07T03:00:00+09:00",
       "bullets": [
         "- 정부의 '제5차 국가철도망 구축계획안' 발표로 화성시 관련 철도사업 9개가 추가검토사업 등으로 포함됨",
@@ -739,8 +981,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 22:29",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 22:29",
       "pub_timestamp": "2026-12-06T22:29:00+09:00",
       "bullets": [
         "- 화성시 민간기동자율방범연합대가 화성시자원봉사센터에서 종무식을 개최하고 올 한 해 방범순찰 등 활동을 공유함",
@@ -778,8 +1020,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 21:28",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 21:28",
       "pub_timestamp": "2026-12-06T21:28:00+09:00",
       "bullets": [
         "- 화성시는 동탄구청 대회의실에서 우주항공산업 추진단 분과회의를 열고 지역 제조기업의 위성부품 실증 방안 등을 논의함",
@@ -802,8 +1044,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 20:48",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 20:48",
       "pub_timestamp": "2026-12-06T20:48:00+09:00",
       "bullets": [
         "- 화성시가족센터, 5일 다문화가족 자녀 성장공유회 '배움, 빛, 누리' 개최",
@@ -834,8 +1076,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 18:05",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 18:05",
       "pub_timestamp": "2026-12-06T18:05:00+09:00",
       "bullets": [
         "- 화성시 농지에 폐기물 약 2만 4000t을 불법 매립한 폐기물 재활용업체가 연천군 추가 불법 매립 혐의로 적발됨",
@@ -968,6 +1210,13 @@
           "media": "세이프타임즈",
           "time_label": "오늘 13:06",
           "pub_timestamp": "2026-12-07T13:06:00+09:00"
+        },
+        {
+          "title": "화성·연천 농지에 수만 톤 폐기물 매립한 업자들 적발",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043415",
+          "media": "기호일보",
+          "time_label": "스크랩 12.07 17:48",
+          "pub_timestamp": "2026-12-07T17:48:00+09:00"
         }
       ],
       "is_major": true,
@@ -985,8 +1234,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 17:50",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 17:50",
       "pub_timestamp": "2026-12-06T17:50:00+09:00",
       "bullets": [
         "- 수원시 오목천지구 도시개발사업에 폐기물처리시설 및 재활용회수시설 등 대규모 기피시설 입지 계획 포함",
@@ -1009,8 +1258,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 16:04",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 16:04",
       "pub_timestamp": "2026-12-06T16:04:00+09:00",
       "bullets": [
         "- 화성 및 연천 일대에서 불법 매립을 자행한 일당이 수사기관에 의해 검찰에 송치됨",
@@ -1033,8 +1282,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 15:25",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 15:25",
       "pub_timestamp": "2026-12-06T15:25:00+09:00",
       "bullets": [
         "- 정부의 '제5차 국가철도망 구축계획안'에 추가검토사업을 포함해 화성시 관련 철도사업 9개 반영",
@@ -1048,6 +1297,13 @@
           "media": "서울신문",
           "time_label": "오늘 10:16",
           "pub_timestamp": "2026-12-07T10:16:00+09:00"
+        },
+        {
+          "title": "수원·화성·오산 철도망 확충… 배차 간격 단축",
+          "link": "https://news.skbroadband.com/news/articleView.html?idxno=245304",
+          "media": "SKBROADBAND",
+          "time_label": "스크랩 12.07 18:26",
+          "pub_timestamp": "2026-12-07T18:26:00+09:00"
         }
       ],
       "is_major": true,
@@ -1065,8 +1321,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 15:20",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 15:20",
       "pub_timestamp": "2026-12-06T15:20:00+09:00",
       "bullets": [
         "- 화성특례시의회 행정사무감사 및 본예산안 심의 중 시의원들의 과도한 질책과 비하성 발언 논란 발생",
@@ -1089,8 +1345,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 15:00",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 15:00",
       "pub_timestamp": "2026-12-06T15:00:00+09:00",
       "bullets": [
         "- 정부의 토지거래허가구역 지정 여파로 화성시 동탄 내 아파트 가정어린이집이 임대차 문제로 폐원 위기에 직면",
@@ -1113,8 +1369,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 14:36",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 14:36",
       "pub_timestamp": "2026-12-06T14:36:00+09:00",
       "bullets": [
         "- 폐기물 종합재활용업체가 폐기물을 '재생토사'로 둔갑시켜 화성시 농지 등에 2만여 톤을 불법 매립한 혐의로 적발됨",
@@ -1137,8 +1393,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 14:15",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 14:15",
       "pub_timestamp": "2026-12-06T14:15:00+09:00",
       "bullets": [
         "- 화성시가 노로바이러스 및 호흡기세포융합바이러스(RSV) 등 겨울철 감염병 확산에 따른 주의 당부",
@@ -1161,8 +1417,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 13:57",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 13:57",
       "pub_timestamp": "2026-12-06T13:57:00+09:00",
       "bullets": [
         "- 화성시가 기존 반도체·자동차 제조 기반을 바탕으로 '우주 소·부·장 생산기지' 조성을 추진함",
@@ -1185,8 +1441,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 12:34",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 12:34",
       "pub_timestamp": "2026-12-06T12:34:00+09:00",
       "bullets": [
         "- 김영덕 화성특례시 복싱협회장이 화성 체육 정책 발전을 위한 현장 중심 행정의 필요성을 기고함",
@@ -1209,8 +1465,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.06 10:58",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 10:58",
       "pub_timestamp": "2026-12-06T10:58:00+09:00",
       "bullets": [
         "- 화성특례시가 서해마루유스호스텔에서 청년정책협의체 및 청년정책 홍보 서포터즈 성과공유회를 개최함",
@@ -1233,8 +1489,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 01:54",
+      "date_group": "2026-12-06",
+      "time_label": "12.06 01:54",
       "pub_timestamp": "2026-12-06T01:54:00+09:00",
       "bullets": [
         "- 화성 봉담에서 서울 잠실을 잇는 경기남부광역철도가 국토교통부 제5차 국가철도망 구축계획안에 신규 사업으로 포함됨",
@@ -1767,6 +2023,48 @@
           "media": "JOONGDO",
           "time_label": "오늘 13:00",
           "pub_timestamp": "2026-12-07T13:00:00+09:00"
+        },
+        {
+          "title": "'잠실~화성 36분' 경기남부광역철도 최대 수혜지는…\"신봉·봉담 진안·...",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120702723.html",
+          "media": "조선일보",
+          "time_label": "스크랩 12.08 06:02",
+          "pub_timestamp": "2026-12-08T06:02:00+09:00"
+        },
+        {
+          "title": "용인시, 경기남부광역철도·GTX-F 국가계획안 반영…3개 구 철도 연결 기...",
+          "link": "https://www.ekn.kr/web/view.php?key=20261208027000021",
+          "media": "EKN",
+          "time_label": "스크랩 12.08 05:54",
+          "pub_timestamp": "2026-12-08T05:54:00+09:00"
+        },
+        {
+          "title": "수원시, 철도망에 새 줄…'경기남부광역철도' 국가계획안 반영",
+          "link": "https://www.etnews.com/20261207000459",
+          "media": "전자신문",
+          "time_label": "스크랩 12.07 21:59",
+          "pub_timestamp": "2026-12-07T21:59:00+09:00"
+        },
+        {
+          "title": "수원특례시, 경기남부광역철도 반영…전철역 30곳 시대 기대",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891375",
+          "media": "HANSBIZ",
+          "time_label": "스크랩 12.07 20:16",
+          "pub_timestamp": "2026-12-07T20:16:00+09:00"
+        },
+        {
+          "title": "수원시 격자형 광역철도망 구축 '꿈 이뤄진다'",
+          "link": "https://www.onews.tv/news/articleView.html?idxno=293398",
+          "media": "ONEWS",
+          "time_label": "스크랩 12.07 19:26",
+          "pub_timestamp": "2026-12-07T19:26:00+09:00"
+        },
+        {
+          "title": "경기남부광역철도 수원 정거장 위치는 2030년 이후 윤곽",
+          "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94114",
+          "media": "THEREPORT",
+          "time_label": "스크랩 12.07 17:50",
+          "pub_timestamp": "2026-12-07T17:50:00+09:00"
         }
       ],
       "is_major": true,
@@ -2169,6 +2467,20 @@
           "media": "이뉴스투데이",
           "time_label": "오늘 10:10",
           "pub_timestamp": "2026-12-07T10:10:00+09:00"
+        },
+        {
+          "title": "김상균 화성시의원, 기후위기 취약계층 지원 제도화 추진",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002772",
+          "media": "ASIATODAY",
+          "time_label": "스크랩 12.07 17:18",
+          "pub_timestamp": "2026-12-07T17:18:00+09:00"
+        },
+        {
+          "title": "화성특례시의회 김상균 위원장, 기후격차 해소 조례안 대표발의",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160268907897604",
+          "media": "시민일보",
+          "time_label": "스크랩 12.07 16:34",
+          "pub_timestamp": "2026-12-07T16:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -2682,6 +2994,13 @@
           "media": "SBS",
           "time_label": "오늘 13:35",
           "pub_timestamp": "2026-12-07T13:35:00+09:00"
+        },
+        {
+          "title": "화성특례시, 청년·임산부 정신건강 검사비 최대 40만 원 지원",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160255995302359",
+          "media": "시민일보",
+          "time_label": "스크랩 12.07 16:34",
+          "pub_timestamp": "2026-12-07T16:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -2913,6 +3232,13 @@
           "media": "서울신문",
           "time_label": "스크랩 12.07 05:03",
           "pub_timestamp": "2026-12-07T05:03:00+09:00"
+        },
+        {
+          "title": "화성특례시 만세구보건소, 치매 조기발견부터 실종 사후관리까지 협력...",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160258266806673",
+          "media": "시민일보",
+          "time_label": "스크랩 12.07 16:34",
+          "pub_timestamp": "2026-12-07T16:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -4405,6 +4731,13 @@
           "media": "SHINAILBO",
           "time_label": "스크랩 12.04 16:46",
           "pub_timestamp": "2026-12-04T16:46:00+09:00"
+        },
+        {
+          "title": "'메이저월드' K-ESG경영혁신대상 3년 연속 수상 쾌거",
+          "link": "https://www.sisajournal.com/news/articleView.html?idxno=396001",
+          "media": "SISAJOURNAL",
+          "time_label": "스크랩 12.07 17:10",
+          "pub_timestamp": "2026-12-07T17:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -5075,6 +5408,13 @@
           "media": "비욘드포스트",
           "time_label": "오늘 13:32",
           "pub_timestamp": "2026-12-01T13:32:00+09:00"
+        },
+        {
+          "title": "삼표산업·한국표준협회, '레미콘 KS인증 실무역량 강화'…현장 교육으...",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=153705",
+          "media": "BIZWNEWS",
+          "time_label": "스크랩 12.07 20:22",
+          "pub_timestamp": "2026-12-07T20:22:00+09:00"
         }
       ],
       "is_major": true,
@@ -6830,6 +7170,41 @@
           "media": "JOONGDO",
           "time_label": "오늘 13:18",
           "pub_timestamp": "2026-12-02T13:18:00+09:00"
+        },
+        {
+          "title": "화성특례시의회 예결위, 2027년 본예산 심사 앞두고 AI혁신센터 점검",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=724755",
+          "media": "뉴스타운",
+          "time_label": "스크랩 12.07 22:37",
+          "pub_timestamp": "2026-12-07T22:37:00+09:00"
+        },
+        {
+          "title": "화성시의회 예결위원회, AI혁신센터·AI허브 현장 방문",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2028128",
+          "media": "매일일보",
+          "time_label": "스크랩 12.07 18:10",
+          "pub_timestamp": "2026-12-07T18:10:00+09:00"
+        },
+        {
+          "title": "화성시의회 예결위, 본예산안 심사 앞두고 AI혁신센터·AI허브 현장 점검",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=839469",
+          "media": "NSPNA",
+          "time_label": "스크랩 12.07 17:32",
+          "pub_timestamp": "2026-12-07T17:32:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 화성시의회 예산결산특별위원회, AI혁신센터 및 AI허브 현...",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804836",
+          "media": "WEEKLYTODAY",
+          "time_label": "스크랩 12.07 16:06",
+          "pub_timestamp": "2026-12-07T16:06:00+09:00"
+        },
+        {
+          "title": "화성특례시의회 예산결산특별위원회, AI혁신센터·AI허브 운영 실태 점...",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501654",
+          "media": "이뉴스투데이",
+          "time_label": "스크랩 12.07 16:00",
+          "pub_timestamp": "2026-12-07T16:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -8088,6 +8463,20 @@
           "media": "경기일보",
           "time_label": "스크랩 11.28 12:06",
           "pub_timestamp": "2026-11-28T12:06:00+09:00"
+        },
+        {
+          "title": "조정옥 화성특례시의원, 동탄구청 임대차 계약 불합리 조항 개선 추진",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2028145",
+          "media": "매일일보",
+          "time_label": "스크랩 12.08 07:08",
+          "pub_timestamp": "2026-12-08T07:08:00+09:00"
+        },
+        {
+          "title": "화성특례시의회 조정옥 의원, 동탄구청 임대차 계약 불합리한 조항 개선",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501714",
+          "media": "이뉴스투데이",
+          "time_label": "스크랩 12.07 19:00",
+          "pub_timestamp": "2026-12-07T19:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -11682,6 +12071,13 @@
           "media": "아주경제",
           "time_label": "스크랩 12.06 13:54",
           "pub_timestamp": "2026-12-06T13:54:00+09:00"
+        },
+        {
+          "title": "제조업체 2만5000곳화성, 폴리텍과 손잡고 첨단산업 인재 키운다",
+          "link": "https://www.etoday.co.kr/news/view/2657914",
+          "media": "ETODAY",
+          "time_label": "스크랩 12.07 19:08",
+          "pub_timestamp": "2026-12-07T19:08:00+09:00"
         }
       ],
       "is_major": true,
@@ -12941,6 +13337,41 @@
           "media": "인천일보",
           "time_label": "오늘 14:34",
           "pub_timestamp": "2026-12-07T14:34:00+09:00"
+        },
+        {
+          "title": "경기국제공항, 정부 제7차 공항개발종합계획안 첫 명시…유치 추진 청신...",
+          "link": "https://www.fnnews.com/news/202612072235294579",
+          "media": "파이낸셜뉴스",
+          "time_label": "스크랩 12.07 22:38",
+          "pub_timestamp": "2026-12-07T22:38:00+09:00"
+        },
+        {
+          "title": "경기국제공항, 정부 7차 공항계획 '검토 과제' 첫 명시",
+          "link": "https://www.yna.co.kr/view/AKR20261207160900061?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.07 20:23",
+          "pub_timestamp": "2026-12-07T20:23:00+09:00"
+        },
+        {
+          "title": "추미애표 '경기국제공항' 국가계획안 첫 명시…후보지마다 엇갈린 민심",
+          "link": "https://www.joongboo.com/news/articleView.html?idxno=363744718",
+          "media": "중부일보",
+          "time_label": "스크랩 12.07 19:14",
+          "pub_timestamp": "2026-12-07T19:14:00+09:00"
+        },
+        {
+          "title": "경기국제공항, 정부 문서에 이름 올렸다… 추미애표 공항 유치 본격화",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/07/2026120750288.html",
+          "media": "NEWDAILY",
+          "time_label": "스크랩 12.07 16:20",
+          "pub_timestamp": "2026-12-07T16:20:00+09:00"
+        },
+        {
+          "title": "5년 지났지만 제자리인 경기국제공항…국토부 또 '검토' 의견",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043386",
+          "media": "기호일보",
+          "time_label": "스크랩 12.07 16:00",
+          "pub_timestamp": "2026-12-07T16:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -14941,6 +15372,13 @@
           "media": "SKBROADBAND",
           "time_label": "스크랩 12.04 16:00",
           "pub_timestamp": "2026-12-04T16:00:00+09:00"
+        },
+        {
+          "title": "검색어 상위권 휩쓴 화성 '병점'…철도망 확충 기대감 커져",
+          "link": "https://www.newsis.com/view/NISX20261207_0003898529",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.08 04:00",
+          "pub_timestamp": "2026-12-08T04:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -15998,6 +16436,13 @@
           "media": "EKN",
           "time_label": "스크랩 12.04 23:58",
           "pub_timestamp": "2026-12-04T23:58:00+09:00"
+        },
+        {
+          "title": "[패트롤] 수원시의회-화성시의회",
+          "link": "https://www.ekn.kr/web/view.php?key=20261207021549773",
+          "media": "EKN",
+          "time_label": "스크랩 12.07 16:22",
+          "pub_timestamp": "2026-12-07T16:22:00+09:00"
         }
       ],
       "is_major": true,
@@ -16725,6 +17170,13 @@
           "media": "ETODAY",
           "time_label": "스크랩 11.23 06:02",
           "pub_timestamp": "2026-11-23T06:02:00+09:00"
+        },
+        {
+          "title": "11월 경기 아파트 상승거래 비중 47.3%…동탄·기흥은 60% 육박",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922731",
+          "media": "경기일보",
+          "time_label": "스크랩 12.07 16:34",
+          "pub_timestamp": "2026-12-07T16:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -17156,6 +17608,20 @@
           "media": "뉴스1",
           "time_label": "오늘 14:08",
           "pub_timestamp": "2026-12-07T14:08:00+09:00"
+        },
+        {
+          "title": "토마토갈색주름과실바이러스 도내 첫 발생…확산 차단 총력",
+          "link": "https://news-s.kr/view.html?id=L2612071948028254",
+          "media": "NEWS-S",
+          "time_label": "스크랩 12.07 19:54",
+          "pub_timestamp": "2026-12-07T19:54:00+09:00"
+        },
+        {
+          "title": "‘토마토갈색주름과실바이러스’ 경기도내 첫 발생…확산 차단 총력",
+          "link": "https://www.kyeonggi.com/article/20261207580482",
+          "media": "경기일보",
+          "time_label": "스크랩 12.07 17:52",
+          "pub_timestamp": "2026-12-07T17:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -18746,6 +19212,13 @@
           "media": "위키트리",
           "time_label": "오늘 12:30",
           "pub_timestamp": "2026-12-07T12:30:00+09:00"
+        },
+        {
+          "title": "전국 광역 단체장 12월 8일 일정",
+          "link": "https://www.newspim.com/news/view/20261207001210",
+          "media": "뉴스핌",
+          "time_label": "스크랩 12.08 06:30",
+          "pub_timestamp": "2026-12-08T06:30:00+09:00"
         }
       ],
       "is_major": true,
@@ -21361,6 +21834,20 @@
           "media": "HANSBIZ",
           "time_label": "스크랩 12.03 16:44",
           "pub_timestamp": "2026-12-03T16:44:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 경기도의회 도시환경위, 주민 참여형 재생에너지 확대 방...",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804855",
+          "media": "WEEKLYTODAY",
+          "time_label": "스크랩 12.07 16:38",
+          "pub_timestamp": "2026-12-07T16:38:00+09:00"
+        },
+        {
+          "title": "경기도의회 도시환경위원회, 탄소중립·재생에너지 현장 점검…“도민...",
+          "link": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/07/20261207500209?wlog_tag3=naver",
+          "media": "서울신문",
+          "time_label": "스크랩 12.07 16:10",
+          "pub_timestamp": "2026-12-07T16:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -23816,6 +24303,13 @@
           "media": "WSOBI",
           "time_label": "스크랩 11.27 16:10",
           "pub_timestamp": "2026-11-27T16:10:00+09:00"
+        },
+        {
+          "title": "에이블클라우드, 15년 기술력으로 국산 가상화 시장 선도…AI 인프라 시...",
+          "link": "https://www.etnews.com/20261207000444",
+          "media": "전자신문",
+          "time_label": "스크랩 12.07 19:20",
+          "pub_timestamp": "2026-12-07T19:20:00+09:00"
         }
       ],
       "is_major": true,
@@ -24573,6 +25067,27 @@
           "media": "WEEKLYTODAY",
           "time_label": "오늘 15:32",
           "pub_timestamp": "2026-12-07T15:32:00+09:00"
+        },
+        {
+          "title": "화성시-한국폴리텍대학, ‘융합형 전문 인재’ 육성 협약",
+          "link": "https://news-s.kr/view.html?id=L261207203234c636",
+          "media": "NEWS-S",
+          "time_label": "스크랩 12.07 20:36",
+          "pub_timestamp": "2026-12-07T20:36:00+09:00"
+        },
+        {
+          "title": "화성시, 폴리텍대와 첨단산업 전문인력 양성 협약",
+          "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546251",
+          "media": "OBSNEWS",
+          "time_label": "스크랩 12.07 17:58",
+          "pub_timestamp": "2026-12-07T17:58:00+09:00"
+        },
+        {
+          "title": "화성시·폴리텍, 인재양성 협약",
+          "link": "http://www.breaknews.com/1257442",
+          "media": "브레이크뉴스",
+          "time_label": "스크랩 12.07 16:46",
+          "pub_timestamp": "2026-12-07T16:46:00+09:00"
         }
       ],
       "is_major": true,
@@ -25777,6 +26292,13 @@
           "media": "데일리안",
           "time_label": "오늘 12:00",
           "pub_timestamp": "2026-12-07T12:00:00+09:00"
+        },
+        {
+          "title": "짙은 안개부터 돌발상황까지…완전자율주행 시대 준비하는 K-City [르포]",
+          "link": "https://www.etoday.co.kr/news/view/2657348",
+          "media": "ETODAY",
+          "time_label": "스크랩 12.07 12:02",
+          "pub_timestamp": "2026-12-07T12:02:00+09:00"
         }
       ],
       "is_major": true,
@@ -30560,6 +31082,13 @@
           "media": "스포츠서울",
           "time_label": "오늘 11:21",
           "pub_timestamp": "2026-12-04T11:21:00+09:00"
+        },
+        {
+          "title": "화성특례시의회, 지역 안전부터 어린이 문화예술까지 현장 소통 행보",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160284702158045",
+          "media": "시민일보",
+          "time_label": "스크랩 12.07 16:34",
+          "pub_timestamp": "2026-12-07T16:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -32356,6 +32885,13 @@
           "media": "뉴시스",
           "time_label": "스크랩 12.07 05:00",
           "pub_timestamp": "2026-12-07T05:00:00+09:00"
+        },
+        {
+          "title": "[오늘의 주요일정]경기남부(12월8일 화요일)",
+          "link": "https://www.newsis.com/view/NISX20261207_0003899149",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.08 05:00",
+          "pub_timestamp": "2026-12-08T05:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -36775,6 +37311,20 @@
           "media": "TF",
           "time_label": "오늘 15:51",
           "pub_timestamp": "2026-12-07T15:51:00+09:00"
+        },
+        {
+          "title": "집값 급등한 동탄 '미등기 거래' 속출…경기 평균의 4배 왜?",
+          "link": "https://www.newsis.com/view/NISX20261204_0003896634",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.08 05:30",
+          "pub_timestamp": "2026-12-08T05:30:00+09:00"
+        },
+        {
+          "title": "연말 전세수요 몰린다 ‘힐스테이트 동탄 르센텀’ 특별전세 소진 빨라...",
+          "link": "https://www.dt.co.kr/article/12099321?ref=naver",
+          "media": "디지털타임스",
+          "time_label": "스크랩 12.07 16:13",
+          "pub_timestamp": "2026-12-07T16:13:00+09:00"
         }
       ],
       "is_major": true,
