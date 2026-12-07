@@ -1,115 +1,345 @@
 {
-  "updated_at": "2026.12.07. 08:00",
+  "updated_at": "2026.12.07. 12:00",
   "scrap_period": "전일(12.06) 08:00 ~ 금일(12.07) 08:00",
   "yesterday_label": "12.06",
   "macro_pulse": {
     "report_date": "2026-12-07",
-    "article_count": 4,
-    "overview": "산림 재난 선제 방제와 청년·임산부 맞춤형 복지망 구축부터 대규모 민간 개발 및 광역 철도망 확충까지 시민 생활 안정과 미래 도시 경쟁력 제고를 위한 시정 현안에 언론의 관심이 집중되었습니다.",
+    "article_count": 10,
+    "overview": "소나무재선충병 박멸을 위한 재난관리기금 긴급 투입 등 선제적 산림재난 대응에 언론 보도가 집중된 가운데, 청년 정신건강 복지 허브 구축 및 국가철도망 계획과 연계된 지역 균형개발 여론이 주요 현안으로 부각되었습니다.",
     "main_points": [
-      "- [소나무재선충병 긴급 선제 방제] 아시아경제 보도 - 내륙 확산 차단을 위해 재난관리기금 10억 원을 긴급 투입하여 소나무 10만 그루 보호를 위한 방제에 착수함",
-      "- [송산그린시티 '화성 스타베이시티' 조성 사업] BUSINESSPOST 보도 - 신세계프라퍼티의 사업법인 신세계화성을 중심으로 송산그린시티 내 대규모 랜드마크 복합 개발 사업을 본격 추진함",
-      "- [청년 마음이음 허브사업] 스포츠서울 보도 - 전국 최초로 청년과 임산부를 아우르는 특화 심리·정서 지원 체계를 마련해 내년 3월부터 공식 운영함",
-      "- [제5차 국가철도망 구축계획안 관내 철도망 반영] 머니투데이 보도 - 화성~송파 이동시간 36분 단축 등 화성시 관련 9개 철도사업이 추가검토사업 등에 포함되어 광역교통 편의 대폭 개선 기대감이 반영됨"
+      "- [소나무재선충병 긴급 방제 총력전] 총 10개 언론사 집중 보도 - 2028년 청정지역 달성을 목표로 재난관리기금 10억 원을 긴급 투입하여 내륙 확산 차단과 소나무 10만 그루 보호를 위한 방제전에 돌입함",
+      "- [청년 마음이음 허브사업] 총 4개 언론사 집중 보도 - 청년과 임산부의 심리·정서적 안정을 체계적으로 지원하기 위해 전국 최초 맞춤형 복지 사업을 내년 3월부터 본격 운영함",
+      "- [제5차 국가철도망 구축계획 및 동서균형개발 여론] 머니투데이 등 보도 - 화성 관련 9개 철도사업의 국가계획 반영 기대감과 더불어 향남 등 서남부권 시민 모임의 동서균형개발 촉구 성명이 대두됨",
+      "- [화성특례시 내·외국인 상생 사업보고회] 총 2개 언론사 집중 보도 - 외국인 주민 8만 3천여 명 돌파에 발맞춰 화성시외국인복지센터에서 내·외국인이 함께하는 성과 공유 및 화합의 장을 마련함"
     ],
-    "risk_cautions": [],
+    "risk_cautions": [
+      {
+        "title": "향남 더좋은 도시 시민 모임, 철도망 공청회 결과에 동서균형개발 촉구",
+        "media": "매일일보",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2027760",
+        "time_label": "오늘 11:04",
+        "pub_timestamp": "2026-12-07T11:04:00+09:00",
+        "department": "철도전략과",
+        "bullets": [
+          "- '향남 더좋은 도시 시민 모임'이 제5차 국가철도망 구축계획 공청회 결과와 관련해 화성 서남부권 홀대를 주장하며 성명서 발표",
+          "- 신안산선 송산그린시티 연장 등의 추가검토사업 분류 및 신분당선 향남~우정 연장 배제에 대해 화성시 대응을 비판",
+          "- 서남부권 철도 인프라 확충과 동서균형개발을 위한 실질적인 대책 마련 촉구"
+        ]
+      }
+    ],
     "summary_bullets": [
-      "산림 재난 선제 방제와 청년·임산부 맞춤형 복지망 구축부터 대규모 민간 개발 및 광역 철도망 확충까지 시민 생활 안정과 미래 도시 경쟁력 제고를 위한 시정 현안에 언론의 관심이 집중되었습니다.",
-      "- [소나무재선충병 긴급 선제 방제] 아시아경제 보도 - 내륙 확산 차단을 위해 재난관리기금 10억 원을 긴급 투입하여 소나무 10만 그루 보호를 위한 방제에 착수함",
-      "- [송산그린시티 '화성 스타베이시티' 조성 사업] BUSINESSPOST 보도 - 신세계프라퍼티의 사업법인 신세계화성을 중심으로 송산그린시티 내 대규모 랜드마크 복합 개발 사업을 본격 추진함"
+      "소나무재선충병 박멸을 위한 재난관리기금 긴급 투입 등 선제적 산림재난 대응에 언론 보도가 집중된 가운데, 청년 정신건강 복지 허브 구축 및 국가철도망 계획과 연계된 지역 균형개발 여론이 주요 현안으로 부각되었습니다.",
+      "- [소나무재선충병 긴급 방제 총력전] 총 10개 언론사 집중 보도 - 2028년 청정지역 달성을 목표로 재난관리기금 10억 원을 긴급 투입하여 내륙 확산 차단과 소나무 10만 그루 보호를 위한 방제전에 돌입함",
+      "- [청년 마음이음 허브사업] 총 4개 언론사 집중 보도 - 청년과 임산부의 심리·정서적 안정을 체계적으로 지원하기 위해 전국 최초 맞춤형 복지 사업을 내년 3월부터 본격 운영함"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 3,
+        "count": 4,
         "ratio": 17
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
-        "count": 2,
-        "ratio": 11
+        "count": 3,
+        "ratio": 12
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 2,
-        "ratio": 11
+        "count": 4,
+        "ratio": 17
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
         "count": 9,
-        "ratio": 50
+        "ratio": 38
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 2,
-        "ratio": 11
+        "count": 4,
+        "ratio": 17
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "폐기물 불법 매립",
-      "count": 13,
+      "keyword": "폐기물 불법매립",
+      "count": 17,
       "category": "RISK",
       "dept": "환경지도과",
-      "summary": "화성과 연천 일대 농지에 폐기물 수만 톤을 불법 매립한 일당이 적발되어 검찰에 송치됨."
+      "summary": "화성시 농지에 약 2만 4000톤의 폐기물을 불법 매립한 업체가 연천군에서도 추가 매립 혐의로 적발됨"
     },
     {
       "rank": 2,
-      "keyword": "배움, 빛, 누리",
-      "count": 2,
-      "category": "CULTURE",
-      "dept": "여성다문화과",
-      "summary": "다문화가족 자녀들의 성장을 공유하고 성과를 격려하는 성장공유회 행사가 개최됨."
+      "keyword": "소나무재선충병 방제",
+      "count": 15,
+      "category": "POLICY",
+      "dept": "산림휴양과",
+      "summary": "소나무재선충병 완전 박멸과 내륙 확산 차단을 위해 재난관리기금 등 긴급 예산을 투입해 총력 방제에 착수함"
     },
     {
       "rank": 3,
-      "keyword": "민간기동자율방범대",
-      "count": 2,
-      "category": "CULTURE",
-      "dept": "의회법무과",
-      "summary": "올 한 해 지역 안전을 위해 순찰 활동을 펼친 자율방범 우수대원에 대한 표창 수여가 진행됨."
+      "keyword": "청년 마음이음 허브사업",
+      "count": 4,
+      "category": "POLICY",
+      "dept": "청년정책과",
+      "summary": "청년과 임산부의 심리지원을 위한 전국 최초 '청년 마음이음 허브사업'을 내년 3월부터 본격 운영함"
     },
     {
       "rank": 4,
       "keyword": "제5차 국가철도망 구축계획",
-      "count": 1,
+      "count": 3,
       "category": "POLICY",
       "dept": "철도전략과",
-      "summary": "정부 철도망 계획안에 화성 연결 9개 철도 사업이 반영 검토되며 서울 접근성 개선 기대가 확산됨."
+      "summary": "정부 철도망 계획에 관내 9개 노선이 반영된 가운데 서남부권 홀대를 지적하며 균형개발을 촉구하는 목소리가 제기됨"
     },
     {
       "rank": 5,
-      "keyword": "소나무재선충병 긴급 방제",
-      "count": 1,
-      "category": "POLICY",
-      "dept": "산림휴양과",
-      "summary": "소나무재선충병의 내륙 확산을 막기 위해 재난관리기금 10억 원을 긴급 투입해 방제에 나섬."
+      "keyword": "자율방범대 표창",
+      "count": 3,
+      "category": "CULTURE",
+      "dept": "의회법무과",
+      "summary": "민간기동자율방범연합대 종무식을 열고 올 한 해 야간 방범 순찰 활동을 전개한 우수대원과 지대에 표창을 수여함"
     }
   ],
   "stats": {
-    "total": 618,
-    "major_count": 335,
+    "total": 624,
+    "major_count": 341,
     "live_count": 283,
-    "today_count": 0,
+    "today_count": 6,
     "scrap_count": 18,
     "yesterday_count": 1,
-    "policy": 417,
-    "culture": 135,
-    "risk": 66
+    "policy": 421,
+    "culture": 136,
+    "risk": 67
   },
   "articles": [
+    {
+      "title": "서해안서 번지는 소나무의 비명…화성시, 20억원 넘는 방제 총력전",
+      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197567",
+      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7197567",
+      "media": "주간한국",
+      "category": "POLICY",
+      "department": "산림녹지과",
+      "dept_label": "참고",
+      "theme_id": "CULTURE_ECO",
+      "theme": "문화관광 · 해양생태 브랜드",
+      "theme_short": "문화·관광",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 11:44",
+      "pub_timestamp": "2026-12-07T11:44:00+09:00",
+      "bullets": [
+        "- 서해안발 소나무재선충병 감염목 급증에 대응해 재난관리기금 10억 원을 포함한 20억여 원의 방제 예산 투입",
+        "- 29개 마을을 잇는 산림 방어선을 구축해 역사·관광자원 등 소나무 10만 그루를 보호하고 2028년 청정지역 전환 목표 수립",
+        "- 예방과 피해목 제거를 병행 추진하며 산림재난 대응의 제도적 한계 개선을 위해 중앙정부에 법령 개정 건의"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7197567_258029_2349_v150.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "재난관리기금까지 꺼낸 화성시…2028년 재선충병 청정지역 도전",
+      "link": "https://www.g-enews.com/view.php?ud=202612071005479065d6b0ab7f1c_1",
+      "originallink": "https://www.g-enews.com/view.php?ud=202612071005479065d6b0ab7f1c_1",
+      "media": "글로벌이코노믹",
+      "category": "POLICY",
+      "department": "산림휴양과",
+      "dept_label": "참고",
+      "theme_id": "CULTURE_ECO",
+      "theme": "문화관광 · 해양생태 브랜드",
+      "theme_short": "문화·관광",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 11:08",
+      "pub_timestamp": "2026-12-07T11:08:00+09:00",
+      "bullets": [
+        "- 화성시가 소나무재선충병 완전 박멸을 위해 재난관리기금을 투입하며 방제 총력전에 돌입함",
+        "- 시는 집중적인 예방 및 피해목 방제 사업을 통해 2028년까지 소나무재선충병 청정지역 진입을 목표로 설정함",
+        "- 재난관리기금을 활용한 선제적 방제 체계를 가동하여 관내 산림 생태계와 녹지 보전에 주력할 계획임"
+      ],
+      "related_articles": [
+        {
+          "title": "[위클리오늘] 화성시, 재선충병 의심목 발견 즉시 재난관리기금 10억 투...",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804753",
+          "media": "WEEKLYTODAY",
+          "time_label": "오늘 11:00",
+          "pub_timestamp": "2026-12-07T11:00:00+09:00"
+        },
+        {
+          "title": "화성시, 소나무재선충병 확산 차단에 재난관리기금 10억원 긴급 투입",
+          "link": "https://www.asiatime.co.kr/article/20261207500125",
+          "media": "ASIATIME",
+          "time_label": "오늘 10:42",
+          "pub_timestamp": "2026-12-07T10:42:00+09:00"
+        },
+        {
+          "title": "화성시, 소나무재선충병 감염목 6배 '쑥'…10억 긴급투입",
+          "link": "https://www.newsis.com/view/NISX20261207_0003898301",
+          "media": "뉴시스",
+          "time_label": "오늘 10:40",
+          "pub_timestamp": "2026-12-07T10:40:00+09:00"
+        },
+        {
+          "title": "화성시, 재선충병 차단에 재난관리기금 10억 투입",
+          "link": "https://www.naeil.com/news/read/611397?ref=naver",
+          "media": "NAEIL",
+          "time_label": "오늘 10:34",
+          "pub_timestamp": "2026-12-07T10:34:00+09:00"
+        },
+        {
+          "title": "화성특례시 재선충병 방제에 재난관리기금 10억원 투입",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085767",
+          "media": "NEWSCLAIM",
+          "time_label": "오늘 10:24",
+          "pub_timestamp": "2026-12-07T10:24:00+09:00"
+        },
+        {
+          "title": "\"행정은 속도다!\"…화성특례시 재선충병 의심목 발견 즉시 재난관리기금...",
+          "link": "https://www.eroun.net/news/articleView.html?idxno=97768",
+          "media": "EROUN",
+          "time_label": "오늘 10:08",
+          "pub_timestamp": "2026-12-07T10:08:00+09:00"
+        },
+        {
+          "title": "화성시, 소나무재선충병 확산 차단에 재난관리기금 10억 원 긴급 투입",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/07/2026120750040.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 09:16",
+          "pub_timestamp": "2026-12-07T09:16:00+09:00"
+        },
+        {
+          "title": "화성특례시, 재선충병 방제에 기금 10억 투입…29개 리 방제벨트 구축",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773972",
+          "media": "국제뉴스",
+          "time_label": "오늘 09:12",
+          "pub_timestamp": "2026-12-07T09:12:00+09:00"
+        },
+        {
+          "title": "화성시, 재선충병 확산 차단에 10억 긴급 투입…소나무 10만 그루 지킨다",
+          "link": "https://view.asiae.co.kr/article/2026120707302108914",
+          "media": "아시아경제",
+          "time_label": "스크랩 12.07 07:30",
+          "pub_timestamp": "2026-12-07T07:30:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120710135701672d6b0ab7f1c1211692404.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "향남 더좋은 도시 시민 모임, 철도망 공청회 결과에 동서균형개발 촉구",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2027760",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2027760",
+      "media": "매일일보",
+      "category": "RISK",
+      "department": "철도전략과",
+      "dept_label": "참고",
+      "theme_id": "TRANSIT_INFRA",
+      "theme": "광역 교통망 · 균형발전 도시인프라",
+      "theme_short": "교통·도시",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 11:04",
+      "pub_timestamp": "2026-12-07T11:04:00+09:00",
+      "bullets": [
+        "- '향남 더좋은 도시 시민 모임'이 제5차 국가철도망 구축계획 공청회 결과와 관련해 화성 서남부권 홀대를 주장하며 성명서 발표",
+        "- 신안산선 송산그린시티 연장 등의 추가검토사업 분류 및 신분당선 향남~우정 연장 배제에 대해 화성시 대응을 비판",
+        "- 서남부권 철도 인프라 확충과 동서균형개발을 위한 실질적인 대책 마련 촉구"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://cdn.m-i.kr/news/photo/202612/2027760_2028758_3337.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성시 외국인주민 8만3657명… 복지센터 지원사업 성과 공유",
+      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085778",
+      "originallink": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085778",
+      "media": "NEWSCLAIM",
+      "category": "POLICY",
+      "department": "자치행정국 자치분권과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 10:36",
+      "pub_timestamp": "2026-12-07T10:36:00+09:00",
+      "bullets": [
+        "- 화성시외국인복지센터가 지난 6일 내·외국인 주민 200여 명이 참석한 가운데 사업보고회를 개최함",
+        "- 관내 외국인주민 8만 3,657명을 대상으로 진행한 한국어 교육, 노동 상담, 10개국 공동체 지원 등 주요 사업 성과를 공유함",
+        "- 외국인주민의 안정적인 지역 정착과 내·외국인 간 상호 교류 증진을 위한 지원을 지속해 나갈 계획임"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3085778_128428_237_v150.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성특례시, 내·외국인 상생과 화합 다져",
+      "link": "https://m.skyedaily.com/news_view.html?ID=315801",
+      "originallink": "https://m.skyedaily.com/news_view.html?ID=315801",
+      "media": "SKYEDAILY",
+      "category": "CULTURE",
+      "department": "여성다문화과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 10:16",
+      "pub_timestamp": "2026-12-07T10:16:00+09:00",
+      "bullets": [
+        "- 화성특례시가 6일 화성시외국인복지센터에서 '2026년 사업보고회'를 개최함",
+        "- 내·외국인 간 상생과 화합을 다지고 복지센터의 향후 추진 사업 방향을 공유함",
+        "- 관내 외국인 주민의 복지 증진 및 지역사회 정착을 위한 지원 강화를 다짐함"
+      ],
+      "related_articles": [
+        {
+          "title": "화성특례시, 외국인복지센터 사업보고회서 상생과 화합 도모",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501335",
+          "media": "이뉴스투데이",
+          "time_label": "오늘 08:00",
+          "pub_timestamp": "2026-12-07T08:00:00+09:00"
+        }
+      ],
+      "is_major": true,
+      "image_url": "https://pds.skyedaily.com/top_image/202612/315801_p.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "화성산업진흥원, '모두의 창업' 1라운드 보육 마무리…예비창업자 37명...",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773977",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3773977",
+      "media": "국제뉴스",
+      "category": "POLICY",
+      "department": "기업투자실 기업지원과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 09:14",
+      "pub_timestamp": "2026-12-07T09:14:00+09:00",
+      "bullets": [
+        "- 화성산업진흥원이 '모두의 창업 프로젝트' 멘토기관으로 참여해 예비창업자 37명을 집중 육성하는 1라운드 보육을 완료함",
+        "- 총 471건의 창업 아이디어가 접수되었으며, 1라운드 진출자에게 분야별 책임멘토의 맞춤형 멘토링 등을 제공함",
+        "- 향후 2라운드 진출자를 대상으로 최소기능제품(MVP) 제작 지원 및 지식재산권 교육을 이어갈 예정임"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.gukjenews.com/news/photo/202612/3773977_3959940_1133.jpg",
+      "telegram_sent": false
+    },
     {
       "title": "화성시, 재선충병 확산 차단에 10억 긴급 투입…소나무 10만 그루 지킨다",
       "link": "https://view.asiae.co.kr/article/2026120707302108914",
@@ -129,8 +359,30 @@
         "- 29개 리에 방제벨트를 구축하고 제부도·용주사 등 소나무 10만 그루에 예방주사 접종 및 고사목 제거를 추진함",
         "- 감염 의심목 발견부터 방제까지 행정 절차를 앞당겨 오는 2028년까지 청정지역 전환을 목표로 총력 대응함"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성시 소나무재선충병 감염목 1년 새 6배 급증…재난기금 10억 투입",
+          "link": "https://www.mt.co.kr/policy/2026/12/07/2026120711135631473",
+          "media": "머니투데이",
+          "time_label": "오늘 11:24",
+          "pub_timestamp": "2026-12-07T11:24:00+09:00"
+        },
+        {
+          "title": "화성특례시, 소나무재선충병 확산 차단…재난관리기금 10억 원 긴급 투입",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=288775",
+          "media": "PAXETV",
+          "time_label": "오늘 11:18",
+          "pub_timestamp": "2026-12-07T11:18:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 소나무재선충병 확산 차단 총력...재난관리기금 10억...",
+          "link": "https://www.ajunews.com/view/20261207105431980",
+          "media": "아주경제",
+          "time_label": "오늘 11:10",
+          "pub_timestamp": "2026-12-07T11:10:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cphoto.asiae.co.kr/listimglink/1/2026120707221636095_1796595736.jpg",
       "telegram_sent": false
     },
@@ -177,8 +429,30 @@
         "- 화성시에 거주하는 만 20~39세 청년 및 연령 제한 없는 대학(원)생·임산부에게 정신건강 검진과 심화 검사를 지원함",
         "- 온·오프라인 기본 검진을 통해 위험 요인을 조기 발굴하고 고위험군에 대한 전문 치료 및 사후 관리를 밀착 제공할 계획임"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성시, 전국 최초 청년·임산부 정신건강 지원 ‘마음이음 허브사업’...",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/07/2026120750050.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 09:42",
+          "pub_timestamp": "2026-12-07T09:42:00+09:00"
+        },
+        {
+          "title": "화성시, 청년·임산부 마음건강 검사비 지원",
+          "link": "http://www.breaknews.com/1257212",
+          "media": "브레이크뉴스",
+          "time_label": "오늘 08:38",
+          "pub_timestamp": "2026-12-07T08:38:00+09:00"
+        },
+        {
+          "title": "화성특례시, '전국 최초' 청년·임산부 정신건강 지원…'청년 마음이음...",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=569216",
+          "media": "JOONGANGENEWS",
+          "time_label": "오늘 08:10",
+          "pub_timestamp": "2026-12-07T08:10:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://file.sportsseoul.com/news/cms/2026/12/07/news-p.v1.20261207.c469b662b20740c68edf3f2ac389d2fa_T1.jpg",
       "telegram_sent": false
     },
@@ -232,6 +506,13 @@
           "media": "HANSBIZ",
           "time_label": "스크랩 12.06 20:34",
           "pub_timestamp": "2026-12-06T20:34:00+09:00"
+        },
+        {
+          "title": "화성특례시의회, 민간기동자율방범연합대 종무식서 대원 격려",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501209",
+          "media": "이뉴스투데이",
+          "time_label": "스크랩 12.06 18:00",
+          "pub_timestamp": "2026-12-06T18:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -390,6 +671,41 @@
           "media": "디지털타임스",
           "time_label": "스크랩 12.06 12:00",
           "pub_timestamp": "2026-12-06T12:00:00+09:00"
+        },
+        {
+          "title": "화성·연천 농지 폐기물 불법매립…8명 추가 송치",
+          "link": "https://www.mediapen.com/news/view/1142851",
+          "media": "MEDIAPEN",
+          "time_label": "오늘 11:12",
+          "pub_timestamp": "2026-12-07T11:12:00+09:00"
+        },
+        {
+          "title": "화성 이어 연천 농지서 폐기물 2600t 매립 적발",
+          "link": "https://www.dailyt.co.kr/newsView/dlt202612070003",
+          "media": "DAILYT",
+          "time_label": "오늘 10:48",
+          "pub_timestamp": "2026-12-07T10:48:00+09:00"
+        },
+        {
+          "title": "[분석] 재활용 제도 악용한 폐기물 불법매립 2만6600톤…환경범죄 관리...",
+          "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205860",
+          "media": "ENERGYDAILY",
+          "time_label": "오늘 09:26",
+          "pub_timestamp": "2026-12-07T09:26:00+09:00"
+        },
+        {
+          "title": "화성 폐기물 불법매립 업체, 연천에도 불법매립 적발",
+          "link": "http://www.ikld.kr/news/articleView.html?idxno=345499",
+          "media": "IKLD",
+          "time_label": "오늘 09:12",
+          "pub_timestamp": "2026-12-07T09:12:00+09:00"
+        },
+        {
+          "title": "'연천 농지에 폐기물 불법 매립' 실운영자·법인 송치",
+          "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546161",
+          "media": "OBSNEWS",
+          "time_label": "스크랩 12.06 19:58",
+          "pub_timestamp": "2026-12-06T19:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -463,8 +779,16 @@
         "- 대규모 철도망 확충에 따른 서울 출퇴근 시간 단축 기대감으로 화성시 병점동 및 봉담읍 등에 관심 집중",
         "- 관내 주요 철도 노선 유치 및 확충을 통한 도시 교통 인프라 개선 전망"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "104조원 철도망 확충…수도권 집값 향방은? [영상PICK]",
+          "link": "http://www.metroseoul.co.kr/article/20261207500108",
+          "media": "서울신문",
+          "time_label": "오늘 10:16",
+          "pub_timestamp": "2026-12-07T10:16:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120613031132154_2.jpg",
       "telegram_sent": false
     },
@@ -1055,6 +1379,83 @@
           "media": "이뉴스투데이",
           "time_label": "스크랩 12.06 10:00",
           "pub_timestamp": "2026-12-06T10:00:00+09:00"
+        },
+        {
+          "title": "화성 제조업 새로운 도전…우주항공산업 거점 추진",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612070116",
+          "media": "SENTV",
+          "time_label": "오늘 11:44",
+          "pub_timestamp": "2026-12-07T11:44:00+09:00"
+        },
+        {
+          "title": "\"화성의 소나무 마지막 한 그루 까지 지키겠다\"정명근 화성시장, 재선충...",
+          "link": "https://www.tournews21.com/news/articleView.html?idxno=149981",
+          "media": "투어뉴스21",
+          "time_label": "오늘 11:12",
+          "pub_timestamp": "2026-12-07T11:12:00+09:00"
+        },
+        {
+          "title": "이재준“경기남부광역철도 K-반도체 이끌 핵심 성장축”",
+          "link": "https://www.sportsseoul.com/news/read/1654684?ref=naver",
+          "media": "스포츠서울",
+          "time_label": "오늘 10:37",
+          "pub_timestamp": "2026-12-07T10:37:00+09:00"
+        },
+        {
+          "title": "수원시, 남부광역철도 정부 계획안 반영…30개 역 잇는 ‘격자형 철도망...",
+          "link": "https://www.kukinews.com/article/view/kuk202612070050",
+          "media": "쿠키뉴스",
+          "time_label": "오늘 10:30",
+          "pub_timestamp": "2026-12-07T10:30:00+09:00"
+        },
+        {
+          "title": "수원시,'격자형 광역 철도망' 속도",
+          "link": "https://www.sidae.com/article/2026120709243890713",
+          "media": "SIDAE",
+          "time_label": "오늘 10:19",
+          "pub_timestamp": "2026-12-07T10:19:00+09:00"
+        },
+        {
+          "title": "수원시,'격자형 광역철도망' 완성 한다...경기남부광역철도 구축계획안...",
+          "link": "https://www.ajunews.com/view/20261207095747671",
+          "media": "아주경제",
+          "time_label": "오늘 10:08",
+          "pub_timestamp": "2026-12-07T10:08:00+09:00"
+        },
+        {
+          "title": "화성특례시, 수도권 우주항공 거점 실행전략 구체화 착수",
+          "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108865",
+          "media": "DISCOVERYNEWS",
+          "time_label": "오늘 09:50",
+          "pub_timestamp": "2026-12-07T09:50:00+09:00"
+        },
+        {
+          "title": "수원시, 경기남부광역철도 반영…격자형 철도망 구축 탄력",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2027638",
+          "media": "매일일보",
+          "time_label": "오늘 09:18",
+          "pub_timestamp": "2026-12-07T09:18:00+09:00"
+        },
+        {
+          "title": "전철역 4개였던 수원, 30개 바라본다…경기남부광역철도 국가계획 반영",
+          "link": "https://www.g-enews.com/view.php?ud=2026120709001935048fbfc802b3_1",
+          "media": "G-ENEWS",
+          "time_label": "오늘 09:14",
+          "pub_timestamp": "2026-12-07T09:14:00+09:00"
+        },
+        {
+          "title": "경기남부광역철도, 5차 국가철도망 계획안 반영…수원 격자망 한 걸음",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773967",
+          "media": "국제뉴스",
+          "time_label": "오늘 09:08",
+          "pub_timestamp": "2026-12-07T09:08:00+09:00"
+        },
+        {
+          "title": "이재준 수원시장 “격자형 광역철도망 완성”…경기남부광역철도 계획...",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026120708575538654c878f8fa1_30",
+          "media": "비욘드포스트",
+          "time_label": "오늘 09:00",
+          "pub_timestamp": "2026-12-07T09:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -1401,6 +1802,27 @@
           "media": "시민일보",
           "time_label": "스크랩 12.04 19:16",
           "pub_timestamp": "2026-12-04T19:16:00+09:00"
+        },
+        {
+          "title": "김상균 화성시의원, 기후격차 해소 조례안 대표발의… 취약계층 보호 강...",
+          "link": "https://www.asiatime.co.kr/article/20261207500145",
+          "media": "ASIATIME",
+          "time_label": "오늘 11:16",
+          "pub_timestamp": "2026-12-07T11:16:00+09:00"
+        },
+        {
+          "title": "김상균 화성시의원, 기후격차 해소 조례안 대표발의",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092038",
+          "media": "SHINAILBO",
+          "time_label": "오늘 10:56",
+          "pub_timestamp": "2026-12-07T10:56:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 화성시의회 김상균 위원장, '기후격차 해소 조례안' 대표...",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804721",
+          "media": "WEEKLYTODAY",
+          "time_label": "오늘 09:54",
+          "pub_timestamp": "2026-12-07T09:54:00+09:00"
         }
       ],
       "is_major": true,
@@ -1879,6 +2301,34 @@
           "media": "NEWSCLAIM",
           "time_label": "스크랩 12.04 17:14",
           "pub_timestamp": "2026-12-04T17:14:00+09:00"
+        },
+        {
+          "title": "\"종합심리검사비 최대 40만원 지원\"…화성시, 전국 최초 청년·임산부 정...",
+          "link": "https://www.fnnews.com/news/202612071111404399",
+          "media": "파이낸셜뉴스",
+          "time_label": "오늘 11:16",
+          "pub_timestamp": "2026-12-07T11:16:00+09:00"
+        },
+        {
+          "title": "마음 아픈 청년·임산부 돕는다…화성, 심리검사 지원",
+          "link": "https://www.viva100.com/article/20261207500420",
+          "media": "VIVA100",
+          "time_label": "오늘 10:56",
+          "pub_timestamp": "2026-12-07T10:56:00+09:00"
+        },
+        {
+          "title": "화성특례시 청년· 임산부 정신건강 검사비 최대 40만원 지원",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085781",
+          "media": "NEWSCLAIM",
+          "time_label": "오늘 10:36",
+          "pub_timestamp": "2026-12-07T10:36:00+09:00"
+        },
+        {
+          "title": "화성시, 청년·임산부 심리검사비 40만원 지원…내년 3월 시행",
+          "link": "https://www.yna.co.kr/view/AKR20261207046300061?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "오늘 09:49",
+          "pub_timestamp": "2026-12-07T09:49:00+09:00"
         }
       ],
       "is_major": true,
@@ -5344,6 +5794,13 @@
           "media": "NEWDAILY",
           "time_label": "오늘 11:12",
           "pub_timestamp": "2026-11-30T11:12:00+09:00"
+        },
+        {
+          "title": "[정책브리핑] 韓, 유엔 물 회의서 AI 물관리 기술 공유...중동 수주 지원",
+          "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17661",
+          "media": "ESGECONOMY",
+          "time_label": "오늘 09:14",
+          "pub_timestamp": "2026-12-07T09:14:00+09:00"
         }
       ],
       "is_major": true,
@@ -5704,6 +6161,13 @@
           "media": "SHINAILBO",
           "time_label": "스크랩 11.29 10:06",
           "pub_timestamp": "2026-11-29T10:06:00+09:00"
+        },
+        {
+          "title": "12억들인 화성시 노면청소차 ‘운영 효율성’ 도마위",
+          "link": "https://www.kyeongin.com/article/1776117",
+          "media": "경인일보",
+          "time_label": "오늘 11:14",
+          "pub_timestamp": "2026-12-07T11:14:00+09:00"
         }
       ],
       "is_major": true,
@@ -7071,6 +7535,13 @@
           "media": "이뉴스투데이",
           "time_label": "스크랩 11.29 09:00",
           "pub_timestamp": "2026-11-29T09:00:00+09:00"
+        },
+        {
+          "title": "화성특례시, '2026년 화성시외국인복지센터 사업보고회' 성료",
+          "link": "https://www.eroun.net/news/articleView.html?idxno=97769",
+          "media": "EROUN",
+          "time_label": "오늘 10:14",
+          "pub_timestamp": "2026-12-07T10:14:00+09:00"
         }
       ],
       "is_major": true,
@@ -9902,6 +10373,13 @@
           "media": "매일일보",
           "time_label": "오늘 14:46",
           "pub_timestamp": "2026-12-04T14:46:00+09:00"
+        },
+        {
+          "title": "정순영 화성시의원, 소형리튬이온전지 화재 예방 조례 추진",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091957",
+          "media": "SHINAILBO",
+          "time_label": "오늘 09:48",
+          "pub_timestamp": "2026-12-07T09:48:00+09:00"
         }
       ],
       "is_major": true,
@@ -9997,6 +10475,13 @@
           "media": "DATANET",
           "time_label": "오늘 15:18",
           "pub_timestamp": "2026-11-23T15:18:00+09:00"
+        },
+        {
+          "title": "세종디엑스, 맞춤 복지상담 AI ‘복지봄’… 지역·상황별 복지혜택 탐...",
+          "link": "https://www.dt.co.kr/article/12098954?ref=naver",
+          "media": "디지털타임스",
+          "time_label": "오늘 09:00",
+          "pub_timestamp": "2026-12-07T09:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -17837,6 +18322,13 @@
           "media": "PPSS",
           "time_label": "스크랩 12.03 14:10",
           "pub_timestamp": "2026-12-03T14:10:00+09:00"
+        },
+        {
+          "title": "아크메르 동탄 95·99 잔여 553가구, 7일 무순위 청약",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=417754",
+          "media": "VEGANNEWS",
+          "time_label": "오늘 08:16",
+          "pub_timestamp": "2026-12-07T08:16:00+09:00"
         }
       ],
       "is_major": true,
@@ -23355,6 +23847,13 @@
           "media": "WEEKLYTODAY",
           "time_label": "오늘 15:40",
           "pub_timestamp": "2026-12-03T15:40:00+09:00"
+        },
+        {
+          "title": "[Biz포커스] 화성산업진흥원, AI로 산업재해 막는다…'산업안전진단센터...",
+          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102735",
+          "media": "NEWSIAN",
+          "time_label": "오늘 10:36",
+          "pub_timestamp": "2026-12-07T10:36:00+09:00"
         }
       ],
       "is_major": true,
@@ -35760,6 +36259,48 @@
           "media": "경인일보",
           "time_label": "스크랩 12.06 18:20",
           "pub_timestamp": "2026-12-06T18:20:00+09:00"
+        },
+        {
+          "title": "감정가 웃돌던 서울 아파트 경매 식었다…응찰자 4년 만 최소",
+          "link": "https://www.hankyung.com/article/2026120738086",
+          "media": "한국경제",
+          "time_label": "오늘 11:36",
+          "pub_timestamp": "2026-12-07T11:36:00+09:00"
+        },
+        {
+          "title": "서울 아파트 상승거래 5개월 연속 감소…영등포·강서 등 서남권은 상승",
+          "link": "https://www.hankookilbo.com/news/article/A2026120417450003535?did=NA",
+          "media": "한국일보",
+          "time_label": "오늘 11:16",
+          "pub_timestamp": "2026-12-07T11:16:00+09:00"
+        },
+        {
+          "title": "쏟아지는 경매 매물, 식어가는 서울 열기…낙찰가율 1년 9개월만 최저치",
+          "link": "https://www.sedaily.com/article/20123520?ref=naver",
+          "media": "서울경제",
+          "time_label": "오늘 10:42",
+          "pub_timestamp": "2026-12-07T10:42:00+09:00"
+        },
+        {
+          "title": "매수 심리 위축에 서울 낙찰가율 94.4% '뚝'… 응찰자도 4년 만 최저",
+          "link": "https://www.ajunews.com/view/20261207101805798",
+          "media": "아주경제",
+          "time_label": "오늘 10:34",
+          "pub_timestamp": "2026-12-07T10:34:00+09:00"
+        },
+        {
+          "title": "서울 아파트 낙찰가율 94.4%…1년 9개월래 최저",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448292",
+          "media": "EINFOMAX",
+          "time_label": "오늘 10:30",
+          "pub_timestamp": "2026-12-07T10:30:00+09:00"
+        },
+        {
+          "title": "서울 아파트 경매도 한파…낙찰가율 1년9개월만에 최저",
+          "link": "https://www.newsis.com/view/NISX20261207_0003898176",
+          "media": "뉴시스",
+          "time_label": "오늘 10:10",
+          "pub_timestamp": "2026-12-07T10:10:00+09:00"
         }
       ],
       "is_major": true,
