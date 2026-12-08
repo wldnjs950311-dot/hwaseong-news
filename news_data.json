@@ -1,18 +1,44 @@
 {
-  "updated_at": "2026.12.08. 12:00",
+  "updated_at": "2026.12.08. 16:00",
   "scrap_period": "전일(12.07) 08:00 ~ 금일(12.08) 08:00",
   "yesterday_label": "12.07",
   "macro_pulse": {
     "report_date": "2026-12-08",
-    "article_count": 8,
-    "overview": "시민 안전 확보를 위한 공사장 관리 조례 제정과 미래 성장동력인 반도체 산업 중장기 육성 전략이 주요 언론의 집중적인 주목을 받은 가운데, 시의회 행정사무감사를 통한 공공시설 안전 및 산하기관 결산 부실 지적 보도가 이어졌습니다.",
+    "article_count": 10,
+    "overview": "시민 안전을 확보하는 공사장 관리 조례 제정과 미래 먹거리인 반도체 중장기 육성 전략 논의가 대외적으로 집중 보도된 가운데, 시의회 행정사무감사를 통해 제기된 산하기관 재정 및 공공시설 사후관리 지적에 대한 선제적 관리가 요구됩니다.",
     "main_points": [
-      "- [공사장 관리 조례 제정] 총 11개 언론사 집중 보도 - 학생 통학로와 시민 생활 안전을 위협하는 건설공사 안전사고를 예방하고 환경 위해 요소를 체계적으로 관리하기 위한 제도적 기반 마련",
-      "- [반도체산업발전협의회 하반기 회의 개최] 총 10여 개 언론사 집중 보도 - 산학연관 전문가 18명이 참석하여 2026년 전략 및 내년 상반기 수립 예정인 반도체 중장기 육성 종합계획 논의",
-      "- [서해마루 유스호스텔 등 공공시설 사후관리 부실 지적] 경인일보 보도 - 시의회 행정사무감사에서 하자 65건 및 위험요인 122건 등이 적발되어 공공시설 안전과 운영 실효성에 대한 철저한 보완 대책 대두",
-      "- [화성도시공사 결산 불일치 및 환급 가산금 문제] INEWS24 보도 - 시의회 행정사무감사에서 9억 2000만 원 규모의 결산 불일치와 환급 가산금 미공개 사안이 지적되며 산하기관 재정 투명성 제고 요구"
+      "- [공사장 관리 조례 제정] 총 21개 언론사 집중 보도 - 학생 통학로와 시민 생활권 내 건설공사 안전사고 예방 및 환경 위해 요소 관리를 위한 자치법규를 선제적으로 마련함",
+      "- [반도체산업발전협의회 개최 및 중장기 육성 전략 논의] 총 10개 언론사 집중 보도 - 산학연관 전문가들과 함께 내년 상반기 종합계획 수립을 가시화하며 화성특례시 미래 첨단전략산업 기반을 강화함",
+      "- [화성도시공사 결산 불일치 및 환급 가산금 논란] 총 4개 언론사 집중 보도 - 시의회 행정사무감사에서 9억 2천만 원 규모의 결산 불일치와 보관이자 산정 문제가 적발되어 산하기관 재정 투명성 제고가 시급함",
+      "- [서해마루 유스호스텔 등 공공시설 사후관리 부실 지적] 경인일보 보도 - 시의회 감사에서 다수의 시설 하자 및 안전 위험요인이 확인됨에 따라 준공 시설물에 대한 철저한 전수 점검 및 관리 실효성 확보가 필요함"
     ],
     "risk_cautions": [
+      {
+        "title": "화성도시공사 결산 불일치…보관이자 산정도 문제",
+        "media": "(주) 서울경제티브이",
+        "link": "https://www.sentv.co.kr/article/view/sentv202612080172",
+        "time_label": "오늘 15:58",
+        "pub_timestamp": "2026-12-08T15:58:00+09:00",
+        "department": "예산법무과",
+        "bullets": [
+          "- 화성도시공사에서 9억 2천만 원 규모의 결산 불일치가 확인됨",
+          "- 보관이자 재산정액이 5.5배 증가하는 등 이자 산정 과정의 오류 및 관리 부실 지적",
+          "- 시 산하기관의 회계 투명성 제고 및 결산 체계에 대한 철저한 점검 필요성 대두"
+        ]
+      },
+      {
+        "title": "\"화성특례시의회 왜 이러나\"…'호통·의전 집착' 무너진 자정 능력",
+        "media": "JOONGANGENEWS",
+        "link": "https://www.joongangenews.com/news/articleView.html?idxno=569665",
+        "time_label": "오늘 13:54",
+        "pub_timestamp": "2026-12-08T13:54:00+09:00",
+        "department": "의회법무과",
+        "bullets": [
+          "- 화성특례시의회가 행정사무감사 및 예산심의 과정에서 고성과 비하, 과도한 의전 집착 등 구태 의정을 보여 지역사회의 비판을 받음",
+          "- 연수장 의전 소란 문제로 모 상임위원장이 소속 당 윤리심판원에서 중징계를 받는 등 의회 내부 자정 능력 상실에 대한 우려가 제기됨",
+          "- 108만 특례시 위상에 걸맞은 합리적 정책 견제 기능 회복과 실질적인 의회 자정 시스템 구축이 시급하다는 지적이 잇따름"
+        ]
+      },
       {
         "title": "“1년 꼭꼭 숨긴 화성도시공사 환급 가산금 2300여만원”…조정옥 의원...",
         "media": "INEWS24",
@@ -54,9 +80,9 @@
       }
     ],
     "summary_bullets": [
-      "시민 안전 확보를 위한 공사장 관리 조례 제정과 미래 성장동력인 반도체 산업 중장기 육성 전략이 주요 언론의 집중적인 주목을 받은 가운데, 시의회 행정사무감사를 통한 공공시설 안전 및 산하기관 결산 부실 지적 보도가 이어졌습니다.",
-      "- [공사장 관리 조례 제정] 총 11개 언론사 집중 보도 - 학생 통학로와 시민 생활 안전을 위협하는 건설공사 안전사고를 예방하고 환경 위해 요소를 체계적으로 관리하기 위한 제도적 기반 마련",
-      "- [반도체산업발전협의회 하반기 회의 개최] 총 10여 개 언론사 집중 보도 - 산학연관 전문가 18명이 참석하여 2026년 전략 및 내년 상반기 수립 예정인 반도체 중장기 육성 종합계획 논의"
+      "시민 안전을 확보하는 공사장 관리 조례 제정과 미래 먹거리인 반도체 중장기 육성 전략 논의가 대외적으로 집중 보도된 가운데, 시의회 행정사무감사를 통해 제기된 산하기관 재정 및 공공시설 사후관리 지적에 대한 선제적 관리가 요구됩니다.",
+      "- [공사장 관리 조례 제정] 총 21개 언론사 집중 보도 - 학생 통학로와 시민 생활권 내 건설공사 안전사고 예방 및 환경 위해 요소 관리를 위한 자치법규를 선제적으로 마련함",
+      "- [반도체산업발전협의회 개최 및 중장기 육성 전략 논의] 총 10개 언론사 집중 보도 - 산학연관 전문가들과 함께 내년 상반기 종합계획 수립을 가시화하며 화성특례시 미래 첨단전략산업 기반을 강화함"
     ],
     "theme_stats": [
       {
@@ -64,92 +90,140 @@
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
         "count": 6,
-        "ratio": 27
+        "ratio": 25
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 2,
-        "ratio": 9
+        "ratio": 8
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
         "count": 2,
-        "ratio": 9
+        "ratio": 8
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
         "count": 4,
-        "ratio": 18
+        "ratio": 17
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 8,
-        "ratio": 36
+        "count": 10,
+        "ratio": 42
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "토마토갈색주름과실바이러스",
-      "count": 19,
-      "category": "RISK",
-      "dept": "농업기술센터 기술보급과",
-      "summary": "방울토마토 농가에서 도내 최초로 토마토갈색주름과실바이러스(ToBRFV)가 발생하여 긴급 방역에 나섰습니다."
+      "keyword": "반도체산업 육성전략",
+      "count": 24,
+      "category": "POLICY",
+      "dept": "반도체산업과",
+      "summary": "반도체산업발전협의회를 중심으로 중장기 반도체 육성 종합계획 수립 및 미래 발전 전략을 논의함."
     },
     {
       "rank": 2,
+      "keyword": "공사장 관리 조례",
+      "count": 21,
+      "category": "POLICY",
+      "dept": "건축안전과",
+      "summary": "학생 통학로와 시민 생활 안전 확보 및 건설공사 사고 예방을 위한 관리 조례를 제정함."
+    },
+    {
+      "rank": 3,
+      "keyword": "토마토갈색주름과실바이러스",
+      "count": 20,
+      "category": "RISK",
+      "dept": "농업기술센터 기술보급과",
+      "summary": "관내 방울토마토 재배 농가에서 경기도 최초로 바이러스가 발생해 긴급 방역에 착수함."
+    },
+    {
+      "rank": 4,
       "keyword": "소나무재선충병 방제",
       "count": 14,
       "category": "POLICY",
       "dept": "산림휴양과",
-      "summary": "2028년 소나무재선충병 청정지역 지정을 목표로 재난관리기금을 투입해 집중 방제에 돌입했습니다."
-    },
-    {
-      "rank": 3,
-      "keyword": "공사장 관리 조례",
-      "count": 11,
-      "category": "POLICY",
-      "dept": "건축안전과",
-      "summary": "학생 통학로와 시민 안전을 확보하고 건설공사장 위해 요소를 관리하기 위한 조례를 제정했습니다."
-    },
-    {
-      "rank": 4,
-      "keyword": "반도체산업 육성전략",
-      "count": 11,
-      "category": "POLICY",
-      "dept": "반도체산업과",
-      "summary": "반도체산업발전협의회를 중심으로 지역 반도체 산업 중장기 육성 및 발전 계획을 구체화하고 있습니다."
+      "summary": "2028년 청정지역 달성을 목표로 재난관리기금을 투입해 소나무재선충병 박멸 총력전에 돌입함."
     },
     {
       "rank": 5,
       "keyword": "스마트도시 안전관리",
-      "count": 4,
+      "count": 6,
       "category": "POLICY",
       "dept": "AI스마트전략실",
-      "summary": "시의회가 내년도 재정 심사를 앞두고 AI 기반 스마트도시 안전관리 시스템 현장을 방문 점검했습니다."
+      "summary": "시의회 예결특위가 내년도 본예산 심사를 앞두고 AI 기반 스마트도시 관제 현장 실효성을 점검함."
     }
   ],
   "stats": {
-    "total": 640,
-    "major_count": 355,
-    "live_count": 285,
-    "today_count": 5,
+    "total": 642,
+    "major_count": 358,
+    "live_count": 284,
+    "today_count": 7,
     "scrap_count": 17,
     "yesterday_count": 4,
     "policy": 427,
     "culture": 138,
-    "risk": 75
+    "risk": 77
   },
   "articles": [
+    {
+      "title": "화성도시공사 결산 불일치…보관이자 산정도 문제",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612080172",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612080172",
+      "media": "(주) 서울경제티브이",
+      "category": "RISK",
+      "department": "예산법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 15:58",
+      "pub_timestamp": "2026-12-08T15:58:00+09:00",
+      "bullets": [
+        "- 화성도시공사에서 9억 2천만 원 규모의 결산 불일치가 확인됨",
+        "- 보관이자 재산정액이 5.5배 증가하는 등 이자 산정 과정의 오류 및 관리 부실 지적",
+        "- 시 산하기관의 회계 투명성 제고 및 결산 체계에 대한 철저한 점검 필요성 대두"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://www.sentv.co.kr/data/sentv/image/2026/12/08/sentv20261208000163.png",
+      "telegram_sent": true
+    },
+    {
+      "title": "\"화성특례시의회 왜 이러나\"…'호통·의전 집착' 무너진 자정 능력",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569665",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=569665",
+      "media": "JOONGANGENEWS",
+      "category": "RISK",
+      "department": "의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "TODAY_LIVE",
+      "time_label": "오늘 13:54",
+      "pub_timestamp": "2026-12-08T13:54:00+09:00",
+      "bullets": [
+        "- 화성특례시의회가 행정사무감사 및 예산심의 과정에서 고성과 비하, 과도한 의전 집착 등 구태 의정을 보여 지역사회의 비판을 받음",
+        "- 연수장 의전 소란 문제로 모 상임위원장이 소속 당 윤리심판원에서 중징계를 받는 등 의회 내부 자정 능력 상실에 대한 우려가 제기됨",
+        "- 108만 특례시 위상에 걸맞은 합리적 정책 견제 기능 회복과 실질적인 의회 자정 시스템 구축이 시급하다는 지적이 잇따름"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://cdn.joongangenews.com/news/photo/202612/569665_377791_5148.jpg",
+      "telegram_sent": true
+    },
     {
       "title": "“1년 꼭꼭 숨긴 화성도시공사 환급 가산금 2300여만원”…조정옥 의원...",
       "link": "http://www.inews24.com/view/2035017",
@@ -169,7 +243,29 @@
         "- 결산검사 과정에서 미반납된 부가가치세 환급가산금 2282만 3700원을 확인해 시정 조치를 이끌어냄",
         "- 화성도시공사의 조세심판청구 환급금 관련 납부 및 환급 처리 과정의 불투명성과 관리 부실이 지적됨"
       ],
-      "related_articles": [],
+      "related_articles": [
+        {
+          "title": "조정옥 화성특례시의원, 9억 원대 결산 불일치 추적해 미반납 환급가산...",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160266104483628",
+          "media": "시민일보",
+          "time_label": "오늘 14:28",
+          "pub_timestamp": "2026-12-08T14:28:00+09:00"
+        },
+        {
+          "title": "조정옥 화성특례시의원, 결산 불일치 추적해 미반납 가산금 확인",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2028432",
+          "media": "매일일보",
+          "time_label": "오늘 14:10",
+          "pub_timestamp": "2026-12-08T14:10:00+09:00"
+        },
+        {
+          "title": "화성특례시의회 조정옥 의원, 9억 2천만 원 결산 불일치 추적···미반납...",
+          "link": "https://www.kmaeil.com/news/articleView.html?idxno=661353",
+          "media": "KMAEIL",
+          "time_label": "오늘 13:40",
+          "pub_timestamp": "2026-12-08T13:40:00+09:00"
+        }
+      ],
       "is_major": true,
       "image_url": "https://image.inews24.com/v1/b572cdc08b28c9.jpg",
       "telegram_sent": true
@@ -193,8 +289,58 @@
         "- 현대경제연구원에 용역을 의뢰해 진행 중이며, 자문기구인 반도체산업발전협의회 회의를 열어 전문가 의견을 청취함",
         "- 보고서에는 관내 소부장 기업 테스트베드 지원센터 구축 및 대학·연구기관 연계 방안 등이 포함됨"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성시, 반도체 산업 육성 종합계획 수립 추진...2027년 상반기 확정",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=325507",
+          "media": "PPSS",
+          "time_label": "오늘 15:35",
+          "pub_timestamp": "2026-12-08T15:35:00+09:00"
+        },
+        {
+          "title": "(네이버 기사)화성특례시, 반도체 중장기 육성 전략 수립 나서",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160255666919557",
+          "media": "시민일보",
+          "time_label": "오늘 14:28",
+          "pub_timestamp": "2026-12-08T14:28:00+09:00"
+        },
+        {
+          "title": "화성특례시, 반도체산업 중장기 육성 전략 논의…산학연관 협력 강화",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=288914",
+          "media": "PAXETV",
+          "time_label": "오늘 14:08",
+          "pub_timestamp": "2026-12-08T14:08:00+09:00"
+        },
+        {
+          "title": "화성특례시, 산학연관 전문가와 반도체 산업 중장기 발전 전략 모색",
+          "link": "https://www.kmaeil.com/news/articleView.html?idxno=661348",
+          "media": "KMAEIL",
+          "time_label": "오늘 13:34",
+          "pub_timestamp": "2026-12-08T13:34:00+09:00"
+        },
+        {
+          "title": "[기획] 정명근 화성시장, 반도체 산업 육성·전문인력 양성…도시 안전...",
+          "link": "https://www.joongdo.co.kr/web/view.php?key=20261208010002720",
+          "media": "JOONGDO",
+          "time_label": "오늘 13:32",
+          "pub_timestamp": "2026-12-08T13:32:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 반도체산업 중장기 육성 전략 구체화…기업 맞춤형 지...",
+          "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33738",
+          "media": "현장뉴스",
+          "time_label": "오늘 13:22",
+          "pub_timestamp": "2026-12-08T13:22:00+09:00"
+        },
+        {
+          "title": "[기획] 제조업체 2만 5000곳 품은 화성시…정명근 시장, 반도체 육성·기...",
+          "link": "https://www.g-enews.com/view.php?ud=202612081240056483d6b0ab7f1c_1",
+          "media": "G-ENEWS",
+          "time_label": "오늘 13:02",
+          "pub_timestamp": "2026-12-08T13:02:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://img3.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P4.jpg",
       "telegram_sent": false
     },
@@ -286,6 +432,48 @@
           "media": "비욘드포스트",
           "time_label": "스크랩 12.08 07:38",
           "pub_timestamp": "2026-12-08T07:38:00+09:00"
+        },
+        {
+          "title": "화성특례시, 반도체산업 중장기 육성전략 마련…글로벌 경쟁력 강화 나...",
+          "link": "https://www.ekn.kr/web/view.php?key=20261208027030321",
+          "media": "EKN",
+          "time_label": "오늘 15:54",
+          "pub_timestamp": "2026-12-08T15:54:00+09:00"
+        },
+        {
+          "title": "화성시 '2026년 화성시 반도체산업발전협의회 하반기 회의' 개최",
+          "link": "https://www.newspim.com/news/view/20261208000711",
+          "media": "뉴스핌",
+          "time_label": "오늘 15:20",
+          "pub_timestamp": "2026-12-08T15:20:00+09:00"
+        },
+        {
+          "title": "화성특례시, 반도체산업발전협의회 개최…첨단산업 경쟁력 강화 방안 논...",
+          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404621",
+          "media": "FNTODAY",
+          "time_label": "오늘 14:56",
+          "pub_timestamp": "2026-12-08T14:56:00+09:00"
+        },
+        {
+          "title": "화성특례시, 반도체산업발전협의회 개최… 반도체 산업 미래 발전 전략...",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2028423",
+          "media": "매일일보",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-08T13:52:00+09:00"
+        },
+        {
+          "title": "화성특례시, 반도체산업발전협의회 개최",
+          "link": "https://sports.donga.com/region/article/all/20261208/135161422/1",
+          "media": "동아일보",
+          "time_label": "오늘 13:28",
+          "pub_timestamp": "2026-12-08T13:28:00+09:00"
+        },
+        {
+          "title": "화성특례시, 반도체산업 중장기 육성 전략 마련",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=724821",
+          "media": "뉴스타운",
+          "time_label": "오늘 12:52",
+          "pub_timestamp": "2026-12-08T12:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -381,6 +569,76 @@
           "media": "NEWSCLAIM",
           "time_label": "오늘 08:40",
           "pub_timestamp": "2026-12-08T08:40:00+09:00"
+        },
+        {
+          "title": "화성시, 학교·아파트 인근 공사장 안전관리 조례 제정…통학로 확보 강...",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=732988",
+          "media": "NEWSTNT",
+          "time_label": "오늘 15:46",
+          "pub_timestamp": "2026-12-08T15:46:00+09:00"
+        },
+        {
+          "title": "화성시 \"학교·아파트 인접 공사장 안전관리 강화\"",
+          "link": "https://www.newsis.com/view/NISX20261208_0003900479",
+          "media": "뉴시스",
+          "time_label": "오늘 15:14",
+          "pub_timestamp": "2026-12-08T15:14:00+09:00"
+        },
+        {
+          "title": "화성시, 학교·아파트 주변 공사장 안전관리 '고삐'",
+          "link": "https://www.news1.kr/local/gyeonggi/6379877",
+          "media": "뉴스1",
+          "time_label": "오늘 15:05",
+          "pub_timestamp": "2026-12-08T15:05:00+09:00"
+        },
+        {
+          "title": "[화성 24시] 화성시, 학교·아파트 인근 공사장 보행안전·생활피해 관리...",
+          "link": "https://www.sisajournal.com/news/articleView.html?idxno=396706",
+          "media": "SISAJOURNAL",
+          "time_label": "오늘 14:35",
+          "pub_timestamp": "2026-12-08T14:35:00+09:00"
+        },
+        {
+          "title": "화성특례시, 공사장 안전관리 강화…시민 생활환경 보호 나선다",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160255410702488",
+          "media": "시민일보",
+          "time_label": "오늘 14:28",
+          "pub_timestamp": "2026-12-08T14:28:00+09:00"
+        },
+        {
+          "title": "화성특례시, '화성시 시민의 안전한 생활환경 지원을 위한 공사장 관리...",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2028415",
+          "media": "매일일보",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-08T13:52:00+09:00"
+        },
+        {
+          "title": "화성시, 공사장 안전관리 조례 제정…보행자·주민 안전 강화",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/08/2026120850192.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-08T13:52:00+09:00"
+        },
+        {
+          "title": "화성특례시, 공사장 주변 안전관리 조례 제정",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043472",
+          "media": "기호일보",
+          "time_label": "오늘 13:50",
+          "pub_timestamp": "2026-12-08T13:50:00+09:00"
+        },
+        {
+          "title": "화성특례시, 공사장 관리 조례 제정···보행자 안전 확보 강화",
+          "link": "https://www.kmaeil.com/news/articleView.html?idxno=661350",
+          "media": "KMAEIL",
+          "time_label": "오늘 13:38",
+          "pub_timestamp": "2026-12-08T13:38:00+09:00"
+        },
+        {
+          "title": "화성특례시, 학교·아파트 인접 공사장 안전관리 강화",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=724822",
+          "media": "뉴스타운",
+          "time_label": "오늘 13:05",
+          "pub_timestamp": "2026-12-08T13:05:00+09:00"
         }
       ],
       "is_major": true,
@@ -559,6 +817,20 @@
           "media": "ASIATIME",
           "time_label": "오늘 09:36",
           "pub_timestamp": "2026-12-08T09:36:00+09:00"
+        },
+        {
+          "title": "최청환 화성시의회 도시건설위원회 부위원장, 교통·지역개발 점검",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2028440",
+          "media": "매일일보",
+          "time_label": "오늘 14:42",
+          "pub_timestamp": "2026-12-08T14:42:00+09:00"
+        },
+        {
+          "title": "화성시의회 예결특위, AI혁신센터·AI허브 현장 점검",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/08/2026120850196.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-08T13:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -695,6 +967,13 @@
           "media": "NEWSFARM",
           "time_label": "오늘 11:28",
           "pub_timestamp": "2026-12-08T11:28:00+09:00"
+        },
+        {
+          "title": "경기도 화성서 '토마토 바이러스' 첫 발생 긴급 장제",
+          "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248342",
+          "media": "세이프타임즈",
+          "time_label": "오늘 14:36",
+          "pub_timestamp": "2026-12-08T14:36:00+09:00"
         }
       ],
       "is_major": true,
@@ -6683,6 +6962,27 @@
           "media": "이뉴스투데이",
           "time_label": "스크랩 12.06 10:10",
           "pub_timestamp": "2026-12-06T10:10:00+09:00"
+        },
+        {
+          "title": "성평등부, 화성시 등 우수 가족센터 12곳 선정",
+          "link": "https://www.fnnews.com/news/202612080938320906",
+          "media": "파이낸셜뉴스",
+          "time_label": "오늘 12:00",
+          "pub_timestamp": "2026-12-08T12:00:00+09:00"
+        },
+        {
+          "title": "전국 가족센터 10곳 중 8곳 '우수' 이상…성평등부, 우수센터 시상",
+          "link": "https://www.news1.kr/local/seoul/6379180",
+          "media": "뉴스1",
+          "time_label": "오늘 12:00",
+          "pub_timestamp": "2026-12-08T12:00:00+09:00"
+        },
+        {
+          "title": "성평등가족부, 우수 가족센터 12곳 선정…전국 237곳 중 83.1% 우수 이상",
+          "link": "https://www.newspim.com/news/view/20261208000078",
+          "media": "뉴스핌",
+          "time_label": "오늘 12:00",
+          "pub_timestamp": "2026-12-08T12:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -9830,6 +10130,83 @@
           "media": "인천일보",
           "time_label": "스크랩 11.24 18:26",
           "pub_timestamp": "2026-11-24T18:26:00+09:00"
+        },
+        {
+          "title": "경기 화성시 3층 건물서 불‥소방대원 1명 다쳐",
+          "link": "https://imnews.imbc.com/news/2026/society/article/6871826_36918.html",
+          "media": "MBC",
+          "time_label": "오늘 15:30",
+          "pub_timestamp": "2026-12-08T15:30:00+09:00"
+        },
+        {
+          "title": "경기 화성 상가주택에서 불...소방대원 1명 부상",
+          "link": "https://www.ytn.co.kr/_ln/0103_202612081424158748",
+          "media": "YTN",
+          "time_label": "오늘 14:24",
+          "pub_timestamp": "2026-12-08T14:24:00+09:00"
+        },
+        {
+          "title": "화성시 3층 주택서 화재…1명 부상",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733048&ref=A",
+          "media": "KBS",
+          "time_label": "오늘 14:21",
+          "pub_timestamp": "2026-12-08T14:21:00+09:00"
+        },
+        {
+          "title": "화성 3층짜리 복합건축물서 화재… 소방대원 1명 추락해 부상",
+          "link": "https://www.kyeonggi.com/article/20261208580245",
+          "media": "경기일보",
+          "time_label": "오늘 14:20",
+          "pub_timestamp": "2026-12-08T14:20:00+09:00"
+        },
+        {
+          "title": "화성 우정읍 3층 건물서 불…진화 작업 중 소방관 1명 부상",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=922932",
+          "media": "경기일보",
+          "time_label": "오늘 14:12",
+          "pub_timestamp": "2026-12-08T14:12:00+09:00"
+        },
+        {
+          "title": "화성시 한 3층 건물서 불…소방관 1명 진화작업 중 사다리서 낙상",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043474",
+          "media": "기호일보",
+          "time_label": "오늘 13:52",
+          "pub_timestamp": "2026-12-08T13:52:00+09:00"
+        },
+        {
+          "title": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
+          "link": "https://www.newsis.com/view/NISX20261208_0003900227",
+          "media": "뉴시스",
+          "time_label": "오늘 13:39",
+          "pub_timestamp": "2026-12-08T13:39:00+09:00"
+        },
+        {
+          "title": "화성 우정읍 주택서 화재…진화 나선 소방대원 1명 추락 부상",
+          "link": "https://www.news1.kr/local/gyeonggi/6379689",
+          "media": "뉴스1",
+          "time_label": "오늘 13:39",
+          "pub_timestamp": "2026-12-08T13:39:00+09:00"
+        },
+        {
+          "title": "경기 화성시 만세구 우정읍 3층 건물서 화재 발생",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775723",
+          "media": "국제뉴스",
+          "time_label": "오늘 13:38",
+          "pub_timestamp": "2026-12-08T13:38:00+09:00"
+        },
+        {
+          "title": "화성시 주택 건물 3층에서 화재… 소방관 1명 낙상",
+          "link": "https://www.kyeongin.com/article/1776210",
+          "media": "경인일보",
+          "time_label": "오늘 13:30",
+          "pub_timestamp": "2026-12-08T13:30:00+09:00"
+        },
+        {
+          "title": "화성시 우정읍서 화재 발생…\"접근 자제\"",
+          "link": "https://www.ajunews.com/view/20261208130805419",
+          "media": "아주경제",
+          "time_label": "오늘 13:10",
+          "pub_timestamp": "2026-12-08T13:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -11766,6 +12143,125 @@
           "media": "서울경제",
           "time_label": "스크랩 12.01 16:24",
           "pub_timestamp": "2026-12-01T16:24:00+09:00"
+        },
+        {
+          "title": "추미애 경기도지사, 지방노동감독관 9명 첫 임명 소규모 사업장 감독 시...",
+          "link": "https://vop.co.kr/A00001697947.html",
+          "media": "VOP",
+          "time_label": "오늘 15:34",
+          "pub_timestamp": "2026-12-08T15:34:00+09:00"
+        },
+        {
+          "title": "경기도, 신임 지방노동감독관 임명·현장 점검…본격 감독 업무 착수",
+          "link": "https://www.newspim.com/news/view/20261208000814",
+          "media": "뉴스핌",
+          "time_label": "오늘 15:22",
+          "pub_timestamp": "2026-12-08T15:22:00+09:00"
+        },
+        {
+          "title": "경기도, 지방노동감독 첫발…소규모 사업장 점검",
+          "link": "https://www.sidae.com/article/2026120814143864832",
+          "media": "SIDAE",
+          "time_label": "오늘 15:09",
+          "pub_timestamp": "2026-12-08T15:09:00+09:00"
+        },
+        {
+          "title": "추미애, 노동감독관 9명 임명…\"노동·소방 안전관리 체계 통합…현장 ...",
+          "link": "https://view.asiae.co.kr/article/2026120815053358644",
+          "media": "아시아경제",
+          "time_label": "오늘 15:05",
+          "pub_timestamp": "2026-12-08T15:05:00+09:00"
+        },
+        {
+          "title": "추미애, 지방노동감독관 9명 임명…제조업 현장 안전 점검",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026120814372316214c878f8fa1_30",
+          "media": "비욘드포스트",
+          "time_label": "오늘 15:00",
+          "pub_timestamp": "2026-12-08T15:00:00+09:00"
+        },
+        {
+          "title": "노동 감독도 지역 특성에 맞게...추미애, 지방노동감독관 9명 임명",
+          "link": "https://www.hankookilbo.com/news/article/A2026120814440001676?did=NA",
+          "media": "한국일보",
+          "time_label": "오늘 14:57",
+          "pub_timestamp": "2026-12-08T14:57:00+09:00"
+        },
+        {
+          "title": "추미애 지사, 첫 지방노동감독관 9명 임명...화성 제조업 현장 점검",
+          "link": "https://www.ajunews.com/view/20261208143838812",
+          "media": "아주경제",
+          "time_label": "오늘 14:48",
+          "pub_timestamp": "2026-12-08T14:48:00+09:00"
+        },
+        {
+          "title": "추미애 경기도지사, 노동감독 권한 확대 첫발…내년까지 감독인력 170명...",
+          "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33741",
+          "media": "현장뉴스",
+          "time_label": "오늘 14:48",
+          "pub_timestamp": "2026-12-08T14:48:00+09:00"
+        },
+        {
+          "title": "추미애 '1번 과제' 지방노동감독관 첫 임명 \"1호는 모델이자 선도해야 ...",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775802",
+          "media": "국제뉴스",
+          "time_label": "오늘 14:40",
+          "pub_timestamp": "2026-12-08T14:40:00+09:00"
+        },
+        {
+          "title": "전국 첫 출범한 경기 지방노동감독관, ‘인력난·재정난’ 뛰어넘을까",
+          "link": "https://www.hani.co.kr/arti/area/capital/1291021.html",
+          "media": "한겨레",
+          "time_label": "오늘 14:38",
+          "pub_timestamp": "2026-12-08T14:38:00+09:00"
+        },
+        {
+          "title": "'이대로 괜찮아' 자만심 깨라…추미애, 경기도 1호 지방노동감독관 임명",
+          "link": "https://www.mt.co.kr/policy/2026/12/08/2026120814253379396",
+          "media": "머니투데이",
+          "time_label": "오늘 14:37",
+          "pub_timestamp": "2026-12-08T14:37:00+09:00"
+        },
+        {
+          "title": "추미애, 지방노동감독관 9명 임명…화성 제조업 현장서 첫 점검",
+          "link": "https://www.newsis.com/view/NISX20261208_0003900298",
+          "media": "뉴시스",
+          "time_label": "오늘 14:18",
+          "pub_timestamp": "2026-12-08T14:18:00+09:00"
+        },
+        {
+          "title": "'경기도 노동감독 첫발'…추미애 지사, 산업현장 실태 점검",
+          "link": "https://www.yna.co.kr/view/AKR20261208115100060?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "오늘 14:15",
+          "pub_timestamp": "2026-12-08T14:15:00+09:00"
+        },
+        {
+          "title": "추미애, 첫 지방노동감독관 9명 임명…“노동자의 건강과 도시의 안전 ...",
+          "link": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/08/20261208500177?wlog_tag3=naver",
+          "media": "서울신문",
+          "time_label": "오늘 14:14",
+          "pub_timestamp": "2026-12-08T14:14:00+09:00"
+        },
+        {
+          "title": "경기도 지방노동감독 첫발…추미애 \"노동자 안전 지켜야\"",
+          "link": "https://www.nocutnews.co.kr/news/6618650?utm_source=naver&utm_medium=article&utm_campaign=20261208141049",
+          "media": "노컷뉴스",
+          "time_label": "오늘 14:11",
+          "pub_timestamp": "2026-12-08T14:11:00+09:00"
+        },
+        {
+          "title": "경기도 지방노동감독 첫발…추미애, 제조업 현장 점검 \"노동자 건강뿐 ...",
+          "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448366",
+          "media": "ECONONEWS",
+          "time_label": "오늘 14:04",
+          "pub_timestamp": "2026-12-08T14:04:00+09:00"
+        },
+        {
+          "title": "경기도 노동감독관 첫발…추미애 \"매의 눈으로 현장 감시\"",
+          "link": "https://www.joongboo.com/news/articleView.html?idxno=363744756",
+          "media": "중부일보",
+          "time_label": "오늘 11:18",
+          "pub_timestamp": "2026-12-08T11:18:00+09:00"
         }
       ],
       "is_major": true,
@@ -12815,6 +13311,34 @@
           "media": "SHINAILBO",
           "time_label": "오늘 09:58",
           "pub_timestamp": "2026-12-03T09:58:00+09:00"
+        },
+        {
+          "title": "먹거리·생필품 나눔 ‘그냥드림’ 우수 지방정부 100곳 선정",
+          "link": "https://www.munhwa.com/article/11637138?ref=naver",
+          "media": "문화일보",
+          "time_label": "오늘 15:02",
+          "pub_timestamp": "2026-12-08T15:02:00+09:00"
+        },
+        {
+          "title": "이재명표 '그냥드림' 우수 지방정부…해남·부산 사하구 특교세 20억",
+          "link": "https://news.tf.co.kr/read/life/2398284.htm",
+          "media": "TF",
+          "time_label": "오늘 14:23",
+          "pub_timestamp": "2026-12-08T14:23:00+09:00"
+        },
+        {
+          "title": "위기가구 지원 ‘그냥드림’ 우수 지역 100곳 특별교부세 20억 지원",
+          "link": "https://news.tf.co.kr/read/life/2398281.htm",
+          "media": "TF",
+          "time_label": "오늘 14:17",
+          "pub_timestamp": "2026-12-08T14:17:00+09:00"
+        },
+        {
+          "title": "‘그냥드림’ 지역 복지안전망으로 뿌리내린다",
+          "link": "https://www.naeil.com/news/read/611542?ref=naver",
+          "media": "NAEIL",
+          "time_label": "오늘 13:02",
+          "pub_timestamp": "2026-12-08T13:02:00+09:00"
         }
       ],
       "is_major": true,
@@ -13788,6 +14312,20 @@
           "media": "경기일보",
           "time_label": "스크랩 12.07 19:33",
           "pub_timestamp": "2026-12-07T19:33:00+09:00"
+        },
+        {
+          "title": "가시화되는 경기국제공항, 첫 정부 공항계획에 등장",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02860166645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "media": "이데일리",
+          "time_label": "오늘 13:05",
+          "pub_timestamp": "2026-12-08T13:05:00+09:00"
+        },
+        {
+          "title": "경기국제공항 국가계획 첫 명시…불확실성 여전",
+          "link": "https://www.naeil.com/news/read/611544?ref=naver",
+          "media": "NAEIL",
+          "time_label": "오늘 13:02",
+          "pub_timestamp": "2026-12-08T13:02:00+09:00"
         }
       ],
       "is_major": true,
@@ -15865,6 +16403,20 @@
           "media": "뉴시스",
           "time_label": "오늘 11:13",
           "pub_timestamp": "2026-12-08T11:13:00+09:00"
+        },
+        {
+          "title": "'그냥드림’ 위기가구 발굴 앞장선 100곳에 특교세 20억 … 안산·해남·...",
+          "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850277.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 15:56",
+          "pub_timestamp": "2026-12-08T15:56:00+09:00"
+        },
+        {
+          "title": "소득증빙 없이 먹거리 지원…'그냥드림' 우수 지자체 100곳에 20억 지원",
+          "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46071",
+          "media": "HEMOPHILIA",
+          "time_label": "오늘 15:40",
+          "pub_timestamp": "2026-12-08T15:40:00+09:00"
         }
       ],
       "is_major": true,
@@ -19814,6 +20366,13 @@
           "media": "NEWS-S",
           "time_label": "스크랩 12.05 12:16",
           "pub_timestamp": "2026-12-05T12:16:00+09:00"
+        },
+        {
+          "title": "화성시정조효노인복지관, 어르신 재능과 열정 빛난 '2026 정조효예술제...",
+          "link": "https://www.btnnews.tv/news/articleView.html?idxno=92758",
+          "media": "BTNNEWS",
+          "time_label": "오늘 15:04",
+          "pub_timestamp": "2026-12-08T15:04:00+09:00"
         }
       ],
       "is_major": true,
@@ -23114,6 +23673,13 @@
           "media": "ASIATIME",
           "time_label": "오늘 09:02",
           "pub_timestamp": "2026-12-08T09:02:00+09:00"
+        },
+        {
+          "title": "3분기 전국 지식산업센터 매매 516건…전분기보다 34.8% 감소",
+          "link": "https://kidd.co.kr/news/248408",
+          "media": "KIDD",
+          "time_label": "오늘 13:20",
+          "pub_timestamp": "2026-12-08T13:20:00+09:00"
         }
       ],
       "is_major": true,
@@ -24512,6 +25078,20 @@
           "media": "NEWDAILY",
           "time_label": "오늘 15:02",
           "pub_timestamp": "2026-11-30T15:02:00+09:00"
+        },
+        {
+          "title": "화성특례시의회, 제256회 정례회 제2차 본회의 개최",
+          "link": "https://www.ekn.kr/web/view.php?key=20261208027530349",
+          "media": "EKN",
+          "time_label": "오늘 15:30",
+          "pub_timestamp": "2026-12-08T15:30:00+09:00"
+        },
+        {
+          "title": "[위클리오늘] 화성특례시의회, 제256회 제2차 정례회 제2차 본회의 개의",
+          "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804993",
+          "media": "WEEKLYTODAY",
+          "time_label": "오늘 14:56",
+          "pub_timestamp": "2026-12-08T14:56:00+09:00"
         }
       ],
       "is_major": true,
@@ -25168,6 +25748,13 @@
           "media": "YTN",
           "time_label": "11.28 16:02",
           "pub_timestamp": "2026-11-28T16:02:00+09:00"
+        },
+        {
+          "title": "화성 주택서 화재 발생…진화 작업 중 소방대원 추락 부상",
+          "link": "https://www.chosun.com/national/national_general/2026/12/08/F7VMFUMA3FFMHDIJEU7DDAFXCE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "media": "조선일보",
+          "time_label": "오늘 14:46",
+          "pub_timestamp": "2026-12-08T14:46:00+09:00"
         }
       ],
       "is_major": true,
@@ -26423,6 +27010,13 @@
           "media": "SEOULFN",
           "time_label": "오늘 09:33",
           "pub_timestamp": "2026-12-08T09:33:00+09:00"
+        },
+        {
+          "title": "[유통단신] CJ제일제당, AX 협력체 'M.AX 얼라이언스' 합류 外 신세계면...",
+          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889973",
+          "media": "GETNEWS",
+          "time_label": "오늘 15:56",
+          "pub_timestamp": "2026-12-08T15:56:00+09:00"
         }
       ],
       "is_major": true,
@@ -42276,6 +42870,20 @@
           "media": "FNTODAY",
           "time_label": "스크랩 11.16 16:12",
           "pub_timestamp": "2026-11-16T16:12:00+09:00"
+        },
+        {
+          "title": "화성시의회 송현미 의원, “지역간 불균형 해소와 서부권 발전 대책 마...",
+          "link": "https://sports.donga.com/region/article/all/20261208/135162788/1",
+          "media": "동아일보",
+          "time_label": "오늘 15:56",
+          "pub_timestamp": "2026-12-08T15:56:00+09:00"
+        },
+        {
+          "title": "송현미 화성특례시의원, 서부권 균형발전 위한 실질적 대책 촉구",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=288894",
+          "media": "PAXETV",
+          "time_label": "오늘 13:10",
+          "pub_timestamp": "2026-12-08T13:10:00+09:00"
         }
       ],
       "is_major": true,
@@ -45427,6 +46035,202 @@
           "media": "THEPUBLIC",
           "time_label": "스크랩 12.04 16:14",
           "pub_timestamp": "2026-12-04T16:14:00+09:00"
+        },
+        {
+          "title": "정의선 \"전기차 구매 부담 낮출 실질 방안 찾겠다\"…세액공제 화답",
+          "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329139",
+          "media": "포인트데일리",
+          "time_label": "오늘 15:56",
+          "pub_timestamp": "2026-12-08T15:56:00+09:00"
+        },
+        {
+          "title": "정의선 현대차그룹 회장 \"전기차 생산세액공제 도입 국회·정부 지원에...",
+          "link": "https://www.public25.com/news/articleView.html?idxno=59922",
+          "media": "PUBLIC25",
+          "time_label": "오늘 15:56",
+          "pub_timestamp": "2026-12-08T15:56:00+09:00"
+        },
+        {
+          "title": "정의선 회장 “전기차 구매 부담 낮출 방안 모색”…세제 지원, 고객 혜...",
+          "link": "https://www.asiatime.co.kr/article/20261208500338",
+          "media": "ASIATIME",
+          "time_label": "오늘 15:56",
+          "pub_timestamp": "2026-12-08T15:56:00+09:00"
+        },
+        {
+          "title": "정의선, \"전기차 구매 부담 낮출 방안 모색할 것'",
+          "link": "http://autotimes.co.kr/detail.php?number=690300&thread=27",
+          "media": "AUTOTIMES",
+          "time_label": "오늘 15:42",
+          "pub_timestamp": "2026-12-08T15:42:00+09:00"
+        },
+        {
+          "title": "기아 車공장서 국회의장 맞이한 정의선 “전기차 세액공제 감사”",
+          "link": "https://www.donga.com/news/Economy/article/all/20261208/135162453/1",
+          "media": "동아일보",
+          "time_label": "오늘 15:40",
+          "pub_timestamp": "2026-12-08T15:40:00+09:00"
+        },
+        {
+          "title": "국회의장 만난 정의선 \"세액공제 도입, 국회·정부 지원에 감사\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261208112151001?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "오늘 15:33",
+          "pub_timestamp": "2026-12-08T15:33:00+09:00"
+        },
+        {
+          "title": "조정식 의장, 화성 생산공장 방문…정의선 \"국회·정부에 감사\"",
+          "link": "http://www.inews24.com/view/2035151",
+          "media": "INEWS24",
+          "time_label": "오늘 15:26",
+          "pub_timestamp": "2026-12-08T15:26:00+09:00"
+        },
+        {
+          "title": "조정식 국회의장 만난 정의선 \"전기차 구매 부담 낮출 실질 방안 찾겠다...",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3455706",
+          "media": "NEWSCJ",
+          "time_label": "오늘 15:26",
+          "pub_timestamp": "2026-12-08T15:26:00+09:00"
+        },
+        {
+          "title": "국회의장 만난 정의선 회장 \"전기차 구매 부담 줄일 방안 모색\"",
+          "link": "http://www.yonhapnewstv.co.kr/news/AKR20261208152518DmN",
+          "media": "연합뉴스TV",
+          "time_label": "오늘 15:26",
+          "pub_timestamp": "2026-12-08T15:26:00+09:00"
+        },
+        {
+          "title": "조정식 국회의장, 기아 화성공장서 정의선 회장 만나...전기차 세액공제...",
+          "link": "https://www.livebiz.today/news/articleView.html?idxno=207376",
+          "media": "LIVEBIZ",
+          "time_label": "오늘 15:24",
+          "pub_timestamp": "2026-12-08T15:24:00+09:00"
+        },
+        {
+          "title": "조정식 국회의장 만난 정의선 \"전기차 세액공제, 고객 부담 경감으로 이...",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=569709",
+          "media": "JOONGANGENEWS",
+          "time_label": "오늘 15:22",
+          "pub_timestamp": "2026-12-08T15:22:00+09:00"
+        },
+        {
+          "title": "정의선 \"국내생산 세액공제 바탕으로 전기차 구매부담 낮추겠다\"",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69135",
+          "media": "NEWSROAD",
+          "time_label": "오늘 15:20",
+          "pub_timestamp": "2026-12-08T15:20:00+09:00"
+        },
+        {
+          "title": "정의선 \"전기차 구매 부담 낮출 것\" … 국내생산 세액공제에 화답",
+          "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850249.html",
+          "media": "NEWDAILY",
+          "time_label": "오늘 15:16",
+          "pub_timestamp": "2026-12-08T15:16:00+09:00"
+        },
+        {
+          "title": "정의선 회장 \"전기차 생산세액공제 감사, 성과로 보답할 것\"",
+          "link": "https://www.sidae.com/article/2026120814103848307",
+          "media": "SIDAE",
+          "time_label": "오늘 15:04",
+          "pub_timestamp": "2026-12-08T15:04:00+09:00"
+        },
+        {
+          "title": "정의선 \"세액공제로 전기차 구매부담 경감 모색\"",
+          "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367234",
+          "media": "이데일리",
+          "time_label": "오늘 15:04",
+          "pub_timestamp": "2026-12-08T15:04:00+09:00"
+        },
+        {
+          "title": "정의선, 전기차 세액공제에 진심 어린 감사…\"성과로 보답\"",
+          "link": "https://www.fnnews.com/news/202612081453392421",
+          "media": "파이낸셜뉴스",
+          "time_label": "오늘 14:56",
+          "pub_timestamp": "2026-12-08T14:56:00+09:00"
+        },
+        {
+          "title": "정의선 현대차그룹 회장 \"국내생산세액공제 토대로 EV 구매 부담 낮춰야...",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=731051",
+          "media": "CSTIMES",
+          "time_label": "오늘 14:52",
+          "pub_timestamp": "2026-12-08T14:52:00+09:00"
+        },
+        {
+          "title": "현대차그룹 회장 정의선 \"국내생산세액공제 정부·국회 지원 감사, 전기...",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453959",
+          "media": "BUSINESSPOST",
+          "time_label": "오늘 14:42",
+          "pub_timestamp": "2026-12-08T14:42:00+09:00"
+        },
+        {
+          "title": "정의선 \"전기차 구매 부담 낮출 방안 모색\"…생산세액공제에 감사",
+          "link": "https://view.asiae.co.kr/article/2026120814381632414",
+          "media": "아시아경제",
+          "time_label": "오늘 14:38",
+          "pub_timestamp": "2026-12-08T14:38:00+09:00"
+        },
+        {
+          "title": "정의선 회장 “전기차 고객 부담 경감시킬 방안 모색하겠다”",
+          "link": "https://www.joongang.co.kr/article/25485627",
+          "media": "중앙일보",
+          "time_label": "오늘 14:37",
+          "pub_timestamp": "2026-12-08T14:37:00+09:00"
+        },
+        {
+          "title": "정의선 “국내생산세액공제 기반으로 전기차 고객 부담 덜겠다”",
+          "link": "http://www.newstomato.com/ReadNews.aspx?no=1323391&inflow=N",
+          "media": "뉴스토마토",
+          "time_label": "오늘 14:36",
+          "pub_timestamp": "2026-12-08T14:36:00+09:00"
+        },
+        {
+          "title": "전기차 국내생산세액공제 도입…정의선 \"구매 부담 완화·국내 산업생태...",
+          "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205916",
+          "media": "ENERGYDAILY",
+          "time_label": "오늘 14:36",
+          "pub_timestamp": "2026-12-08T14:36:00+09:00"
+        },
+        {
+          "title": "정의선 \"국내생산세액공제 바탕으로 전기차 구매부담 경감 모색\"",
+          "link": "https://www.yna.co.kr/view/AKR20261208112100001?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "오늘 14:30",
+          "pub_timestamp": "2026-12-08T14:30:00+09:00"
+        },
+        {
+          "title": "조정식 국회의장 만난 정의선 “전기차 구매 부담 줄일 방안 모색”",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612080173",
+          "media": "SENTV",
+          "time_label": "오늘 14:22",
+          "pub_timestamp": "2026-12-08T14:22:00+09:00"
+        },
+        {
+          "title": "국회의장 만난 정의선 “국내 생산이 국가경제ㆍ일자리 지켜…성과로 보...",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081358515050432",
+          "media": "DNEWS",
+          "time_label": "오늘 14:20",
+          "pub_timestamp": "2026-12-08T14:20:00+09:00"
+        },
+        {
+          "title": "정의선 “전기차 구매 부담 낮출 실질적 방안 모색”…국내생산세액공...",
+          "link": "https://www.etoday.co.kr/news/view/2658270",
+          "media": "ETODAY",
+          "time_label": "오늘 14:18",
+          "pub_timestamp": "2026-12-08T14:18:00+09:00"
+        },
+        {
+          "title": "정의선 회장 “국회·정부 지원에 감사…전기차 구매 부담 낮출 방안 모...",
+          "link": "https://biz.heraldcorp.com/article/10962649?ref=naver",
+          "media": "헤럴드경제",
+          "time_label": "오늘 14:04",
+          "pub_timestamp": "2026-12-08T14:04:00+09:00"
+        },
+        {
+          "title": "국회의장 만난 정의선 “전기차 구매 부담 줄일 방안 모색”",
+          "link": "https://www.dt.co.kr/article/12099500?ref=naver",
+          "media": "디지털타임스",
+          "time_label": "오늘 13:47",
+          "pub_timestamp": "2026-12-08T13:47:00+09:00"
         }
       ],
       "is_major": true,
