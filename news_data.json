@@ -1,23 +1,36 @@
 {
-  "updated_at": "2026.12.09. 16:01",
-  "scrap_period": "전일(12.08) 08:00 ~ 금일(12.09) 08:00",
-  "yesterday_label": "12.08",
+  "updated_at": "2026.12.10. 08:00",
+  "scrap_period": "전일(12.09) 08:00 ~ 금일(12.10) 08:00",
+  "yesterday_label": "12.09",
   "macro_pulse": {
-    "report_date": "2026-12-09",
-    "article_count": 18,
-    "overview": "서해안 해양관광 활성화와 미래세대 역사교육 협력 등 주요 시정 성과가 주목받는 가운데, 철도노조 파업 대비 비상수송대책 가동 및 시연구원 예산 집행 실효성에 대한 면밀한 대응이 요구됩니다.",
+    "report_date": "2026-12-10",
+    "article_count": 21,
+    "overview": "경기도교육청과의 역사 배움터 조성 협력과 서해안 해양관광 성과가 대대적으로 부각된 가운데, 철도 파업에 대응한 비상수송대책 가동과 농정 경쟁력 입증 등 주요 시정 현안이 집중 조명되었습니다.",
     "main_points": [
-      "- [고렴산 해상공원 출렁다리 운영 성과] 총 11개 언론사 집중 보도 - 서신면 고렴산 출렁다리가 개통 5주 만에 누적 방문객 2만 6천여 명을 돌파하며 서해안 해양관광 랜드마크로 급부상함",
-      "- [화성시독립운동기념관 미래세대 배움터 조성 업무협약] 총 8개 언론사 집중 보도 - 경기도교육청과 협약을 맺고 화성시독립운동기념관을 학생들의 역사 탐방 및 체험형 미래 배움터로 본격 육성함",
-      "- [철도노조 파업 대비 비상수송대책 가동] 다수 언론사 보도 - 전철 1호선 등 교통 차질에 선제 대응하여 시내버스 17개 노선 증차 등 시민 이동 불편을 최소화하기 위한 비상 대중교통 체계를 가동함",
-      "- [화성시연구원 연구과제 편성 실효성 지적] 총 3개 언론사 집중 보도 - 착수한 연구과제 36건 중 24건이 당초 계획에 없던 과제로 확인되며 정책 연구 예산 편성의 실효성과 사전 기획력 강화를 촉구함"
+      "- [화성시독립운동기념관 미래세대 배움터 조성 업무협약] 총 29개 언론사 집중 보도 - 경기도교육청과 업무협약을 체결하고 기념관을 미래세대 역사 배움터로 본격 활용하며 지역 역사문화 교육 기반을 강화함",
+      "- [서신면 고렴산 해상공원 출렁다리 운영 성과] 총 16개 언론사 집중 보도 - 개통 5주 만에 누적 방문객 2만 6천여 명을 돌파하며 서해안 대표 해양관광 자원으로서 지역경제 활성화 효과를 입증함",
+      "- [철도노조 총파업 대비 비상수송대책 가동] 총 7개 언론사 집중 보도 - 철도 총파업 예고에 따른 시민 교통 불편을 최소화하기 위해 전철 1호선 연계 시내버스 17개 노선 증차 등 선제적 대응체계에 돌입함",
+      "- [경기미 품평회 대상 및 최우수상 석권] 총 4개 언론사 집중 보도 - 경기도 쌀 품평회 일반쌀 부문에서 대상과 최우수상을 동시 석권하며 최고 품질의 화성 농산물 브랜드 가치를 대외적으로 공인받음"
     ],
     "risk_cautions": [
+      {
+        "title": "화성시 4개 구청 임시 청사…연간 임차료 23억 원",
+        "media": "B tv news",
+        "link": "https://news.skbroadband.com/news/articleView.html?idxno=245563",
+        "time_label": "스크랩 12.09 17:46",
+        "pub_timestamp": "2026-12-09T17:46:00+09:00",
+        "department": "기획조정실 의회법무과",
+        "bullets": [
+          "- 화성시가 출범시킨 4개 구청(만세·효행·병점·동탄) 모두 임시 청사를 운영 중임",
+          "- 동탄·효행구청 등의 임차료로 연간 약 23억 원의 예산이 소요되어 부담 발생",
+          "- 예산 낭비를 줄이고 행정 안정을 위해 정식 청사 건립을 서둘러야 한다는 지적 제기"
+        ]
+      },
       {
         "title": "화성시연구원 연구과제 3분의 2 계획에 없던 과제…예산 편성 실효성 도...",
         "media": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160271017338356",
         "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160271017338356",
-        "time_label": "오늘 12:58",
+        "time_label": "스크랩 12.09 12:58",
         "pub_timestamp": "2026-12-09T12:58:00+09:00",
         "department": "정책기획관",
         "bullets": [
@@ -28,102 +41,198 @@
       }
     ],
     "summary_bullets": [
-      "서해안 해양관광 활성화와 미래세대 역사교육 협력 등 주요 시정 성과가 주목받는 가운데, 철도노조 파업 대비 비상수송대책 가동 및 시연구원 예산 집행 실효성에 대한 면밀한 대응이 요구됩니다.",
-      "- [고렴산 해상공원 출렁다리 운영 성과] 총 11개 언론사 집중 보도 - 서신면 고렴산 출렁다리가 개통 5주 만에 누적 방문객 2만 6천여 명을 돌파하며 서해안 해양관광 랜드마크로 급부상함",
-      "- [화성시독립운동기념관 미래세대 배움터 조성 업무협약] 총 8개 언론사 집중 보도 - 경기도교육청과 협약을 맺고 화성시독립운동기념관을 학생들의 역사 탐방 및 체험형 미래 배움터로 본격 육성함"
+      "경기도교육청과의 역사 배움터 조성 협력과 서해안 해양관광 성과가 대대적으로 부각된 가운데, 철도 파업에 대응한 비상수송대책 가동과 농정 경쟁력 입증 등 주요 시정 현안이 집중 조명되었습니다.",
+      "- [화성시독립운동기념관 미래세대 배움터 조성 업무협약] 총 29개 언론사 집중 보도 - 경기도교육청과 업무협약을 체결하고 기념관을 미래세대 역사 배움터로 본격 활용하며 지역 역사문화 교육 기반을 강화함",
+      "- [서신면 고렴산 해상공원 출렁다리 운영 성과] 총 16개 언론사 집중 보도 - 개통 5주 만에 누적 방문객 2만 6천여 명을 돌파하며 서해안 대표 해양관광 자원으로서 지역경제 활성화 효과를 입증함"
     ],
     "theme_stats": [
       {
         "id": "INDUSTRY_AGRI",
         "name": "미래 첨단산업 · 스마트 농축수산",
         "short_name": "산업·농정",
-        "count": 7,
-        "ratio": 25
+        "count": 6,
+        "ratio": 29
       },
       {
         "id": "TRANSIT_INFRA",
         "name": "광역 교통망 · 균형발전 도시인프라",
         "short_name": "교통·도시",
         "count": 4,
-        "ratio": 14
+        "ratio": 19
       },
       {
         "id": "CULTURE_ECO",
         "name": "문화관광 · 해양생태 브랜드",
         "short_name": "문화·관광",
-        "count": 4,
-        "ratio": 14
+        "count": 5,
+        "ratio": 24
       },
       {
         "id": "WELFARE_SAFETY",
         "name": "포용 복지안전 · 생활환경 돌봄",
         "short_name": "복지·안전",
-        "count": 5,
-        "ratio": 18
+        "count": 4,
+        "ratio": 19
       },
       {
         "id": "AUTONOMY_ADMIN",
         "name": "특례시 자치분권 · 시민소통 행정",
         "short_name": "특례시·자치",
-        "count": 8,
-        "ratio": 29
+        "count": 2,
+        "ratio": 10
       }
     ]
   },
   "trending_topics": [
     {
       "rank": 1,
-      "keyword": "반도체산업 육성 종합계획",
-      "count": 48,
+      "keyword": "독립운동기념관",
+      "count": 29,
       "category": "POLICY",
-      "dept": "반도체산업과",
-      "summary": "반도체산업발전협의회 자문회의를 통해 지역 반도체 산업 중장기 육성 종합계획 수립을 집중 논의함"
+      "dept": "문화유산과",
+      "summary": "경기도교육청과 업무협약을 체결하고 독립운동기념관을 미래세대 역사 배움터로 본격 연계·활용함."
     },
     {
       "rank": 2,
       "keyword": "고렴산 출렁다리",
-      "count": 11,
+      "count": 16,
       "category": "POLICY",
       "dept": "해양수산과",
-      "summary": "서신면 고렴산 해상공원 출렁다리가 개통 5주 만에 방문객 2만 6천여 명을 돌파하며 서해안 관광명소로 자리잡음"
+      "summary": "서신면 고렴산 해상공원 출렁다리가 개통 5주 만에 누적 방문객 2만 6천여 명을 돌파하며 서해안 명소로 급부상함."
     },
     {
       "rank": 3,
-      "keyword": "독립운동기념관 역사배움터",
+      "keyword": "철도 파업 비상수송대책",
       "count": 8,
       "category": "POLICY",
-      "dept": "문화유산과",
-      "summary": "경기도교육청과 협약을 체결하고 지역 독립운동 현장과 기념관을 미래세대 역사 교육 공간으로 연계 활용함"
+      "dept": "대중교통과",
+      "summary": "전국철도노동조합 총파업 예고에 따라 시내버스 17개 노선 증차 등 시민 불편 최소화 대책을 가동함."
     },
     {
       "rank": 4,
-      "keyword": "도시공사 결산 불일치",
-      "count": 6,
+      "keyword": "시연구원 연구과제",
+      "count": 4,
       "category": "RISK",
-      "dept": "의회법무과",
-      "summary": "시의회 행정사무감사에서 도시공사의 9억 2000만 원 규모 결산 불일치 및 미보고 환급 가산금 문제가 지적됨"
+      "dept": "정책기획관",
+      "summary": "시연구원 연구과제 중 3분의 2가 당초 계획에 없던 과제로 나타나 예산 편성의 실효성 논란이 제기됨."
     },
     {
       "rank": 5,
-      "keyword": "연구원 연구과제 실효성",
-      "count": 3,
-      "category": "RISK",
-      "dept": "정책기획관",
-      "summary": "시연구원 착수 과제 중 계획 외 과제가 다수를 차지해 예산 편성 및 사업 실효성에 대한 비판이 제기됨"
+      "keyword": "경기미 품평회",
+      "count": 4,
+      "category": "CULTURE",
+      "dept": "농업기술센터 기술보급과",
+      "summary": "경기미 품평회 일반쌀 부문에서 대상과 최우수상을 동시 석권하며 우수한 쌀 품질 경쟁력을 입증함."
     }
   ],
   "stats": {
-    "total": 663,
-    "major_count": 367,
+    "total": 667,
+    "major_count": 371,
     "live_count": 296,
-    "today_count": 17,
-    "scrap_count": 11,
-    "yesterday_count": 3,
-    "policy": 438,
-    "culture": 146,
-    "risk": 79
+    "today_count": 0,
+    "scrap_count": 21,
+    "yesterday_count": 1,
+    "policy": 440,
+    "culture": 147,
+    "risk": 80
   },
   "articles": [
+    {
+      "title": "화성시 4개 구청 임시 청사…연간 임차료 23억 원",
+      "link": "https://news.skbroadband.com/news/articleView.html?idxno=245563",
+      "originallink": "https://news.skbroadband.com/news/articleView.html?idxno=245563",
+      "media": "B tv news",
+      "category": "RISK",
+      "department": "기획조정실 의회법무과",
+      "dept_label": "참고",
+      "theme_id": "AUTONOMY_ADMIN",
+      "theme": "특례시 자치분권 · 시민소통 행정",
+      "theme_short": "특례시·자치",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 17:46",
+      "pub_timestamp": "2026-12-09T17:46:00+09:00",
+      "bullets": [
+        "- 화성시가 출범시킨 4개 구청(만세·효행·병점·동탄) 모두 임시 청사를 운영 중임",
+        "- 동탄·효행구청 등의 임차료로 연간 약 23억 원의 예산이 소요되어 부담 발생",
+        "- 예산 낭비를 줄이고 행정 안정을 위해 정식 청사 건립을 서둘러야 한다는 지적 제기"
+      ],
+      "related_articles": [],
+      "is_major": true,
+      "image_url": "https://cdn.news.skbroadband.com/news/photo/202612/245563_254115_4453.jpg",
+      "telegram_sent": true
+    },
+    {
+      "title": "철도 총파업 예고에 경기 지자체들, 시민 교통불편 최소화 '안간힘'",
+      "link": "https://www.kpinews.kr/newsView/1065594889588020",
+      "originallink": "https://www.kpinews.kr/newsView/1065594889588020",
+      "media": "https://kpinews.kr/newsView/1065594889588020",
+      "category": "POLICY",
+      "department": "대중교통과",
+      "dept_label": "참고",
+      "theme_id": "TRANSIT_INFRA",
+      "theme": "광역 교통망 · 균형발전 도시인프라",
+      "theme_short": "교통·도시",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 17:28",
+      "pub_timestamp": "2026-12-09T17:28:00+09:00",
+      "bullets": [
+        "- 철도노조 무기한 총파업 예고에 따라 경기도와 화성시 등 지자체가 비상교통대책 추진",
+        "- 경기도는 예비 버스 투입 및 시외버스 운행 확대, 마을버스 연장 운행 등 교통불편 최소화 대응",
+        "- 화성시는 전철 1호선 병점역과 서동탄역 일대 이용객 이동 수요에 맞춘 대책 마련 시행"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://kpinews.kr/data/upi/image/2026/12/09/p1065594889588020_457_thum.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성FC 대학생 마케터 오렌지크루 5기 16명 전원 수료",
+      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086208",
+      "originallink": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086208",
+      "media": "NEWSCLAIM",
+      "category": "CULTURE",
+      "department": "체육진흥과",
+      "dept_label": "참고",
+      "theme_id": "CULTURE_ECO",
+      "theme": "문화관광 · 해양생태 브랜드",
+      "theme_short": "문화·관광",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 16:48",
+      "pub_timestamp": "2026-12-09T16:48:00+09:00",
+      "bullets": [
+        "- 화성FC 대학생 마케터 프로그램 '오렌지크루 5기' 참여자 16명이 전원 수료를 완료함",
+        "- 수료생들은 홈경기 운영, 미디어 콘텐츠 제작, 사회공헌 등 구단 운영 실무 전반을 직접 수행함",
+        "- 2022년 프로그램 도입 이래 5기까지 총 73명의 축구산업 전문 인재를 배출함"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3086208_128886_3133_v150.jpg",
+      "telegram_sent": false
+    },
+    {
+      "title": "화성 서해안의 재발견…684억원 투입해 관광과 해안 안전 두 축 세운다",
+      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198071",
+      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7198071",
+      "media": "주간한국",
+      "category": "POLICY",
+      "department": "해양수산과",
+      "dept_label": "참고",
+      "theme_id": "INDUSTRY_AGRI",
+      "theme": "미래 첨단산업 · 스마트 농축수산",
+      "theme_short": "산업·농정",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 16:22",
+      "pub_timestamp": "2026-12-09T16:22:00+09:00",
+      "bullets": [
+        "- 화성시가 서해안 관광 활성화와 해안 안전망 구축을 위해 총 684억 원 규모의 사업을 추진함",
+        "- 고렴산 출렁다리 부분 개방에 이어 내년 4월 해상공원 정식 개통을 통해 주요 관광지 연계 추진",
+        "- 궁평리 백사장 복원 및 방재시설 확충을 2029년 6월 준공 목표로 추진해 해안 침식과 재난에 대응"
+      ],
+      "related_articles": [],
+      "is_major": false,
+      "image_url": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7198071_258460_714_v150.jpg",
+      "telegram_sent": false
+    },
     {
       "title": "화성시, 철도 파업 대응 시내버스 17개 노선 증차",
       "link": "https://www.sportsseoul.com/news/read/1655514?ref=naver",
@@ -135,16 +244,59 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:23",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 15:23",
       "pub_timestamp": "2026-12-09T15:23:00+09:00",
       "bullets": [
         "- 전국철도노동조합의 무기한 총파업 예고에 따라 화성시 비상수송대책 가동",
         "- 수도권 전철 1호선 운행 차질에 대비해 65번·1000번 등 시내버스 17개 노선 증차 투입",
         "- 공식 블로그 및 버스정보안내기(BIT)를 통해 실시간 교통정보를 안내하며 출퇴근길 불편 최소화 추진"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "화성시, 철도노조 파업 땐 병점역·동탄역 등 시내버스 17개 노선 집중배...",
+          "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94217",
+          "media": "THEREPORT",
+          "time_label": "스크랩 12.09 22:08",
+          "pub_timestamp": "2026-12-09T22:08:00+09:00"
+        },
+        {
+          "title": "화성시, 시민 불편 주는 철도노조파업에 시내버스 긴급 투입",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=839855",
+          "media": "NSPNA",
+          "time_label": "스크랩 12.09 18:32",
+          "pub_timestamp": "2026-12-09T18:32:00+09:00"
+        },
+        {
+          "title": "화성시,철도파업 대비 '비상수송대책' 선제 가동…시내버스 '17개 노선'...",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=570031",
+          "media": "JOONGANGENEWS",
+          "time_label": "스크랩 12.09 18:10",
+          "pub_timestamp": "2026-12-09T18:10:00+09:00"
+        },
+        {
+          "title": "화성시, 철도 총파업 대비 비상수송대책 마련…시내버스 17개 노선 집중...",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=733327",
+          "media": "NEWSTNT",
+          "time_label": "스크랩 12.09 17:12",
+          "pub_timestamp": "2026-12-09T17:12:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장, 철도노조 파업 예고에 시내버스 17개 노선 증차 준비",
+          "link": "https://www.ajunews.com/view/20261209155547506",
+          "media": "아주경제",
+          "time_label": "스크랩 12.09 16:00",
+          "pub_timestamp": "2026-12-09T16:00:00+09:00"
+        },
+        {
+          "title": "화성시, 철도노조 파업 대비 시내버스 17개 노선 증차",
+          "link": "https://www.kgnews.co.kr/news/article.html?no=923138",
+          "media": "경기일보",
+          "time_label": "스크랩 12.09 16:00",
+          "pub_timestamp": "2026-12-09T16:00:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://file.sportsseoul.com/news/cms/2026/12/09/news-p.v1.20261209.03b7e51d47fe409598cfe36be24ed2de_T1.png",
       "telegram_sent": false
     },
@@ -159,8 +311,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:06",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 15:06",
       "pub_timestamp": "2026-12-09T15:06:00+09:00",
       "bullets": [
         "- 화성시가 경기도교육청과 업무협약을 맺고 화성시독립운동기념관을 미래세대 역사 배움터로 본격 활용함",
@@ -216,6 +368,153 @@
           "media": "EROUN",
           "time_label": "오늘 14:06",
           "pub_timestamp": "2026-12-09T14:06:00+09:00"
+        },
+        {
+          "title": "경기도교육청, 화성·남양주·오산시와 '경기 역사로드' MOU 체결",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=731349",
+          "media": "CSTIMES",
+          "time_label": "스크랩 12.10 04:26",
+          "pub_timestamp": "2026-12-10T04:26:00+09:00"
+        },
+        {
+          "title": "화성 독립운동 현장이 '교실'로…시, 경기도교육청과 학생 현장탐방 지...",
+          "link": "https://www.etnews.com/20261210000020",
+          "media": "전자신문",
+          "time_label": "스크랩 12.10 02:22",
+          "pub_timestamp": "2026-12-10T02:22:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장·안민석 교육감, 경기 역사로드 교육협력 맞손",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=725097",
+          "media": "뉴스타운",
+          "time_label": "스크랩 12.10 00:09",
+          "pub_timestamp": "2026-12-10T00:09:00+09:00"
+        },
+        {
+          "title": "화성특례시, 경기도교육청과 '경기 역사로드' 역사교육 업무협약",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2029231",
+          "media": "매일일보",
+          "time_label": "스크랩 12.09 23:16",
+          "pub_timestamp": "2026-12-09T23:16:00+09:00"
+        },
+        {
+          "title": "화성 제암리·고주리에서 3·1운동 배운다… 화성시·경기도교육청 협약",
+          "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94216",
+          "media": "THEREPORT",
+          "time_label": "스크랩 12.09 22:04",
+          "pub_timestamp": "2026-12-09T22:04:00+09:00"
+        },
+        {
+          "title": "경기교육청, 지자체와 함께 역사교육 펼친다",
+          "link": "https://www.pressian.com/pages/articles/2026120919471488245?utm_source=naver&utm_medium=search",
+          "media": "프레시안",
+          "time_label": "스크랩 12.09 19:47",
+          "pub_timestamp": "2026-12-09T19:47:00+09:00"
+        },
+        {
+          "title": "정명근 화성시장 \"역사는 교과서 넘어 삶의 힘…독립정신 학생들과 잇겠...",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69215",
+          "media": "NEWSROAD",
+          "time_label": "스크랩 12.09 18:26",
+          "pub_timestamp": "2026-12-09T18:26:00+09:00"
+        },
+        {
+          "title": "경기 학생들, 화성 제암리·고주리서 3·1 독립운동 배운다",
+          "link": "https://www.kpinews.kr/newsView/1065601957482663",
+          "media": "KPINEWS",
+          "time_label": "스크랩 12.09 18:04",
+          "pub_timestamp": "2026-12-09T18:04:00+09:00"
+        },
+        {
+          "title": "경기도교육청·화성시, ‘경기 역사로드’ 업무협약…독립운동 현장 배...",
+          "link": "https://www.segye.com/newsView/20261209516831?OutUrl=naver",
+          "media": "세계일보",
+          "time_label": "스크랩 12.09 17:36",
+          "pub_timestamp": "2026-12-09T17:36:00+09:00"
+        },
+        {
+          "title": "경기도교육청, 3개 시와 '현장 중심 역사교육' 마련",
+          "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339009",
+          "media": "인천일보",
+          "time_label": "스크랩 12.09 17:10",
+          "pub_timestamp": "2026-12-09T17:10:00+09:00"
+        },
+        {
+          "title": "화성특례시-경기도교육청, 독립운동 역사교육 활성화 위해 협력",
+          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405283",
+          "media": "FNTODAY",
+          "time_label": "스크랩 12.09 17:06",
+          "pub_timestamp": "2026-12-09T17:06:00+09:00"
+        },
+        {
+          "title": "화성특례시, 경기도교육청과 손잡고 학생 독립운동 역사교육 확대",
+          "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160255221220765",
+          "media": "시민일보",
+          "time_label": "스크랩 12.09 17:02",
+          "pub_timestamp": "2026-12-09T17:02:00+09:00"
+        },
+        {
+          "title": "화성시-경기도교육청, 미래세대에 살아있는 역사 가르친다",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=839850",
+          "media": "NSPNA",
+          "time_label": "스크랩 12.09 16:56",
+          "pub_timestamp": "2026-12-09T16:56:00+09:00"
+        },
+        {
+          "title": "화성특례시, 경기도교육청과 독립운동 역사자원 활용 학생 역사교육 강...",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=289060",
+          "media": "PAXETV",
+          "time_label": "스크랩 12.09 16:56",
+          "pub_timestamp": "2026-12-09T16:56:00+09:00"
+        },
+        {
+          "title": "정명근 화성특례시장 \"역사는 미래 만드는 힘\"…화성 독립운동 유적지 ...",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=330711",
+          "media": "THEPUBLIC",
+          "time_label": "스크랩 12.09 16:52",
+          "pub_timestamp": "2026-12-09T16:52:00+09:00"
+        },
+        {
+          "title": "교실 밖으로 나온 살아있는 역사책… 경기도교육청, 화성·남양주·오산...",
+          "link": "http://www.ttlnews.com/news/articleView.html?idxno=3170890",
+          "media": "TTLNEWS",
+          "time_label": "스크랩 12.09 16:38",
+          "pub_timestamp": "2026-12-09T16:38:00+09:00"
+        },
+        {
+          "title": "화성특례시-경기도교육청, '학생 역사교육 활성화' 맞손",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043662",
+          "media": "기호일보",
+          "time_label": "스크랩 12.09 16:32",
+          "pub_timestamp": "2026-12-09T16:32:00+09:00"
+        },
+        {
+          "title": "안민석 경기교육감, 화성·남양주·오산과 '경기 역사로드' 추진",
+          "link": "https://news.ifm.kr/news/articleView.html?idxno=486816",
+          "media": "경인방송",
+          "time_label": "스크랩 12.09 16:22",
+          "pub_timestamp": "2026-12-09T16:22:00+09:00"
+        },
+        {
+          "title": "오산시는 평화로드, 화성시는 독립…역사 현장이 학생 배움터로",
+          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723741",
+          "media": "뉴스프리존",
+          "time_label": "스크랩 12.09 16:14",
+          "pub_timestamp": "2026-12-09T16:14:00+09:00"
+        },
+        {
+          "title": "경기교육청, 화성·남양주·오산시와 '역사로드' 협약",
+          "link": "https://www.sidae.com/article/2026120915542624677",
+          "media": "SIDAE",
+          "time_label": "스크랩 12.09 16:11",
+          "pub_timestamp": "2026-12-09T16:11:00+09:00"
+        },
+        {
+          "title": "안민석 경기도교육감, 역사교육 대전환 본격화…화성·남양주·오산 역...",
+          "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33775",
+          "media": "현장뉴스",
+          "time_label": "스크랩 12.09 16:06",
+          "pub_timestamp": "2026-12-09T16:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -233,8 +532,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 15:06",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 15:06",
       "pub_timestamp": "2026-12-09T15:06:00+09:00",
       "bullets": [
         "- 화성시, 철도노조 총파업 예고에 따라 비상수송대책 본격 돌입",
@@ -257,8 +556,8 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 14:50",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 14:50",
       "pub_timestamp": "2026-12-09T14:50:00+09:00",
       "bullets": [
         "- 수원여대와 화성시생활문화창작소의 산학협력 전시 'AI로 화성의 내일을 잇다'가 12일까지 개최됨",
@@ -289,16 +588,38 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 14:40",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 14:40",
       "pub_timestamp": "2026-12-09T14:40:00+09:00",
       "bullets": [
         "- 최병룡 예비후보가 화성종합경기타운 실내체육관에서 화성특례시체육회장 출마를 공식 선언함",
         "- '모두의 건강, 더 큰 화성체육'을 슬로건으로 정하고 'VISION 2031' 체육 발전 목표를 제시함",
         "- 체육시설 개선, 선수 육성 시스템 구축, 생활체육 확대 및 행정혁신 등 5개 주요 추진 분야를 발표함"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "최병룡, 민선 3기 화성특례시체육회장 출마 선언…3년 연속 전국대회 계...",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=839888",
+          "media": "NSPNA",
+          "time_label": "스크랩 12.09 18:32",
+          "pub_timestamp": "2026-12-09T18:32:00+09:00"
+        },
+        {
+          "title": "최병룡 전 화성시사격연맹 회장, 민선 3기 화성시체육회장 출마 선언",
+          "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/09/2026120950384.html",
+          "media": "NEWDAILY",
+          "time_label": "스크랩 12.09 17:16",
+          "pub_timestamp": "2026-12-09T17:16:00+09:00"
+        },
+        {
+          "title": "최병룡, 민선 3기 화성시체육회장 선거 출마 선언",
+          "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043659",
+          "media": "기호일보",
+          "time_label": "스크랩 12.09 16:24",
+          "pub_timestamp": "2026-12-09T16:24:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.joongboo.com/news/photo/202612/363744881_2527473_3810.jpg",
       "telegram_sent": false
     },
@@ -313,8 +634,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 14:36",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 14:36",
       "pub_timestamp": "2026-12-09T14:36:00+09:00",
       "bullets": [
         "- 철도노조 파업 예고에 대비해 화성시가 시내버스 운행을 보강하는 비상 대중교통 대응체계 가동",
@@ -337,8 +658,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 14:16",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 14:16",
       "pub_timestamp": "2026-12-09T14:16:00+09:00",
       "bullets": [
         "- 화성특례시가 시청사 내 임산부 전용 주차구역을 기존 5개소에서 15개소로 대폭 확대 운영함",
@@ -361,8 +682,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 13:46",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 13:46",
       "pub_timestamp": "2026-12-09T13:46:00+09:00",
       "bullets": [
         "- 최은희 화성특례시의회 보건복지위원장이 '한국ESG학회 제2회 우수조례대상' 시상식에서 우수조례 부문 대상을 수상함",
@@ -385,16 +706,24 @@
       "theme_id": "CULTURE_ECO",
       "theme": "문화관광 · 해양생태 브랜드",
       "theme_short": "문화·관광",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 13:14",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 13:14",
       "pub_timestamp": "2026-12-09T13:14:00+09:00",
       "bullets": [
         "- 화성시 동탄구가 동탄센트럴파크와 동탄호수공원에 대형 크리스마스트리와 경관 조명 설치 및 점등식 개최",
         "- 동탄구 출범 이후 첫 연말을 맞아 시민들에게 새해 희망 메시지를 전하기 위해 기획",
         "- 설치된 크리스마스트리와 경관 조명은 내년 1월 말까지 매일 밤 점등 운영 예정"
       ],
-      "related_articles": [],
-      "is_major": false,
+      "related_articles": [
+        {
+          "title": "동탄 두 공원에 크리스마스 트리 점등… 내년 1월까지 불 밝혀",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086204",
+          "media": "NEWSCLAIM",
+          "time_label": "스크랩 12.09 16:48",
+          "pub_timestamp": "2026-12-09T16:48:00+09:00"
+        }
+      ],
+      "is_major": true,
       "image_url": "https://cdn.news.skbroadband.com/news/photo/202612/245486_254025_1259.jpg",
       "telegram_sent": false
     },
@@ -409,8 +738,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 12:58",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 12:58",
       "pub_timestamp": "2026-12-09T12:58:00+09:00",
       "bullets": [
         "- 화성시연구원이 착수한 연구과제 36건 중 24건이 당초 계획에 없던 과제로 나타나 예산 편성 실효성 지적",
@@ -431,6 +760,13 @@
           "media": "동아일보",
           "time_label": "스크랩 12.08 16:37",
           "pub_timestamp": "2026-12-08T16:37:00+09:00"
+        },
+        {
+          "title": "조정옥 화성특례시의원, 화성시연구원 연구계획과 수행과제 불일치 지적",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2029146",
+          "media": "매일일보",
+          "time_label": "스크랩 12.09 17:18",
+          "pub_timestamp": "2026-12-09T17:18:00+09:00"
         }
       ],
       "is_major": true,
@@ -448,8 +784,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:24",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 11:24",
       "pub_timestamp": "2026-12-09T11:24:00+09:00",
       "bullets": [
         "- 화성시가 경기미 품평회 일반쌀 부문에서 대상과 최우수상을 동시 석권함",
@@ -463,6 +799,20 @@
           "media": "NEWDAILY",
           "time_label": "오늘 11:22",
           "pub_timestamp": "2026-12-09T11:22:00+09:00"
+        },
+        {
+          "title": "화성쌀연구회, 제9회 경기미 품평회 일반쌀 대상·최우수상 수상",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2029138",
+          "media": "매일일보",
+          "time_label": "스크랩 12.09 17:06",
+          "pub_timestamp": "2026-12-09T17:06:00+09:00"
+        },
+        {
+          "title": "화성쌀연구회 경기미 품평회 대상과 최우수상 수상",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086211",
+          "media": "NEWSCLAIM",
+          "time_label": "스크랩 12.09 16:48",
+          "pub_timestamp": "2026-12-09T16:48:00+09:00"
         }
       ],
       "is_major": true,
@@ -480,8 +830,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 11:24",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 11:24",
       "pub_timestamp": "2026-12-09T11:24:00+09:00",
       "bullets": [
         "- 화성시 궁평리지구 연안정비 사업에 252억 원을 투입해 해양관광벨트 구축 가속화",
@@ -504,8 +854,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 10:52",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 10:52",
       "pub_timestamp": "2026-12-09T10:52:00+09:00",
       "bullets": [
         "- 화성시 서신면 고렴산 해상공원 출렁다리가 개통 5주 만에 방문객 2만 6천여 명을 기록함",
@@ -582,6 +932,41 @@
           "media": "SKBROADBAND",
           "time_label": "오늘 13:14",
           "pub_timestamp": "2026-12-09T13:14:00+09:00"
+        },
+        {
+          "title": "화성 고렴산 출렁다리 5주간 2만6596명 방문…궁평리 연안정비 12월 착공",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777387",
+          "media": "국제뉴스",
+          "time_label": "스크랩 12.09 20:30",
+          "pub_timestamp": "2026-12-09T20:30:00+09:00"
+        },
+        {
+          "title": "화성특례시 서해안, ‘스쳐 지나가는 바다’에서 ‘걷고 머무는 바다’...",
+          "link": "https://www.kmib.co.kr/article/20261209502303",
+          "media": "국민일보",
+          "time_label": "스크랩 12.09 19:18",
+          "pub_timestamp": "2026-12-09T19:18:00+09:00"
+        },
+        {
+          "title": "화성 고렴산 해상공원 내년 4월 개장… 출렁다리 임시 개통에 2만6000명...",
+          "link": "https://www.hankookilbo.com/news/article/A2026120918230005083?did=NA",
+          "media": "한국일보",
+          "time_label": "스크랩 12.09 18:33",
+          "pub_timestamp": "2026-12-09T18:33:00+09:00"
+        },
+        {
+          "title": "화성특례시, 고렴산 출렁다리 임시개통 후 누적 방문객 2만7000명",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2029131",
+          "media": "매일일보",
+          "time_label": "스크랩 12.09 17:46",
+          "pub_timestamp": "2026-12-09T17:46:00+09:00"
+        },
+        {
+          "title": "화성시 고렴산 해상공원 내년 4월 개장…안고렴섬 출렁다리 연결",
+          "link": "https://www.yna.co.kr/view/AKR20261209140900061?input=1195m",
+          "media": "연합뉴스",
+          "time_label": "스크랩 12.09 16:20",
+          "pub_timestamp": "2026-12-09T16:20:00+09:00"
         }
       ],
       "is_major": true,
@@ -599,8 +984,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 10:38",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 10:38",
       "pub_timestamp": "2026-12-09T10:38:00+09:00",
       "bullets": [
         "- 화성서부경찰서장이 8일 화성시 AI혁신센터를 방문해 우수 공무직 관제요원 2명에게 감사패 수여",
@@ -623,8 +1008,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 09:02",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 09:02",
       "pub_timestamp": "2026-12-09T09:02:00+09:00",
       "bullets": [
         "- 화성시아르딤복지관, ㈜싸이노스의 후원을 받아 발달장애인 e스포츠 선수단 'e크크' 창단식 개최",
@@ -647,8 +1032,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 08:58",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 08:58",
       "pub_timestamp": "2026-12-09T08:58:00+09:00",
       "bullets": [
         "- 화성특례시가 중증정신질환자와 가족의 회복 의지를 북돋우고 연대감을 다지는 송년회 '가족애 이음'을 개최함",
@@ -671,8 +1056,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "TODAY_LIVE",
-      "time_label": "오늘 08:40",
+      "date_group": "MORNING_SCRAP",
+      "time_label": "스크랩 12.09 08:40",
       "pub_timestamp": "2026-12-09T08:40:00+09:00",
       "bullets": [
         "- 화성특례시가 서해안 해양관광 기반 확충을 추진하며 관광을 미래 성장동력으로 육성 중임",
@@ -695,8 +1080,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.09 06:04",
+      "date_group": "YESTERDAY",
+      "time_label": "어제 06:04",
       "pub_timestamp": "2026-12-09T06:04:00+09:00",
       "bullets": [
         "- 반도체 호황에 따른 법인지방소득세 급증으로 화성시 내년도 본예산안이 전년 대비 2조 4,101억 원 증가한 6조 1,625억 원 편성됨",
@@ -719,8 +1104,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 20:00",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 20:00",
       "pub_timestamp": "2026-12-08T20:00:00+09:00",
       "bullets": [
         "- 화성시가 수원 오목천지구 도시개발사업 검토 과정에서 주민 의견을 직접 수렴하지 않고 자체 판단 의견을 제출해 논란이 됨",
@@ -743,8 +1128,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 17:04",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 17:04",
       "pub_timestamp": "2026-12-08T17:04:00+09:00",
       "bullets": [
         "- 화성특례시의회가 지역 건축 전문가들과 만나 '살기 좋은 도시' 조성을 위한 협력 의지를 표명함",
@@ -767,8 +1152,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 17:00",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 17:00",
       "pub_timestamp": "2026-12-08T17:00:00+09:00",
       "bullets": [
         "- 화성특례시의회 의원들이 5분 자유발언을 통해 지역 균형발전과 철도교통망 확충, 복지 및 재난안전 강화를 촉구함",
@@ -806,8 +1191,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 15:58",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 15:58",
       "pub_timestamp": "2026-12-08T15:58:00+09:00",
       "bullets": [
         "- 화성도시공사에서 9억 2천만 원 규모의 결산 불일치가 확인됨",
@@ -838,8 +1223,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 13:54",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 13:54",
       "pub_timestamp": "2026-12-08T13:54:00+09:00",
       "bullets": [
         "- 화성특례시의회가 행정사무감사 및 예산심의 과정에서 고성과 비하, 과도한 의전 집착 등 구태 의정을 보여 지역사회의 비판을 받음",
@@ -862,8 +1247,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 11:37",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 11:37",
       "pub_timestamp": "2026-12-08T11:37:00+09:00",
       "bullets": [
         "- 화성시의회 조정옥 의원이 화성도시공사의 9억 2000만 원 규모 결산 불일치를 추적해 문제를 적발함",
@@ -908,8 +1293,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 11:24",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 11:24",
       "pub_timestamp": "2026-12-08T11:24:00+09:00",
       "bullets": [
         "- 화성시는 지역 반도체 산업 육성을 위한 중장기 종합계획을 내년 상반기까지 수립할 방침임",
@@ -1049,6 +1434,13 @@
           "media": "비욘드포스트",
           "time_label": "오늘 14:26",
           "pub_timestamp": "2026-12-09T14:26:00+09:00"
+        },
+        {
+          "title": "정명근 \"독립정신 잇는 건 우리 몫\"…제암리 독립운동기념관, 경기 학생...",
+          "link": "https://www.etoday.co.kr/news/view/2659021",
+          "media": "ETODAY",
+          "time_label": "스크랩 12.09 19:22",
+          "pub_timestamp": "2026-12-09T19:22:00+09:00"
         }
       ],
       "is_major": true,
@@ -1066,8 +1458,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 11:12",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 11:12",
       "pub_timestamp": "2026-12-08T11:12:00+09:00",
       "bullets": [
         "- 화성특례시가 지난 7일 시청 대회의실에서 '2026년 화성시 반도체산업발전협의회 하반기 회의'를 개최함",
@@ -1090,8 +1482,8 @@
       "theme_id": "AUTONOMY_ADMIN",
       "theme": "특례시 자치분권 · 시민소통 행정",
       "theme_short": "특례시·자치",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 11:06",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 11:06",
       "pub_timestamp": "2026-12-08T11:06:00+09:00",
       "bullets": [
         "- 화성시의회 행정사무감사에서 서해마루 유스호스텔의 하자 65건과 허용 불가능한 위험요인 122건 등이 적발돼 시정 사후관리가 도마 위에 오름",
@@ -1114,8 +1506,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "MORNING_SCRAP",
-      "time_label": "스크랩 12.08 10:38",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 10:38",
       "pub_timestamp": "2026-12-08T10:38:00+09:00",
       "bullets": [
         "- 화성특례시가 반도체산업발전협의회를 개최하여 반도체 산업 중장기 육성 및 미래 발전 전략을 논의함",
@@ -1311,6 +1703,13 @@
           "media": "NAEIL",
           "time_label": "오늘 09:42",
           "pub_timestamp": "2026-12-09T09:42:00+09:00"
+        },
+        {
+          "title": "추미애 지사, 경기도농업기술원 방문 “종자주권·보상체계 뒷받침”",
+          "link": "https://hbnpress.com/news/view/1065596247509941",
+          "media": "HBNPRESS",
+          "time_label": "스크랩 12.09 17:06",
+          "pub_timestamp": "2026-12-09T17:06:00+09:00"
         }
       ],
       "is_major": true,
@@ -1328,8 +1727,8 @@
       "theme_id": "WELFARE_SAFETY",
       "theme": "포용 복지안전 · 생활환경 돌봄",
       "theme_short": "복지·안전",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:47",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 07:47",
       "pub_timestamp": "2026-12-08T07:47:00+09:00",
       "bullets": [
         "- 화성시가 건설공사 안전사고 예방과 환경 위해 요소 관리를 위한 ‘공사장 관리 조례’를 제정함",
@@ -1507,8 +1906,8 @@
       "theme_id": "TRANSIT_INFRA",
       "theme": "광역 교통망 · 균형발전 도시인프라",
       "theme_short": "교통·도시",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:44",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 07:44",
       "pub_timestamp": "2026-12-08T07:44:00+09:00",
       "bullets": [
         "- 화성시 봉담읍 동화리 일원 189m 도시계획도로(소로 2-14호선)가 결정 12년째 미완공된 채 사업기간만 재연장됨",
@@ -1531,8 +1930,8 @@
       "theme_id": "INDUSTRY_AGRI",
       "theme": "미래 첨단산업 · 스마트 농축수산",
       "theme_short": "산업·농정",
-      "date_group": "YESTERDAY",
-      "time_label": "어제 07:38",
+      "date_group": "2026-12-08",
+      "time_label": "12.08 07:38",
       "pub_timestamp": "2026-12-08T07:38:00+09:00",
       "bullets": [
         "- 화성시는 7일 시청 대회의실에서 산학연관 전문가 18명이 참석한 가운데 반도체산업발전협의회 하반기 회의를 개최함",
@@ -1689,6 +2088,13 @@
           "media": "EKN",
           "time_label": "스크랩 12.08 16:04",
           "pub_timestamp": "2026-12-08T16:04:00+09:00"
+        },
+        {
+          "title": "[지방의회 내가 뛴다] 화성시의회 김상수 경제환경위원장",
+          "link": "https://www.kyeongin.com/article/1776338",
+          "media": "경인일보",
+          "time_label": "스크랩 12.09 18:52",
+          "pub_timestamp": "2026-12-09T18:52:00+09:00"
         }
       ],
       "is_major": true,
@@ -1853,6 +2259,13 @@
           "media": "MBC",
           "time_label": "스크랩 12.08 15:30",
           "pub_timestamp": "2026-12-08T15:30:00+09:00"
+        },
+        {
+          "title": "경기 화성시 3층짜리 상가주택서 불… 소방대원 1명 추락, 후두부 3㎝ 열...",
+          "link": "http://fpn119.co.kr/260686",
+          "media": "FPN119",
+          "time_label": "스크랩 12.09 17:34",
+          "pub_timestamp": "2026-12-09T17:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -2871,6 +3284,13 @@
           "media": "IKLD",
           "time_label": "오늘 10:54",
           "pub_timestamp": "2026-12-09T10:54:00+09:00"
+        },
+        {
+          "title": "호수공원 인근 아파트, 공급 희소성에 주거 가치 부각…연말 분양 단지...",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364079",
+          "media": "BIZTRIBUNE",
+          "time_label": "스크랩 12.09 18:40",
+          "pub_timestamp": "2026-12-09T18:40:00+09:00"
         }
       ],
       "is_major": true,
@@ -4182,6 +4602,20 @@
           "media": "동아일보",
           "time_label": "오늘 13:29",
           "pub_timestamp": "2026-12-09T13:29:00+09:00"
+        },
+        {
+          "title": "고양시의회, 지방의회법 제정 대응 논의",
+          "link": "https://www.metroseoul.co.kr/article/20261209500999",
+          "media": "서울신문",
+          "time_label": "스크랩 12.09 16:40",
+          "pub_timestamp": "2026-12-09T16:40:00+09:00"
+        },
+        {
+          "title": "고양시의회, 지방의회법 제정 쟁점·대응 전략 토론회",
+          "link": "https://www.jasm.co.kr/news/view/327868/?sc=Naver",
+          "media": "JASM",
+          "time_label": "스크랩 12.09 16:38",
+          "pub_timestamp": "2026-12-09T16:38:00+09:00"
         }
       ],
       "is_major": true,
@@ -4470,6 +4904,13 @@
           "media": "SHINAILBO",
           "time_label": "스크랩 12.03 16:34",
           "pub_timestamp": "2026-12-03T16:34:00+09:00"
+        },
+        {
+          "title": "화성시, 내년 국비 1조882억원…광역철도·치안 인프라 확충 탄력",
+          "link": "https://view.asiae.co.kr/article/2026121006583211268",
+          "media": "아시아경제",
+          "time_label": "스크랩 12.10 06:58",
+          "pub_timestamp": "2026-12-10T06:58:00+09:00"
         }
       ],
       "is_major": true,
@@ -4723,6 +5164,13 @@
           "media": "국민일보",
           "time_label": "오늘 14:25",
           "pub_timestamp": "2026-12-09T14:25:00+09:00"
+        },
+        {
+          "title": "[신년특별인터뷰] 정명근 화성특례시장, '더 큰 화성' 주창...\"그  완성 ...",
+          "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526231",
+          "media": "서울신문",
+          "time_label": "스크랩 12.10 07:46",
+          "pub_timestamp": "2026-12-10T07:46:00+09:00"
         }
       ],
       "is_major": true,
@@ -7530,6 +7978,13 @@
           "media": "NAEIL",
           "time_label": "스크랩 12.01 16:40",
           "pub_timestamp": "2026-12-01T16:40:00+09:00"
+        },
+        {
+          "title": "하반기 8% 상승…병점구, 동탄 대체재? [감평사의 부동산 현장진단]",
+          "link": "https://www.mk.co.kr/article/12226230",
+          "media": "매일경제",
+          "time_label": "스크랩 12.09 21:01",
+          "pub_timestamp": "2026-12-09T21:01:00+09:00"
         }
       ],
       "is_major": true,
@@ -8136,6 +8591,34 @@
           "media": "이뉴스투데이",
           "time_label": "오늘 13:45",
           "pub_timestamp": "2026-12-09T13:45:00+09:00"
+        },
+        {
+          "title": "화성특례시, '2026 경기도 통합돌봄도시 성과공유회'서 우수사례 발표",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2029142",
+          "media": "매일일보",
+          "time_label": "스크랩 12.09 17:12",
+          "pub_timestamp": "2026-12-09T17:12:00+09:00"
+        },
+        {
+          "title": "화성특례시, '2026년 돌봄의료 유공' 경기도지사 표창 3개 부문 수상",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2029141",
+          "media": "매일일보",
+          "time_label": "스크랩 12.09 17:08",
+          "pub_timestamp": "2026-12-09T17:08:00+09:00"
+        },
+        {
+          "title": "경기복지재단, 수원서 '통합돌봄도시 성과공유회' 개최",
+          "link": "https://www.newspim.com/news/view/20261209001107",
+          "media": "뉴스핌",
+          "time_label": "스크랩 12.09 16:50",
+          "pub_timestamp": "2026-12-09T16:50:00+09:00"
+        },
+        {
+          "title": "경기도아이돌봄광역지원센터, 「2026년 경기도 아이돌봄 우수사례 공유...",
+          "link": "https://www.ibabynews.com/news/articleView.html?idxno=158002",
+          "media": "IBABYNEWS",
+          "time_label": "스크랩 12.09 16:04",
+          "pub_timestamp": "2026-12-09T16:04:00+09:00"
         }
       ],
       "is_major": true,
@@ -10258,6 +10741,48 @@
           "media": "GLOBALEPIC",
           "time_label": "오늘 12:36",
           "pub_timestamp": "2026-12-09T12:36:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스 임직원, 폐플라스틱 우산 400개 만들어 아동시설 전달",
+          "link": "http://www.breaknews.com/1258353",
+          "media": "브레이크뉴스",
+          "time_label": "스크랩 12.09 21:16",
+          "pub_timestamp": "2026-12-09T21:16:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, 폐플라스틱 활용 우산 400여개 기부",
+          "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669734",
+          "media": "KFENEWS",
+          "time_label": "스크랩 12.09 19:58",
+          "pub_timestamp": "2026-12-09T19:58:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, 폐플라스틱으로 우산 400개 제작…아동시설에 전달",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=330762",
+          "media": "THEPUBLIC",
+          "time_label": "스크랩 12.09 18:52",
+          "pub_timestamp": "2026-12-09T18:52:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, 폐플라스틱 활용 우산 400여 개 제작해 아동시설 전달",
+          "link": "https://www.lawissue.co.kr/view.php?ud=202612091707343543204ead0791_12",
+          "media": "로이슈",
+          "time_label": "스크랩 12.09 17:12",
+          "pub_timestamp": "2026-12-09T17:12:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, 폐플라스틱 활용 우산 제작…화성·과천 아동시설에 전달",
+          "link": "http://www.dailypop.kr/news/articleView.html?idxno=105571",
+          "media": "DAILYPOP",
+          "time_label": "스크랩 12.09 16:46",
+          "pub_timestamp": "2026-12-09T16:46:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, 구성원 참여형 '친환경 봉사활동' 전개…업사이클링 우산 ...",
+          "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215237",
+          "media": "100SSD",
+          "time_label": "스크랩 12.09 16:40",
+          "pub_timestamp": "2026-12-09T16:40:00+09:00"
         }
       ],
       "is_major": true,
@@ -12316,6 +12841,27 @@
           "media": "NEWSDREAM",
           "time_label": "오늘 09:14",
           "pub_timestamp": "2026-12-09T09:14:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, 폐플라스틱 활용 우산 400여개 제작…지역사회에 전달",
+          "link": "https://www.ddaily.co.kr/page/view/2026120916485063405",
+          "media": "DDAILY",
+          "time_label": "스크랩 12.09 17:05",
+          "pub_timestamp": "2026-12-09T17:05:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, '업사이클링 우산만들기' 봉사로 지역사회 나눔 실천",
+          "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319955",
+          "media": "UPDOWNNEWS",
+          "time_label": "스크랩 12.09 16:34",
+          "pub_timestamp": "2026-12-09T16:34:00+09:00"
+        },
+        {
+          "title": "SK인텔릭스, '업사이클링 우산 만들기' 봉사활동… 지역사회 나눔 실천",
+          "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027299",
+          "media": "CNBNEWS",
+          "time_label": "스크랩 12.09 16:12",
+          "pub_timestamp": "2026-12-09T16:12:00+09:00"
         }
       ],
       "is_major": true,
@@ -22865,6 +23411,13 @@
           "media": "경기일보",
           "time_label": "스크랩 12.01 18:18",
           "pub_timestamp": "2026-12-01T18:18:00+09:00"
+        },
+        {
+          "title": "삼전닉스 잇는 '경기남부 반도체선'… 산단 연결 철도는?",
+          "link": "https://news.skbroadband.com/news/articleView.html?idxno=245558",
+          "media": "SKBROADBAND",
+          "time_label": "스크랩 12.09 17:42",
+          "pub_timestamp": "2026-12-09T17:42:00+09:00"
         }
       ],
       "is_major": true,
@@ -28863,6 +29416,13 @@
           "media": "GETNEWS",
           "time_label": "오늘 15:56",
           "pub_timestamp": "2026-12-08T15:56:00+09:00"
+        },
+        {
+          "title": "정명근“국비 1조 882억 원 확보...생활환경 개선 605개 사업 투입”",
+          "link": "https://www.sportsseoul.com/news/read/1655602?ref=naver",
+          "media": "스포츠서울",
+          "time_label": "스크랩 12.10 07:50",
+          "pub_timestamp": "2026-12-10T07:50:00+09:00"
         }
       ],
       "is_major": true,
@@ -30052,6 +30612,13 @@
           "media": "BUSINESSPOST",
           "time_label": "오늘 09:00",
           "pub_timestamp": "2026-11-30T09:00:00+09:00"
+        },
+        {
+          "title": "화성시복지재단, '2026 화성특례시 파트너스 어워즈'서 기부자 예우",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2029229",
+          "media": "매일일보",
+          "time_label": "스크랩 12.09 23:14",
+          "pub_timestamp": "2026-12-09T23:14:00+09:00"
         }
       ],
       "is_major": true,
@@ -35938,6 +36505,13 @@
           "media": "뉴시스",
           "time_label": "스크랩 12.09 05:00",
           "pub_timestamp": "2026-12-09T05:00:00+09:00"
+        },
+        {
+          "title": "[오늘의 주요일정]경기남부(12월10일 목요일)",
+          "link": "https://www.newsis.com/view/NISX20261209_0003902778",
+          "media": "뉴시스",
+          "time_label": "스크랩 12.10 05:00",
+          "pub_timestamp": "2026-12-10T05:00:00+09:00"
         }
       ],
       "is_major": true,
@@ -40378,6 +40952,13 @@
           "media": "디지털타임스",
           "time_label": "스크랩 12.07 16:13",
           "pub_timestamp": "2026-12-07T16:13:00+09:00"
+        },
+        {
+          "title": "“강남도 분당도 아닌데”…서울 집값 상승률 두 배 넘어선 ‘이 동네’",
+          "link": "https://www.mk.co.kr/article/12230034",
+          "media": "매일경제",
+          "time_label": "스크랩 12.09 16:19",
+          "pub_timestamp": "2026-12-09T16:19:00+09:00"
         }
       ],
       "is_major": true,
@@ -42463,6 +43044,20 @@
           "media": "NEWSWORKS",
           "time_label": "스크랩 12.01 17:36",
           "pub_timestamp": "2026-12-01T17:36:00+09:00"
+        },
+        {
+          "title": "석유관리원, '블루보드' 2차 워크숍서 젊은 혁신 아이디어 발굴",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=731363",
+          "media": "CSTIMES",
+          "time_label": "스크랩 12.10 06:30",
+          "pub_timestamp": "2026-12-10T06:30:00+09:00"
+        },
+        {
+          "title": "한국석유관리원 ‘블루보드’ 워크숍, 젊은 시각으로 혁신 모색",
+          "link": "https://www.globalepic.co.kr/view.php?ud=202612092004241175f69d33b22_29",
+          "media": "GLOBALEPIC",
+          "time_label": "스크랩 12.09 22:34",
+          "pub_timestamp": "2026-12-09T22:34:00+09:00"
         }
       ],
       "is_major": true,
@@ -42653,6 +43248,13 @@
           "media": "브레이크뉴스",
           "time_label": "오늘 09:06",
           "pub_timestamp": "2026-12-09T09:06:00+09:00"
+        },
+        {
+          "title": "화성시 돌봄의료 유공 표창 3개 부문 수상",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086217",
+          "media": "NEWSCLAIM",
+          "time_label": "스크랩 12.09 17:14",
+          "pub_timestamp": "2026-12-09T17:14:00+09:00"
         }
       ],
       "is_major": true,
